@@ -78,9 +78,27 @@ try {
   const mo = await A.c.from("ml_orders").select("ml_order_id").limit(1);
   check(!!mo.error || mo.data.length === 0, "usuário logado não lê pedidos do ML");
 
+  // sala de vendas: parceiros, comissões, pedidos do WhatsApp, canais e plano são só do servidor
+  for (const t of ["admin_partners", "admin_partner_clicks", "admin_partner_orders", "store_wa_orders", "admin_channel_stats", "admin_tasks"]) {
+    const r = await A.c.from(t).select("*").limit(1);
+    check(!!r.error || r.data.length === 0, `usuário logado não lê ${t}`);
+  }
+  const apIns = await A.c.from("admin_partners").insert({ name: "intruso", code: "INTRUSO" });
+  check(!!apIns.error, "usuário logado não cria parceiro");
+  const tkUpd = await A.c.from("admin_tasks").update({ status: "feita" }).neq("status", "feita").select("id");
+  check(!!tkUpd.error || tkUpd.data.length === 0, "usuário logado não altera o plano");
+  const orig = await A.c.from("sales").insert({ description: "origem", qty: 1, unit_price: 10, channel: "direto", origin: "facebook" }).select("id").single();
+  check(!orig.error && orig.data?.id, "A lança venda com origem");
+  const origBad = await A.c.from("sales").insert({ description: "origem ruim", qty: 1, unit_price: 10, channel: "direto", origin: "qualquer" });
+  check(!!origBad.error, "origem desconhecida é recusada");
+
   const anon = createClient(URL, ANON, { auth: { persistSession: false } });
   const an = await anon.from("expenses").select("id");
   check(!!an.error || an.data.length === 0, "anônimo não lê nada");
+  const anWa = await anon.from("store_wa_orders").select("id").limit(1);
+  check(!!anWa.error || anWa.data.length === 0, "anônimo não lê pedidos do WhatsApp");
+  const anAp = await anon.from("admin_partners").select("id").limit(1);
+  check(!!anAp.error || anAp.data.length === 0, "anônimo não lê parceiros");
   const anSo = await anon.from("store_orders").select("id").limit(1);
   check(!!anSo.error || anSo.data.length === 0, "anônimo não lê pedidos da loja");
 } catch (e) {

@@ -1,7 +1,7 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 
-// Rotas do Lab abertas sem login.
+// Rotas do Lab abertas sem login. O /admin (sala de vendas) usa o mesmo login e nunca é aberto.
 const PUBLIC = [/^\/lab\/entrar/, /^\/lab\/auth\//, /^\/lab\/privacidade/];
 
 export async function middleware(request: NextRequest) {
@@ -37,4 +37,4 @@ export async function middleware(request: NextRequest) {
   return response;
 }
 
-export const config = { matcher: ["/lab", "/lab/:path*"] };
+export const config = { matcher: ["/lab", "/lab/:path*", "/admin", "/admin/:path*"] };

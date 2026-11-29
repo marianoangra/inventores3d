@@ -43,3 +43,9 @@
 - **E-mail do código**: o SMTP padrão do Supabase só entrega pra quem é do time — antes de lançar, configurar SMTP do Resend com inventores3d.com.br.
 - Taxas Shopee/ML: `src/lib/lab/fees.ts` (atualizar `FEES_CHECKED_AT`). Aulas: `src/lib/lab/lessons.ts` (preencher `youtubeId`).
 - Banco: `supabase/migrations/*.sql` aplicam sozinhas no build da Vercel; o teste de isolamento entre contas roda nas prévias (`scripts/rls-check.mjs`).
+
+## Sala de vendas — /admin
+- Só o dono entra (mesmo login do Lab; e-mail em `STORE_OWNER_EMAIL`). Design da meta em `src/lib/admin/goal.ts`: 60 impressoras, R$ 300 mil por mês, R$ 5 mil por impressora.
+- **Painel**: cada quadrado é uma impressora e enche com o faturamento dos últimos 30 dias. **Vendas**: lança venda de qualquer canal (grava nas Vendas do Lab, com a origem) e mostra os pedidos abertos pelo WhatsApp. **Parceiros**: influenciador, afiliado, revenda ou empresa, cada um com cupom e link `/c/CUPOM`; comissão a pagar. **Canais**: anúncios, visitas e gasto com anúncio pago, digitados à mão. **Plano**: o que falta para a próxima venda.
+- Cupom: desconto entra antes dos 5% do Pix; comissão é sobre os produtos já com desconto, sem frete. Regras em `src/lib/shop/coupon.ts`, conferência no banco em `src/lib/shop/coupon-data.ts`.
+- Toda página do `/admin` chama `requireOwner()` antes de ler dados. Checar só no layout não basta: o Next manda os dados da página na resposta mesmo com 404.

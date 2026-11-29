@@ -10,6 +10,7 @@ export type StoreOrder = {
   items: OrderLine[];
   subtotal: number;
   discount: number;
+  coupon: string | null;
   shipping: number;
   total: number;
   payMethod: "pix" | "cartao";
@@ -46,6 +47,7 @@ export const toOrder = (r: Row): StoreOrder => ({
   items: Array.isArray(r.items) ? (r.items as OrderLine[]) : [],
   subtotal: Number(r.subtotal),
   discount: Number(r.discount),
+  coupon: s(r.coupon),
   shipping: Number(r.shipping),
   total: Number(r.total),
   payMethod: r.pay_method as StoreOrder["payMethod"],

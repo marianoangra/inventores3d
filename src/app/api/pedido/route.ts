@@ -3,6 +3,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { asaasConfigured, asaasEnv, createPayment, findOrCreateCustomer } from "@/lib/shop/asaas";
 import { buildOrder, orderCode, type OrderInput } from "@/lib/shop/order";
 import { isUf } from "@/lib/shop/shipping";
+import { findCoupon } from "@/lib/shop/coupon-data";
 import { STORE } from "@/lib/config";
 
 export const dynamic = "force-dynamic";
@@ -35,7 +36,8 @@ export async function POST(req: NextRequest) {
     return fail("Pedido inválido.");
   }
   const cep = String(input.address?.cep ?? "").replace(/\D/g, "");
-  const order = buildOrder(input, { pixDiscount: STORE.pixDiscount, freeShippingFrom: STORE.freeShippingFrom, ufFromCep: cep.length === 8 ? await ufOfCep(cep) : null });
+  const coupon = input.coupon ? await findCoupon(input.coupon) : null;
+  const order = buildOrder(input, { pixDiscount: STORE.pixDiscount, freeShippingFrom: STORE.freeShippingFrom, ufFromCep: cep.length === 8 ? await ufOfCep(cep) : null, coupon });
   if ("error" in order) return fail(order.error);
 
   const db = createAdminClient();
@@ -59,6 +61,7 @@ export async function POST(req: NextRequest) {
         items: order.lines,
         subtotal: order.subtotal,
         discount: order.discount,
+        ...(order.coupon ? { coupon: order.coupon, coupon_discount: order.couponDiscount } : {}),
         shipping: order.shipping,
         total: order.total,
         pay_method: order.pay,

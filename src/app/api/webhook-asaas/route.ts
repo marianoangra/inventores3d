@@ -2,6 +2,7 @@ import { timingSafeEqual } from "node:crypto";
 import { NextResponse, type NextRequest } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { nextStatus, type OrderStatus } from "@/lib/shop/order";
+import { cancelPartnerOrder, recordPartnerOrder } from "@/lib/shop/coupon-data";
 
 export const dynamic = "force-dynamic";
 
@@ -33,7 +34,7 @@ export async function POST(req: NextRequest) {
   if (!UUID.test(ref)) return new NextResponse(null, { status: 200 });
 
   const db = createAdminClient();
-  const { data: order } = await db.from("store_orders").select("id, status").eq("id", ref).maybeSingle();
+  const { data: order } = await db.from("store_orders").select("id, status, code, coupon, subtotal, discount").eq("id", ref).maybeSingle();
   if (!order) return new NextResponse(null, { status: 200 });
 
   const next = nextStatus(order.status as OrderStatus, event);
@@ -49,6 +50,15 @@ export async function POST(req: NextRequest) {
       return new NextResponse(null, { status: 500 }); // o Asaas reenvia
     }
     console.log("[webhook-asaas]", event, order.id, `${order.status} → ${next}`);
+    // comissão do parceiro: sobre os produtos já com desconto, sem frete
+    if (order.coupon) {
+      try {
+        if (next === "pago") await recordPartnerOrder({ coupon: order.coupon, orderRef: order.code, source: "site", base: Number(order.subtotal) - Number(order.discount) });
+        if (next === "estornado") await cancelPartnerOrder(order.code);
+      } catch (e) {
+        console.error("[webhook-asaas] comissão", order.id, e instanceof Error ? e.message : e);
+      }
+    }
   }
   return new NextResponse(null, { status: 200 });
 }

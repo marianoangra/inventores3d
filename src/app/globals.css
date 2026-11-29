@@ -13,6 +13,7 @@
   --color-sun: #ffc93c;
   --color-mint: #2fbf71;
   --color-mint-ink: #12804a;
+  --color-sky: #2f7df6;
   --font-display: var(--font-bricolage), system-ui, sans-serif;
   --font-sans: var(--font-inter), system-ui, sans-serif;
   --radius-card: 1.5rem;
@@ -94,8 +95,15 @@ body {
 }
 .marquee { animation: marquee 28s linear infinite; }
 
+/* Sala de vendas: a peça "cresce" na impressora quando o painel abre */
+@keyframes farm-grow {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+.farm-fill { transform-origin: bottom; animation: farm-grow 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+
 @media (prefers-reduced-motion: reduce) {
-  .float, .marquee, .pop-in { animation: none; }
+  .float, .marquee, .pop-in, .farm-fill { animation: none; }
 }
 
 .no-scrollbar::-webkit-scrollbar { display: none; }

@@ -63,6 +63,7 @@ export async function syncToLab(_: FormState, f: FormData): Promise<FormState> {
         unit_cost: part?.unitCost ?? 0,
         print_minutes: part?.printMinutes ?? 0,
         channel: "direto",
+        origin: "site",
         sold_on: soldOn,
         unit_fee: 0,
       })

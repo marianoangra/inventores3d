@@ -11,6 +11,8 @@ import { IconCheck, IconPix, IconShield, IconWhats, IconArrow } from "@/componen
 import { isValidCpf, maskCpf } from "@/lib/shop/cpf";
 import { shippingFor, ufFromCity } from "@/lib/shop/shipping";
 import { MAX_INSTALLMENTS } from "@/lib/shop/order";
+import { couponCents } from "@/lib/shop/coupon";
+import { useCoupon } from "@/components/useCoupon";
 
 type Pay = "pix" | "cartao";
 const LAST_ORDER = "i3d-last-order";
@@ -28,6 +30,8 @@ const maskCep = (v: string) => {
 
 export default function Checkout({ online }: { online: boolean }) {
   const { items, subtotal, clear } = useCart();
+  const { coupon, status: couponStatus, apply: applyCoupon, remove: removeCoupon } = useCoupon();
+  const [couponInput, setCouponInput] = useState("");
   const [f, setF] = useState({ nome: "", whats: "", cpf: "", email: "", cep: "", rua: "", numero: "", comp: "", bairro: "", cidade: "", obs: "" });
   const [uf, setUf] = useState("");
   const [pay, setPay] = useState<Pay>("pix");
@@ -76,10 +80,14 @@ export default function Checkout({ online }: { online: boolean }) {
   // itens sob encomenda (prazo combinado) não pagam no site: o pedido inteiro vai pro WhatsApp
   const quoteOnly = items.filter((i) => getProduct(i.slug)?.quoteOnly);
   const payOnline = online && quoteOnly.length === 0;
-  const desconto = pay === "pix" ? Math.round(subtotal * STORE.pixDiscount * 100) / 100 : 0;
+  // mesma conta do servidor: o cupom entra primeiro, o desconto do Pix incide sobre o que sobrou
+  const subC = Math.round(subtotal * 100);
+  const cupomC = coupon ? couponCents(subC, coupon.pct) : 0;
+  const cupomDesc = cupomC / 100;
+  const desconto = pay === "pix" ? Math.round((subC - cupomC) * STORE.pixDiscount) / 100 : 0;
   const freteGratis = subtotal >= STORE.freeShippingFrom;
   const frete = payOnline ? shippingFor(subtotal, uf || ufFromCity(f.cidade), STORE.freeShippingFrom) : null;
-  const total = subtotal - desconto + (frete ?? 0);
+  const total = Math.round((subtotal - cupomDesc - desconto + (frete ?? 0)) * 100) / 100;
   const errors = {
     nome: !f.nome.trim() ? "Informe seu nome" : payOnline && !f.nome.trim().includes(" ") ? "Nome e sobrenome" : "",
     whats: f.whats.replace(/\D/g, "").length < 10 ? "WhatsApp com DDD" : "",
@@ -115,6 +123,7 @@ export default function Checkout({ online }: { online: boolean }) {
           customer: { name: f.nome, cpf: f.cpf, email: f.email, phone: f.whats },
           address: { cep: f.cep, street: f.rua, number: f.numero, complement: f.comp, district: f.bairro, city: f.cidade, uf: uf || ufFromCity(f.cidade) || "" },
           notes: f.obs,
+          coupon: coupon?.code,
         }),
       });
       const j = (await r.json().catch(() => ({}))) as { url?: string; code?: string; erro?: string };
@@ -150,6 +159,7 @@ export default function Checkout({ online }: { online: boolean }) {
       ...linhas,
       "",
       `Subtotal: ${brl(subtotal)}`,
+      coupon && cupomDesc > 0 ? `Cupom ${coupon.code} (${String(coupon.pct).replace(".", ",")}%): −${brl(cupomDesc)}` : "",
       pay === "pix" ? `Desconto Pix (${Math.round(STORE.pixDiscount * 100)}%): −${brl(desconto)}` : "Pagamento: cartão (link)",
       `Frete: ${freteGratis ? "GRÁTIS" : frete !== null ? brl(frete) : "a calcular pelo CEP"}`,
       `*Total: ${brl(total)}${freteGratis || frete !== null ? "" : " + frete"}*`,
@@ -162,6 +172,13 @@ export default function Checkout({ online }: { online: boolean }) {
       .filter(Boolean)
       .join("\n");
     window.open(`https://wa.me/${STORE.whatsapp}?text=${encodeURIComponent(msg)}`, "_blank");
+    // deixa o pedido registrado na loja (itens, cupom e contato), mesmo se a mensagem não for enviada
+    fetch("/api/pedido-whatsapp", {
+      method: "POST",
+      keepalive: true,
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ code: pedido, items: items.map(({ slug, color, note, qty }) => ({ slug, color, note, qty })), pay, coupon: coupon?.code, firstName: f.nome, whatsapp: f.whats, city: f.cidade }),
+    }).catch(() => {});
     setSent(pedido);
     clear();
   };
@@ -326,10 +343,58 @@ export default function Checkout({ online }: { online: boolean }) {
         </ul>
         <div className="border-t border-line mt-5 pt-4 space-y-2 text-sm">
           <Row k="Subtotal" v={brl(subtotal)} />
+          {coupon && cupomDesc > 0 && <Row k={`Cupom ${coupon.code}`} v={`−${brl(cupomDesc)}`} green />}
           {desconto > 0 && <Row k="Desconto Pix" v={`−${brl(desconto)}`} green />}
           <Row k="Frete" v={freteGratis ? "Grátis" : frete !== null ? brl(frete) : payOnline ? "Informe o CEP" : "Calculado no WhatsApp"} green={freteGratis} />
           <Row k="Fica pronto até" v={ready} />
         </div>
+        {coupon ? (
+          <p className="mt-3 flex items-center justify-between gap-3 rounded-xl bg-brand-soft px-3 py-2 text-sm">
+            <span>
+              Cupom <b>{coupon.code}</b> aplicado
+            </span>
+            <button type="button" onClick={removeCoupon} className="font-semibold text-brand">
+              Tirar
+            </button>
+          </p>
+        ) : (
+          <form
+            className="mt-3"
+            onSubmit={(e) => {
+              e.preventDefault();
+              applyCoupon(couponInput);
+            }}
+          >
+            <label htmlFor="f-cupom" className="text-sm font-medium">
+              Cupom de desconto
+            </label>
+            <div className="mt-1.5 flex gap-2">
+              <input
+                id="f-cupom"
+                value={couponInput}
+                onChange={(e) => setCouponInput(e.target.value.toUpperCase())}
+                autoCapitalize="characters"
+                autoComplete="off"
+                maxLength={20}
+                placeholder="Se tiver, digite aqui"
+                className="min-w-0 flex-1 rounded-xl bg-white border-2 border-line focus:border-ink outline-none px-3 h-11 text-sm"
+              />
+              <button disabled={!couponInput.trim() || couponStatus === "checking"} className="rounded-xl border-2 border-ink px-4 h-11 text-sm font-semibold disabled:opacity-40">
+                {couponStatus === "checking" ? "…" : "Aplicar"}
+              </button>
+            </div>
+            {couponStatus === "invalid" && (
+              <p role="alert" className="mt-1 text-xs text-coral">
+                Esse cupom não existe ou não vale mais. Confira as letras.
+              </p>
+            )}
+            {couponStatus === "offline" && (
+              <p role="alert" className="mt-1 text-xs text-coral">
+                Não deu pra conferir o cupom agora. Tente de novo.
+              </p>
+            )}
+          </form>
+        )}
         <div className="flex justify-between items-baseline border-t border-line mt-4 pt-4">
           <span className="font-semibold">Total</span>
           <span className="font-display text-3xl font-bold tabular-nums">{brl(total)}</span>

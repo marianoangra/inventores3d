@@ -115,7 +115,7 @@ function OrderCard({ o }: { o: StoreOrder }) {
         ))}
         <li className="flex justify-between gap-4 border-t border-lab-line pt-1 text-lab-muted">
           <span>
-            {o.discount > 0 && `Desconto Pix −${brl(o.discount)} · `}Frete {o.shipping ? brl(o.shipping) : "grátis"}
+            {o.discount > 0 && `Desconto −${brl(o.discount)}${o.coupon ? ` (cupom ${o.coupon})` : ""} · `}Frete {o.shipping ? brl(o.shipping) : "grátis"}
           </span>
           <b className="tabular-nums text-lab-text">{brl(o.total)}</b>
         </li>

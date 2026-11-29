@@ -1,6 +1,7 @@
 import { COLORS, getProduct } from "@/lib/products";
 import { isValidCpf } from "./cpf";
 import { isUf, shippingFor } from "./shipping";
+import { couponCents, type Coupon } from "./coupon";
 
 export type PayMethod = "pix" | "cartao";
 export const MAX_INSTALLMENTS = 3;
@@ -26,12 +27,16 @@ export type OrderInput = {
   customer?: { name?: unknown; cpf?: unknown; email?: unknown; phone?: unknown };
   address?: { cep?: unknown; street?: unknown; number?: unknown; complement?: unknown; district?: unknown; city?: unknown; uf?: unknown };
   notes?: unknown;
+  coupon?: unknown;
 };
 
 export type OrderDraft = {
   lines: OrderLine[];
   subtotal: number;
+  /** desconto total: cupom + Pix */
   discount: number;
+  coupon: string | null;
+  couponDiscount: number;
   shipping: number;
   total: number;
   pay: PayMethod;
@@ -45,19 +50,16 @@ const txt = (v: unknown, max: number) => (typeof v === "string" ? v.trim().repla
 const cents = (v: number) => Math.round(v * 100);
 const reais = (c: number) => c / 100;
 
-/**
- * Valida o pedido e calcula tudo no servidor. Preço, desconto e frete vêm do catálogo e da config,
- * nunca do navegador. `ufFromCep` (consultada no ViaCEP pelo servidor) tem prioridade sobre a UF digitada.
- */
-export function buildOrder(i: OrderInput, opts: { pixDiscount: number; freeShippingFrom: number; ufFromCep?: string | null }): OrderDraft | { error: string } {
-  if (!Array.isArray(i.items) || !i.items.length) return { error: "Sua sacola está vazia." };
-  if (i.items.length > 20) return { error: "Máximo de 20 itens diferentes por pedido." };
+/** Itens da sacola → linhas com nome e preço do catálogo (nunca do navegador). */
+export function buildLines(items: unknown, opts: { allowQuote?: boolean } = {}): OrderLine[] | { error: string } {
+  if (!Array.isArray(items) || !items.length) return { error: "Sua sacola está vazia." };
+  if (items.length > 20) return { error: "Máximo de 20 itens diferentes por pedido." };
 
   const lines: OrderLine[] = [];
-  for (const raw of i.items as Record<string, unknown>[]) {
+  for (const raw of items as Record<string, unknown>[]) {
     const p = getProduct(String(raw?.slug ?? ""));
     if (!p) return { error: "Um item da sacola não existe mais. Atualize a página." };
-    if (p.quoteOnly) return { error: `"${p.name}" é feito sob encomenda: finalize esse pelo WhatsApp.` };
+    if (p.quoteOnly && !opts.allowQuote) return { error: `"${p.name}" é feito sob encomenda: finalize esse pelo WhatsApp.` };
     const color = String(raw.color ?? "");
     if (!p.colors.includes(color) || !COLORS[color]) return { error: `Cor indisponível em "${p.name}".` };
     const qty = Number(raw.qty);
@@ -67,6 +69,37 @@ export function buildOrder(i: OrderInput, opts: { pixDiscount: number; freeShipp
     lines.push({ slug: p.slug, name: p.name, color, colorLabel: COLORS[color].label, note, qty, unit: reais(cents(p.price + (COLORS[color].extra ?? 0))) });
   }
   if (lines.reduce((s, l) => s + l.qty, 0) > 100) return { error: "Pedido grande demais pro site: fale com a gente no WhatsApp." };
+  return lines;
+}
+
+/** Subtotal e descontos em centavos. O cupom entra primeiro; o desconto do Pix incide sobre o que sobrou. */
+function money(lines: OrderLine[], pay: PayMethod, pixDiscount: number, coupon?: Coupon | null) {
+  const subC = lines.reduce((s, l) => s + cents(l.unit) * l.qty, 0);
+  const coupC = coupon ? couponCents(subC, coupon.pct) : 0;
+  const pixC = pay === "pix" ? Math.round((subC - coupC) * pixDiscount) : 0;
+  return { subC, coupC, discC: coupC + pixC };
+}
+
+export type WaOrderDraft = { lines: OrderLine[]; subtotal: number; discount: number; coupon: string | null; couponDiscount: number; total: number; pay: PayMethod };
+
+/** Pedido que vai pelo WhatsApp: só itens e forma de pagamento. Total sem frete (o frete é combinado na conversa). */
+export function buildWaOrder(i: { items?: unknown; pay?: unknown }, opts: { pixDiscount: number; coupon?: Coupon | null }): WaOrderDraft | { error: string } {
+  const lines = buildLines(i.items, { allowQuote: true });
+  if ("error" in lines) return lines;
+  const pay = i.pay === "pix" || i.pay === "cartao" ? i.pay : null;
+  if (!pay) return { error: "Escolha Pix ou cartão." };
+  const { subC, coupC, discC } = money(lines, pay, opts.pixDiscount, opts.coupon);
+  return { lines, subtotal: reais(subC), discount: reais(discC), coupon: opts.coupon && coupC > 0 ? opts.coupon.code : null, couponDiscount: reais(coupC), total: reais(subC - discC), pay };
+}
+
+/**
+ * Valida o pedido e calcula tudo no servidor. Preço, desconto e frete vêm do catálogo e da config,
+ * nunca do navegador. `ufFromCep` (consultada no ViaCEP pelo servidor) tem prioridade sobre a UF digitada.
+ * `coupon` já vem conferido no banco por quem chama.
+ */
+export function buildOrder(i: OrderInput, opts: { pixDiscount: number; freeShippingFrom: number; ufFromCep?: string | null; coupon?: Coupon | null }): OrderDraft | { error: string } {
+  const lines = buildLines(i.items);
+  if ("error" in lines) return lines;
 
   const pay = i.pay === "pix" || i.pay === "cartao" ? i.pay : null;
   if (!pay) return { error: "Escolha Pix ou cartão." };
@@ -92,8 +125,7 @@ export function buildOrder(i: OrderInput, opts: { pixDiscount: number; freeShipp
   if (!street || !number || !city) return { error: "Complete o endereço (rua, número e cidade)." };
   if (!isUf(uf)) return { error: "Não reconheci o estado do CEP. Confira o CEP." };
 
-  const subC = lines.reduce((s, l) => s + cents(l.unit) * l.qty, 0);
-  const discC = pay === "pix" ? Math.round(subC * opts.pixDiscount) : 0;
+  const { subC, coupC, discC } = money(lines, pay, opts.pixDiscount, opts.coupon);
   const ship = shippingFor(reais(subC), uf, opts.freeShippingFrom);
   if (ship === null) return { error: "Não deu pra calcular o frete. Confira o CEP." };
   const totalC = subC - discC + cents(ship);
@@ -106,6 +138,8 @@ export function buildOrder(i: OrderInput, opts: { pixDiscount: number; freeShipp
     lines,
     subtotal: reais(subC),
     discount: reais(discC),
+    coupon: opts.coupon && coupC > 0 ? opts.coupon.code : null,
+    couponDiscount: reais(coupC),
     shipping: ship,
     total: reais(totalC),
     pay,
