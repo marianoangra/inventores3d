@@ -8,6 +8,7 @@ import ProductArt from "@/components/ProductArt";
 import Thumb from "@/components/Thumb";
 import Image from "next/image";
 import { photosOf } from "@/lib/photos";
+import { videoOf } from "@/lib/videos";
 import { STORE, brl } from "@/lib/config";
 import { readyDate } from "@/lib/delivery";
 import { IconCheck, IconChevron, IconLeaf, IconMinus, IconPlus, IconPrinter, IconShield, IconTruck, IconWhats } from "@/components/Icons";
@@ -26,7 +27,9 @@ export default function AddToCart({ product: p }: { product: Product }) {
   const needsNote = !!p.personalize;
   const missing = needsNote && !note.trim();
   const photos = photosOf(p.slug);
+  const video = videoOf(p.slug);
   const [shot, setShot] = useState(0);
+  const onVideo = !!video && shot === photos.length;
   const off = p.compareAt ? Math.round((1 - p.price / p.compareAt) * 100) : 0;
 
   useEffect(() => setReady(readyDate(STORE.productionDays)), []);
@@ -60,7 +63,9 @@ export default function AddToCart({ product: p }: { product: Product }) {
               {p.badge && <span className="rounded-full bg-ink text-white text-xs font-semibold px-3 py-1.5">{p.badge}</span>}
               {off > 0 && !p.badge?.includes("%") && <span className="rounded-full bg-coral text-white text-xs font-semibold px-3 py-1.5">-{off}%</span>}
             </div>
-            {photos.length ? (
+            {onVideo ? (
+              <video key={video} src={video!} poster={photos[0]} autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover bg-white" aria-label={`Vídeo 360° de ${p.name}`} />
+            ) : photos.length ? (
               <Image src={photos[shot]} alt={p.name} fill priority sizes="(max-width: 1024px) 100vw, 55vw" className="object-cover" />
             ) : (
               <ProductArt key={color} art={p.art} color={color} id={`pdp-${p.slug}`} className="pop-in absolute inset-0 m-auto w-[86%] h-[86%]" />
@@ -69,13 +74,22 @@ export default function AddToCart({ product: p }: { product: Product }) {
               Ilustração · a peça real tem as linhas de camada da impressão
             </span>}
           </div>
-          {photos.length > 1 && (
+          {(photos.length > 1 || (video && photos.length > 0)) && (
             <div className="flex gap-2.5 mt-3 overflow-x-auto no-scrollbar">
               {photos.map((src, i) => (
                 <button key={src} onClick={() => setShot(i)} aria-label={`Foto ${i + 1}`} className={`relative shrink-0 w-[72px] h-[72px] rounded-2xl overflow-hidden border-2 transition ${shot === i ? "border-ink" : "border-line"}`}>
                   <Image src={src} alt="" fill sizes="72px" className="object-cover" />
                 </button>
               ))}
+              {video && (
+                <button onClick={() => setShot(photos.length)} aria-label="Vídeo 360°" className={`relative shrink-0 w-[72px] h-[72px] rounded-2xl overflow-hidden border-2 transition ${onVideo ? "border-ink" : "border-line"}`}>
+                  <Image src={photos[0]} alt="" fill sizes="72px" className="object-cover opacity-60" />
+                  <span className="absolute inset-0 grid place-items-center">
+                    <span className="grid place-items-center w-8 h-8 rounded-full bg-ink/85 text-white text-xs pl-0.5">▶</span>
+                  </span>
+                  <span className="absolute bottom-1 inset-x-0 text-center text-[10px] font-semibold text-ink">360°</span>
+                </button>
+              )}
             </div>
           )}
           {!photos.length && p.colors.length > 1 && (
