@@ -11,6 +11,15 @@ export const SALES_CHANNEL_LABEL: Record<SalesChannel, string> = {
   whatsapp: "Site pelo WhatsApp",
   direto: "Venda direta e Instagram",
 };
+/** Nome curto (etiquetas da fila). */
+export const SALES_CHANNEL_SHORT: Record<SalesChannel, string> = {
+  ml: "ML",
+  shopee: "Shopee",
+  facebook: "Facebook",
+  site: "Site",
+  whatsapp: "WhatsApp",
+  direto: "Direto",
+};
 /** Cor de cada canal (classe de fundo). */
 export const SALES_CHANNEL_DOT: Record<SalesChannel, string> = {
   ml: "bg-sun",

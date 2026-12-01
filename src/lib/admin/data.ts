@@ -7,6 +7,8 @@ import { getUser } from "@/lib/lab/data";
 import { isStoreOwner } from "@/lib/shop/owner";
 import { todayBR } from "@/lib/lab/results";
 import type { OrderLine } from "@/lib/shop/order";
+import { toJob } from "@/lib/lab/ops-data";
+import type { Job } from "@/lib/lab/production";
 
 /**
  * A sala de vendas é só do dono da loja: sem login vai pro login; logado e não dono vê "página não existe".
@@ -38,6 +40,21 @@ export async function listSales(since: string): Promise<AdminSale[]> {
   const supabase = await createClient();
   const { data } = await supabase.from("sales").select("*").gte("sold_on", since).order("sold_on", { ascending: false }).order("created_at", { ascending: false }).limit(2000);
   return (data ?? []).map((r: Row) => ({ id: String(r.id), description: String(r.description), qty: num(r.qty), unitPrice: num(r.unit_price), channel: String(r.channel), origin: str(r.origin), soldOn: String(r.sold_on) }));
+}
+
+// ---- fila de impressão (ordens de produção do Lab + canal da venda) ----
+export type QueueJob = Job & { channel: string | null; origin: string | null };
+
+/** Ordens abertas + despachadas nos últimos 7 dias, na conta do dono (RLS da sessão). */
+export async function listQueue(): Promise<QueueJob[]> {
+  await requireOwner();
+  const supabase = await createClient();
+  const since = new Date(Date.now() - 7 * 86400e3).toISOString();
+  const { data } = await supabase.from("production_jobs").select("*, sales(channel, origin)").or(`status.neq.entregue,delivered_at.gte.${since}`).order("created_at");
+  return (data ?? []).map((r: Row) => {
+    const sale = (Array.isArray(r.sales) ? r.sales[0] : r.sales) as Row | null;
+    return { ...toJob(r), channel: sale ? String(sale.channel) : null, origin: sale ? str(sale.origin) : null };
+  });
 }
 
 // ---- parceiros ----

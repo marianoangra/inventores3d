@@ -12,7 +12,9 @@ import { todayBR } from "@/lib/lab/results";
 import { isStoreOwner } from "@/lib/shop/owner";
 import { commissionOf, normalizeCoupon, suggestCoupon } from "@/lib/shop/coupon";
 import { recordPartnerOrder } from "@/lib/shop/coupon-data";
-import { SALES_CHANNELS, toLab, type SalesChannel } from "@/lib/admin/channels";
+import { SALES_CHANNEL_SHORT, SALES_CHANNELS, toLab, type SalesChannel } from "@/lib/admin/channels";
+import { queueNote } from "@/lib/admin/fila";
+import { advanceJob } from "@/app/lab/(app)/producao/actions";
 import { getWaOrder, KINDS, PLATFORMS, STAGES, STAT_CHANNELS } from "@/lib/admin/data";
 import type { FormState } from "@/components/lab/ActionForm";
 
@@ -230,6 +232,70 @@ export async function loseWaOrder(_: FormState, f: FormData): Promise<FormState>
   const { data } = await createAdminClient().from("store_wa_orders").update({ status: "perdido", closed_at: new Date().toISOString() }).eq("id", id).eq("status", "aberto").select("id");
   if (!data?.length) return { error: "Esse pedido já foi fechado." };
   return done("Marcado como não fechado.");
+}
+
+// ---------------- fila de impressão ----------------
+
+const isDate = (v: string) => /^\d{4}-\d{2}-\d{2}$/.test(v);
+
+/** Venda que precisa ser impressa: entra em Vendas (caixa do Lab) e na fila com o prazo de despacho. */
+export async function addQueueSale(_: FormState, f: FormData): Promise<FormState> {
+  if (!(await owner())) return DENIED;
+  const where = s(f, "where") as SalesChannel;
+  if (!SALES_CHANNELS.includes(where)) return { error: "Escolha onde vendeu." };
+  const what = s(f, "what", 80);
+  if (!what) return { error: "Diga o que vendeu." };
+  const due = s(f, "dueOn");
+  if (due && !isDate(due)) return { error: "Prazo de despacho inválido." };
+  const lab = toLab(where);
+  const [parts, { settings }] = await Promise.all([listParts(), getWorkshop()]);
+  const part = parts.find((p) => norm(p.name) === norm(what)) ?? null;
+  const row = buildSale(
+    { partId: part?.id ?? null, description: what, qty: s(f, "qty") || "1", unitPrice: s(f, "price"), channel: lab.channel, soldOn: s(f, "soldOn") || todayBR() },
+    part ? { id: part.id, name: part.name, unitCost: part.unitCost, printMinutes: part.printMinutes } : null,
+    resolveFees(settings.feeOverrides),
+  );
+  if ("error" in row) return { error: row.error };
+
+  const supabase = await createClient();
+  const { data: sale, error } = await supabase.from("sales").insert({ ...row, origin: lab.origin }).select("id").single();
+  if (error || !sale) return { error: "Não deu pra salvar a venda." };
+  const variant = s(f, "variant", 80);
+  const { error: e2 } = await supabase.from("production_jobs").insert({
+    sale_id: sale.id,
+    part_id: part?.id ?? null,
+    filament_id: part?.filamentId ?? null,
+    description: row.description,
+    qty: row.qty,
+    print_minutes: part ? part.printMinutes * row.qty : 0,
+    grams: part ? Math.round(part.grams * row.qty * 10) / 10 : 0,
+    due_on: due || null,
+    notes: queueNote({ channelLabel: SALES_CHANNEL_SHORT[where], orderRef: s(f, "orderRef", 40), customer: s(f, "customer", 60), variant }) || null,
+  });
+  revalidatePath("/lab", "layout");
+  if (e2) return done("Venda lançada, mas não entrou na fila. Tente de novo pela Produção do Lab.");
+  return done(`Na fila: ${row.qty}× ${row.description}.`);
+}
+
+/** fila → imprimindo → pronto (desconta filamento) → despachado. Mesma regra da Produção do Lab. */
+export async function moveQueueJob(prev: FormState, f: FormData): Promise<FormState> {
+  if (!(await owner())) return DENIED;
+  const r = await advanceJob(prev, f);
+  revalidatePath("/admin", "layout");
+  return r.ok === "Entregue!" ? { ok: "Despachado!" } : r;
+}
+
+/** Tira da fila só o que ainda não começou. A venda continua lançada. */
+export async function removeQueueJob(_: FormState, f: FormData): Promise<FormState> {
+  if (!(await owner())) return DENIED;
+  const id = s(f, "id");
+  if (!isId(id)) return { error: "Ordem não encontrada." };
+  const supabase = await createClient();
+  const { data, error } = await supabase.from("production_jobs").delete().eq("id", id).eq("status", "fila").select("id");
+  if (error) return { error: "Não deu pra tirar da fila." };
+  if (!data?.length) return { error: "Só dá pra tirar o que ainda não começou." };
+  revalidatePath("/lab", "layout");
+  return done("Saiu da fila. A venda continua em Vendas.");
 }
 
 // ---------------- canais ----------------

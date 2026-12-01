@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AdminNav from "@/components/admin/AdminNav";
-import { listWaOrders, requireOwner } from "@/lib/admin/data";
+import { listQueue, listWaOrders, requireOwner } from "@/lib/admin/data";
 
 export const metadata: Metadata = {
   title: { default: "Sala de vendas", template: "%s | Sala de vendas" },
@@ -14,7 +14,7 @@ const themeScript = `try{var t=localStorage.getItem("lab-theme");if(t)document.d
 
 export default async function AdminLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   await requireOwner();
-  const open = await listWaOrders("aberto");
+  const [open, queue] = await Promise.all([listWaOrders("aberto"), listQueue()]);
   return (
     <div className="min-h-dvh bg-lab-bg text-lab-text">
       <script dangerouslySetInnerHTML={{ __html: themeScript }} />
@@ -37,7 +37,7 @@ export default async function AdminLayout({ children }: Readonly<{ children: Rea
             </div>
           </div>
           <div className="mt-2">
-            <AdminNav badges={{ "/admin/vendas": open.length }} />
+            <AdminNav badges={{ "/admin/vendas": open.length, "/admin/fila": queue.filter((j) => j.status !== "entregue").length }} />
           </div>
         </div>
       </header>
