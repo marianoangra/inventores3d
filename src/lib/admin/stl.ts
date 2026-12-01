@@ -1,14 +1,16 @@
 import "server-only";
 import { createHmac, timingSafeEqual } from "node:crypto";
 import index from "@/data/stl-index.json";
-import { PRODUCTS } from "@/lib/products";
+import mlListings from "@/data/ml-listings.json";
+import { getProduct, PRODUCTS } from "@/lib/products";
 import { STORE } from "@/lib/config";
-import { matchProduct } from "./fila";
+import { listingRef, matchProduct } from "./fila";
 
 // Arquivos de impressão de cada produto, guardados no Blob PRIVADO (stl/<lote>/<nome>.stl).
 // O link é assinado e vence: serve pro Bambu Studio baixar sem login, mas só quem viu a fila (o dono) recebe.
 
 const INDEX = index as Record<string, { p: string; kb: number }[]>;
+const ML = mlListings as Record<string, string>; // "MLB-123…" → slug (ml/lote*/publicados.txt)
 const TTL_S = 60 * 60; // 1 h: dá pra deixar a fila aberta e clicar depois
 const key = () => process.env.BLOB_READ_WRITE_TOKEN ?? "";
 
@@ -24,18 +26,26 @@ export function verifyStl(exp: string, sig: string, p: string): boolean {
 }
 
 export type StlFile = { name: string; kb: number; url: string; bambu: string };
-export type StlInfo = { slug: string; product: string; files: StlFile[] };
+/** exact = achado pelo nº do anúncio (MLB); false = deduzido pelo nome (CONFERIR antes de imprimir). */
+export type StlInfo = { slug: string; product: string; exact: boolean; files: StlFile[] };
 
-/** STLs da ordem: acha o produto pela descrição e devolve links assinados (Bambu Studio + download). */
-export function stlFor(description: string): StlInfo | null {
+/**
+ * STLs da ordem com links assinados (Bambu Studio + download).
+ * 1º pelo anúncio (MLB nas observações) → produto EXATO. Só sem anúncio cai no nome, e aí vem marcado pra conferir.
+ * Nunca usa cor/desenho das observações pra escolher o produto (atributo herdado do ML já enganou: "Deus te Abençoe").
+ */
+export function stlFor(description: string, notes: string | null): StlInfo | null {
   if (!key()) return null;
-  const product = matchProduct(description, PRODUCTS);
+  const mlb = notes ? listingRef(notes) : null;
+  const exactSlug = mlb ? ML[mlb] : undefined;
+  const product = exactSlug ? { slug: exactSlug, name: getProduct(exactSlug)?.name ?? exactSlug } : matchProduct(description, PRODUCTS);
   const list = product ? INDEX[product.slug] : undefined;
   if (!product || !list?.length) return null;
   const exp = Math.floor(Date.now() / 1000) + TTL_S;
   return {
     slug: product.slug,
     product: product.name,
+    exact: Boolean(exactSlug),
     files: list.map(({ p, kb }) => {
       const url = `${STORE.url}/api/stl/${exp}/${sign(exp, p)}/${p}`;
       // o Bambu Studio só abre 3MF por link: a rota converte o STL na hora

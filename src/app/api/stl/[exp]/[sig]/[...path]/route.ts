@@ -10,9 +10,15 @@ export async function GET(_: Request, ctx: { params: Promise<{ exp: string; sig:
   const want3mf = asked.endsWith(".3mf");
   const p = want3mf ? asked.replace(/\.3mf$/, ".stl") : asked;
   if (!verifyStl(exp, sig, p)) return new Response("Link vencido. Abra de novo pela fila de impressão.", { status: 403 });
+  const filename = asked.split("/").pop();
+  // projeto pronto (perfil X2D, suporte, brim, ironing), feito no Bambu Studio e subido em stl/<lote>/<nome>.3mf
+  if (want3mf) {
+    const project = await get(`stl/${asked}`, { access: "private" }).catch(() => null);
+    if (project && project.statusCode === 200)
+      return new Response(project.stream, { headers: { "content-type": "model/3mf", "content-length": String(project.blob.size), "content-disposition": `attachment; filename="${filename}"`, "cache-control": "private, no-store", "x-robots-tag": "noindex" } });
+  }
   const r = await get(`stl/${p}`, { access: "private" });
   if (!r || r.statusCode !== 200) return new Response("Arquivo não encontrado.", { status: 404 });
-  const filename = asked.split("/").pop();
   const headers = { "content-type": want3mf ? "model/3mf" : "application/octet-stream", "content-disposition": `attachment; filename="${filename}"`, "cache-control": "private, no-store", "x-robots-tag": "noindex" };
   if (!want3mf) return new Response(r.stream, { headers: { ...headers, "content-length": String(r.blob.size) } });
   const stl = new Uint8Array(await new Response(r.stream).arrayBuffer());

@@ -99,7 +99,7 @@ export default async function Fila() {
               ) : (
                 <ul className="mt-3 space-y-3">
                   {list.map((j) => (
-                    <JobCard key={j.id} j={j} today={today} stl={status === "pronto" ? null : stlFor(`${j.description} ${j.notes ?? ""}`)} />
+                    <JobCard key={j.id} j={j} today={today} stl={status === "pronto" ? null : stlFor(j.description, j.notes)} />
                   ))}
                 </ul>
               )}
@@ -210,6 +210,11 @@ function JobCard({ j, today, stl }: { j: QueueJob; today: string; stl: StlInfo |
           <p className="text-xs font-medium text-lab-muted">
             Arquivo{stl.files.length > 1 ? "s" : ""} de impressão · {stl.product}
           </p>
+          {!stl.exact && (
+            <p className="mt-1 rounded-lg bg-coral/10 px-2 py-1 text-xs font-semibold text-coral">
+              Produto deduzido pelo nome. Confira no anúncio antes de imprimir (cole o link do anúncio em Editar para ficar exato).
+            </p>
+          )}
           <ul className="mt-1.5 space-y-1.5">
             {stl.files.map((f) => (
               <li key={f.name} className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
