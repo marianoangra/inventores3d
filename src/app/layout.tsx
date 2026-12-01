@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(STORE.url),
   title: { default: "Inventores 3D — Invenções próprias impressas em 3D", template: "%s | Inventores 3D" },
   description:
-    "Loja de invenções próprias impressas em 3D: Rok-Cooler foguete, Snap-Pong, colecionáveis, brinquedos articulados e personalizados, feitos sob encomenda. Frete grátis acima de R$199 e 5% off no Pix.",
+    "Invenções próprias impressas em 3D: Rok-Cooler foguete, Snap-Pong, brinquedos articulados e personalizados sob encomenda. Frete grátis acima de R$199.",
   keywords: ["invenções impressão 3d", "cooler foguete", "jogo de pong de lata", "boneco colecionável 3d", "dragão articulado", "brinquedo impressão 3d", "chaveiro articulado", "fidget 3d", "lembrancinha festa infantil", "axolote articulado"],
   openGraph: { type: "website", locale: "pt_BR", siteName: STORE.name, url: STORE.url },
   alternates: { canonical: "/" },
