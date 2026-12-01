@@ -7,10 +7,10 @@ import { todayBR } from "@/lib/lab/results";
 import { fmtMinutes, NEXT_LABEL, type JobStatus } from "@/lib/lab/production";
 import { PRODUCTS } from "@/lib/products";
 import { SALES_CHANNEL_DOT, SALES_CHANNEL_LABEL, SALES_CHANNEL_SHORT, SALES_CHANNELS, salesChannel } from "@/lib/admin/channels";
-import { byDue, urgency, urgencyLabel, type Urgency } from "@/lib/admin/fila";
+import { byDue, mlLinks, urgency, urgencyLabel, type Urgency } from "@/lib/admin/fila";
 import { daysAgo, listQueue, requireOwner, type QueueJob } from "@/lib/admin/data";
 import { stlFor, type StlInfo } from "@/lib/admin/stl";
-import { addQueueSale, moveQueueJob, removeQueueJob } from "../actions";
+import { addQueueSale, editQueueNotes, moveQueueJob, removeQueueJob } from "../actions";
 
 export const metadata: Metadata = { title: "Fila de impressão" };
 
@@ -129,6 +129,7 @@ export default async function Fila() {
               <Field label="Nº do pedido" name="orderRef" placeholder="2000016…" />
               <Field label="Cliente" name="customer" placeholder="Primeiro nome" />
             </div>
+            <Field label="Link do anúncio" name="listing" placeholder="Cole o link ou o MLB…" hint="Vira o botão Ver anúncio no card (fotos e cores)." />
             <div className="grid grid-cols-2 gap-3">
               <Field label="Dia da venda" name="soldOn" type="date" defaultValue={today} />
               <Field label="Despachar até" name="dueOn" type="date" defaultValue={plus(today, 2)} />
@@ -163,6 +164,8 @@ function JobCard({ j, today, stl }: { j: QueueJob; today: string; stl: StlInfo |
   const u = urgency(j.dueOn, today);
   const ch = j.channel ? salesChannel(j.channel, j.origin) : null;
   const next = NEXT[j.status];
+  const ml = mlLinks(j.notes);
+  const shownNotes = j.notes?.replace(/\s*·\s*MLB-\d+/g, "").trim();
   return (
     <li className={`rounded-3xl border bg-lab-card p-4 ${u === "atrasado" || u === "hoje" ? "border-coral" : "border-lab-line"}`}>
       <div className="flex flex-wrap items-center gap-2">
@@ -178,7 +181,26 @@ function JobCard({ j, today, stl }: { j: QueueJob; today: string; stl: StlInfo |
       <p className="mt-2 font-semibold leading-snug">
         {j.qty}× {j.description}
       </p>
-      {j.notes && <p className="mt-1 text-sm text-lab-text/80">{j.notes}</p>}
+      {shownNotes && <p className="mt-1 text-sm text-lab-text/80">{shownNotes}</p>}
+      {(ml.sale || ml.listing || stl) && (
+        <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold">
+          {ml.sale && (
+            <a href={ml.sale} target="_blank" rel="noopener" className="text-brand hover:underline">
+              Imprimir etiqueta ↗
+            </a>
+          )}
+          {ml.listing && (
+            <a href={ml.listing} target="_blank" rel="noopener" className="text-brand hover:underline">
+              Ver anúncio ↗
+            </a>
+          )}
+          {stl && (
+            <Link href={`/produto/${stl.slug}`} target="_blank" className="text-lab-muted hover:text-lab-text hover:underline">
+              Fotos no site ↗
+            </Link>
+          )}
+        </div>
+      )}
       <p className="mt-1 text-xs text-lab-muted">
         {j.printMinutes ? `${fmtMinutes(j.printMinutes)} de máquina` : "Tempo de impressão não cadastrado"}
         {j.grams > 0 && ` · ${j.grams} g`}
@@ -213,6 +235,14 @@ function JobCard({ j, today, stl }: { j: QueueJob; today: string; stl: StlInfo |
             <input type="hidden" name="id" value={j.id} />
           </ActionForm>
         )}
+        <details className="w-full">
+          <summary className="cursor-pointer text-xs font-medium text-lab-muted hover:text-lab-text">Editar observação / anúncio</summary>
+          <ActionForm action={editQueueNotes} submit="Salvar" variant="ghost" className="mt-2 space-y-2">
+            <input type="hidden" name="id" value={j.id} />
+            <Field label="Observação" name="notes" defaultValue={shownNotes ?? ""} />
+            <Field label="Link do anúncio" name="listing" defaultValue={ml.listing ?? ""} placeholder="Cole o link ou o MLB…" />
+          </ActionForm>
+        </details>
       </div>
     </li>
   );

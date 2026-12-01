@@ -38,9 +38,9 @@ export function byDue<T extends { dueOn: string | null; createdAt: string }>(a: 
 }
 
 /** Observação da ordem: "Azul · ML #2000… · Ingrid" (variação primeiro: é o que importa na impressora). */
-export function queueNote(p: { channelLabel: string; orderRef?: string; customer?: string; variant?: string }): string {
+export function queueNote(p: { channelLabel: string; orderRef?: string; customer?: string; variant?: string; listing?: string | null }): string {
   const ref = p.orderRef ? `${p.channelLabel} #${p.orderRef.replace(/^#+/, "")}` : p.channelLabel;
-  return [p.variant, ref, p.customer].filter(Boolean).join(" · ").slice(0, 200);
+  return [p.variant, ref, p.customer, p.listing].filter(Boolean).join(" · ").slice(0, 200);
 }
 
 // ---- qual produto do site é esta ordem (pra achar o STL) ----
@@ -75,4 +75,21 @@ export function matchProduct<T extends { slug: string; name: string }>(descripti
     }
   }
   return best;
+}
+
+// ---- links do Mercado Livre guardados na observação da ordem ----
+/** "https://produto.mercadolivre.com.br/MLB-5629417357-carimbo…", "MLB5629417357" → "MLB-5629417357". */
+export function listingRef(input: string): string | null {
+  const m = input.match(/MLB-?(\d{6,})/i);
+  return m ? `MLB-${m[1]}` : null;
+}
+
+/** Detalhe da venda (imprimir etiqueta, cor, endereço) e anúncio, a partir da observação "… ML #2000… · MLB-…". */
+export function mlLinks(notes: string | null): { sale: string | null; listing: string | null } {
+  const order = notes?.match(/\bML #(\d{10,})/)?.[1];
+  const mlb = notes ? listingRef(notes) : null;
+  return {
+    sale: order ? `https://www.mercadolivre.com.br/vendas/${order}/detalhe` : null,
+    listing: mlb ? `https://produto.mercadolivre.com.br/${mlb}` : null,
+  };
 }

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { byDue, daysUntil, matchProduct, queueNote, urgency, urgencyLabel } from "./fila";
+import { byDue, daysUntil, listingRef, matchProduct, mlLinks, queueNote, urgency, urgencyLabel } from "./fila";
 
 describe("fila de impressão", () => {
   const today = "2026-12-01";
@@ -59,5 +59,20 @@ describe("acha o produto da venda", () => {
   it("não chuta quando não sabe", () => {
     expect(matchProduct("Carimbo", P)).toBeNull();
     expect(matchProduct("Vaso de planta", P)).toBeNull();
+  });
+});
+
+describe("links do ML", () => {
+  it("lê o anúncio de link ou código", () => {
+    expect(listingRef("https://produto.mercadolivre.com.br/MLB-5629417357-carimbo-3d-_JM")).toBe("MLB-5629417357");
+    expect(listingRef("mlb8069634852")).toBe("MLB-8069634852");
+    expect(listingRef("nada")).toBeNull();
+  });
+  it("monta venda e anúncio a partir da observação", () => {
+    const n = queueNote({ channelLabel: "ML", orderRef: "2000016373627033", customer: "Ingrid", variant: "Azul", listing: "MLB-5629417357" });
+    expect(n).toBe("Azul · ML #2000016373627033 · Ingrid · MLB-5629417357");
+    expect(mlLinks(n)).toEqual({ sale: "https://www.mercadolivre.com.br/vendas/2000016373627033/detalhe", listing: "https://produto.mercadolivre.com.br/MLB-5629417357" });
+    expect(mlLinks("Shopee · Ana")).toEqual({ sale: null, listing: null });
+    expect(mlLinks(null)).toEqual({ sale: null, listing: null });
   });
 });

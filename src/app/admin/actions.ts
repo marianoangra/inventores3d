@@ -13,7 +13,7 @@ import { isStoreOwner } from "@/lib/shop/owner";
 import { commissionOf, normalizeCoupon, suggestCoupon } from "@/lib/shop/coupon";
 import { recordPartnerOrder } from "@/lib/shop/coupon-data";
 import { SALES_CHANNEL_SHORT, SALES_CHANNELS, toLab, type SalesChannel } from "@/lib/admin/channels";
-import { queueNote } from "@/lib/admin/fila";
+import { listingRef, queueNote } from "@/lib/admin/fila";
 import { advanceJob } from "@/app/lab/(app)/producao/actions";
 import { getWaOrder, KINDS, PLATFORMS, STAGES, STAT_CHANNELS } from "@/lib/admin/data";
 import type { FormState } from "@/components/lab/ActionForm";
@@ -270,7 +270,7 @@ export async function addQueueSale(_: FormState, f: FormData): Promise<FormState
     print_minutes: part ? part.printMinutes * row.qty : 0,
     grams: part ? Math.round(part.grams * row.qty * 10) / 10 : 0,
     due_on: due || null,
-    notes: queueNote({ channelLabel: SALES_CHANNEL_SHORT[where], orderRef: s(f, "orderRef", 40), customer: s(f, "customer", 60), variant }) || null,
+    notes: queueNote({ channelLabel: SALES_CHANNEL_SHORT[where], orderRef: s(f, "orderRef", 40), customer: s(f, "customer", 60), variant, listing: listingRef(s(f, "listing", 300)) }) || null,
   });
   revalidatePath("/lab", "layout");
   if (e2) return done("Venda lançada, mas não entrou na fila. Tente de novo pela Produção do Lab.");
@@ -283,6 +283,21 @@ export async function moveQueueJob(prev: FormState, f: FormData): Promise<FormSt
   const r = await advanceJob(prev, f);
   revalidatePath("/admin", "layout");
   return r.ok === "Entregue!" ? { ok: "Despachado!" } : r;
+}
+
+/** Corrige a observação (cor, cliente, nº do pedido) e cola o link do anúncio. */
+export async function editQueueNotes(_: FormState, f: FormData): Promise<FormState> {
+  if (!(await owner())) return DENIED;
+  const id = s(f, "id");
+  if (!isId(id)) return { error: "Ordem não encontrada." };
+  let notes = s(f, "notes", 200).replace(/\s*·?\s*MLB-?\d{6,}/gi, "");
+  const mlb = listingRef(s(f, "listing", 300)) ?? listingRef(s(f, "notes", 200));
+  if (mlb) notes = [notes, mlb].filter(Boolean).join(" · ");
+  const supabase = await createClient();
+  const { data, error } = await supabase.from("production_jobs").update({ notes: notes.slice(0, 200) || null }).eq("id", id).select("id");
+  if (error || !data?.length) return { error: "Não deu pra salvar." };
+  revalidatePath("/lab", "layout");
+  return done("Salvo.");
 }
 
 /** Tira da fila só o que ainda não começou. A venda continua lançada. */
