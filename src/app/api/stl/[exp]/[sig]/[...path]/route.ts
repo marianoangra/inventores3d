@@ -1,20 +1,21 @@
 import { get } from "@vercel/blob";
 import { verifyStl } from "@/lib/admin/stl";
+import { stlTo3mf } from "@/lib/admin/threemf";
 
-// Entrega o STL do Blob privado para quem tem o link assinado da fila (o Bambu Studio baixa por aqui, sem login).
+// Entrega o arquivo do Blob privado para quem tem o link assinado da fila (o Bambu Studio baixa por aqui, sem login).
+// Pedido em .3mf: converte o STL na hora (o Bambu Studio só abre 3MF quando recebe um link).
 export async function GET(_: Request, ctx: { params: Promise<{ exp: string; sig: string; path: string[] }> }) {
   const { exp, sig, path } = await ctx.params;
-  const p = path.join("/");
+  const asked = path.join("/");
+  const want3mf = asked.endsWith(".3mf");
+  const p = want3mf ? asked.replace(/\.3mf$/, ".stl") : asked;
   if (!verifyStl(exp, sig, p)) return new Response("Link vencido. Abra de novo pela fila de impressão.", { status: 403 });
   const r = await get(`stl/${p}`, { access: "private" });
   if (!r || r.statusCode !== 200) return new Response("Arquivo não encontrado.", { status: 404 });
-  return new Response(r.stream, {
-    headers: {
-      "content-type": "application/octet-stream",
-      "content-length": String(r.blob.size),
-      "content-disposition": `attachment; filename="${path[path.length - 1]}"`,
-      "cache-control": "private, no-store",
-      "x-robots-tag": "noindex",
-    },
-  });
+  const filename = asked.split("/").pop();
+  const headers = { "content-type": want3mf ? "model/3mf" : "application/octet-stream", "content-disposition": `attachment; filename="${filename}"`, "cache-control": "private, no-store", "x-robots-tag": "noindex" };
+  if (!want3mf) return new Response(r.stream, { headers: { ...headers, "content-length": String(r.blob.size) } });
+  const stl = new Uint8Array(await new Response(r.stream).arrayBuffer());
+  const body = stlTo3mf(stl, filename!.replace(/\.3mf$/, ""));
+  return new Response(Buffer.from(body), { headers: { ...headers, "content-length": String(body.length) } });
 }

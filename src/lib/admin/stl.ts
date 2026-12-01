@@ -38,7 +38,9 @@ export function stlFor(description: string): StlInfo | null {
     product: product.name,
     files: list.map(({ p, kb }) => {
       const url = `${STORE.url}/api/stl/${exp}/${sign(exp, p)}/${p}`;
-      return { name: p.split("/")[1], kb, url, bambu: `bambustudio://open?file=${encodeURIComponent(url)}` };
+      // o Bambu Studio só abre 3MF por link: a rota converte o STL na hora
+      const as3mf = url.replace(/\.stl$/, ".3mf");
+      return { name: p.split("/")[1], kb, url, bambu: `bambustudio://open?file=${encodeURIComponent(as3mf)}` };
     }),
   };
 }
