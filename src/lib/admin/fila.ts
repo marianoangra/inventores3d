@@ -42,3 +42,37 @@ export function queueNote(p: { channelLabel: string; orderRef?: string; customer
   const ref = p.orderRef ? `${p.channelLabel} #${p.orderRef.replace(/^#+/, "")}` : p.channelLabel;
   return [p.variant, ref, p.customer].filter(Boolean).join(" · ").slice(0, 200);
 }
+
+// ---- qual produto do site é esta ordem (pra achar o STL) ----
+const STOP = new Set(["para", "pra", "de", "do", "da", "dos", "das", "com", "e", "em", "o", "a", "os", "as", "3d", "um", "uma"]);
+export const tokens = (s: string) =>
+  s
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase()
+    .split(/[^a-z0-9]+/)
+    .filter((t) => t && !STOP.has(t));
+
+/**
+ * Produto do catálogo que corresponde à descrição da venda (nome do site ou título do anúncio do ML/Shopee).
+ * Ganha quem tem mais palavras em comum; precisa cobrir ao menos 60% das palavras do nome do produto.
+ */
+export function matchProduct<T extends { slug: string; name: string }>(description: string, products: T[]): T | null {
+  const want = new Set(tokens(description));
+  let best: T | null = null;
+  let bestCommon = 0;
+  let bestCover = 0;
+  for (const p of products) {
+    const name = [...new Set(tokens(p.name))];
+    if (!name.length) continue;
+    const common = name.filter((t) => want.has(t)).length;
+    const cover = common / name.length;
+    if (cover < 0.6 || common < Math.min(2, name.length)) continue;
+    if (common > bestCommon || (common === bestCommon && cover > bestCover)) {
+      best = p;
+      bestCommon = common;
+      bestCover = cover;
+    }
+  }
+  return best;
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { byDue, daysUntil, queueNote, urgency, urgencyLabel } from "./fila";
+import { byDue, daysUntil, matchProduct, queueNote, urgency, urgencyLabel } from "./fila";
 
 describe("fila de impressão", () => {
   const today = "2026-12-01";
@@ -37,5 +37,27 @@ describe("fila de impressão", () => {
   it("monta a observação", () => {
     expect(queueNote({ channelLabel: "ML", orderRef: "#2000016373627033", customer: "Ingrid", variant: "Azul" })).toBe("Azul · ML #2000016373627033 · Ingrid");
     expect(queueNote({ channelLabel: "Shopee" })).toBe("Shopee");
+  });
+});
+
+describe("acha o produto da venda", () => {
+  const P = [
+    { slug: "carimbo-biscoito-meu-batizado", name: 'Carimbo para Biscoito "Meu Batizado"' },
+    { slug: "carimbo-biscoito-cha-de-bebe", name: 'Carimbo para Biscoito "Chá de Bebê"' },
+    { slug: "carimbo-biscoito-bem-vindo", name: 'Carimbo para Biscoito "Bem-vindo"' },
+    { slug: "kit-4-enrolador-cabo-fone", name: "Kit 4 Enroladores de Cabo e Fone" },
+    { slug: "kit-6-enrolador-cabo-fone", name: "Kit 6 Enroladores de Cabo e Fone" },
+  ];
+  it("pelo nome digitado", () => {
+    expect(matchProduct("Carimbo 3D para biscoito Meu Batizado", P)?.slug).toBe("carimbo-biscoito-meu-batizado");
+    expect(matchProduct("Kit 4 enroladores de cabo e fone", P)?.slug).toBe("kit-4-enrolador-cabo-fone");
+  });
+  it("pelo título do anúncio do ML", () => {
+    expect(matchProduct("Carimbo 3d Para Biscoito Meu Batizado Lembrancinha Azul Deus Te Abençoe", P)?.slug).toBe("carimbo-biscoito-meu-batizado");
+    expect(matchProduct("Kit 6 Enrolador De Cabo E Fone Organizador De Fios 3d Multicolor", P)?.slug).toBe("kit-6-enrolador-cabo-fone");
+  });
+  it("não chuta quando não sabe", () => {
+    expect(matchProduct("Carimbo", P)).toBeNull();
+    expect(matchProduct("Vaso de planta", P)).toBeNull();
   });
 });

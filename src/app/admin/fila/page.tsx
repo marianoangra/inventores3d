@@ -9,6 +9,7 @@ import { PRODUCTS } from "@/lib/products";
 import { SALES_CHANNEL_DOT, SALES_CHANNEL_LABEL, SALES_CHANNEL_SHORT, SALES_CHANNELS, salesChannel } from "@/lib/admin/channels";
 import { byDue, urgency, urgencyLabel, type Urgency } from "@/lib/admin/fila";
 import { daysAgo, listQueue, requireOwner, type QueueJob } from "@/lib/admin/data";
+import { stlFor, type StlInfo } from "@/lib/admin/stl";
 import { addQueueSale, moveQueueJob, removeQueueJob } from "../actions";
 
 export const metadata: Metadata = { title: "Fila de impressão" };
@@ -98,7 +99,7 @@ export default async function Fila() {
               ) : (
                 <ul className="mt-3 space-y-3">
                   {list.map((j) => (
-                    <JobCard key={j.id} j={j} today={today} />
+                    <JobCard key={j.id} j={j} today={today} stl={status === "pronto" ? null : stlFor(`${j.description} ${j.notes ?? ""}`)} />
                   ))}
                 </ul>
               )}
@@ -158,7 +159,7 @@ export default async function Fila() {
   );
 }
 
-function JobCard({ j, today }: { j: QueueJob; today: string }) {
+function JobCard({ j, today, stl }: { j: QueueJob; today: string; stl: StlInfo | null }) {
   const u = urgency(j.dueOn, today);
   const ch = j.channel ? salesChannel(j.channel, j.origin) : null;
   const next = NEXT[j.status];
@@ -182,6 +183,25 @@ function JobCard({ j, today }: { j: QueueJob; today: string }) {
         {j.printMinutes ? `${fmtMinutes(j.printMinutes)} de máquina` : "Tempo de impressão não cadastrado"}
         {j.grams > 0 && ` · ${j.grams} g`}
       </p>
+      {stl && (
+        <div className="mt-3 rounded-2xl bg-lab-soft p-3">
+          <p className="text-xs font-medium text-lab-muted">
+            Arquivo{stl.files.length > 1 ? "s" : ""} de impressão · {stl.product}
+          </p>
+          <ul className="mt-1.5 space-y-1.5">
+            {stl.files.map((f) => (
+              <li key={f.name} className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+                <a href={f.bambu} className="font-semibold text-brand hover:underline">
+                  Abrir no Bambu Studio
+                </a>
+                <a href={f.url} download className="text-lab-muted hover:text-lab-text hover:underline">
+                  Baixar {f.name} ({f.kb >= 1024 ? `${(f.kb / 1024).toFixed(1).replace(".", ",")} MB` : `${f.kb} KB`})
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       <div className="mt-3 flex flex-wrap gap-2">
         {next && (
           <ActionForm action={moveQueueJob} submit={next} variant={j.status === "pronto" ? "primary" : "ghost"}>
