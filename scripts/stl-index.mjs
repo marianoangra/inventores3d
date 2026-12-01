@@ -1,4 +1,5 @@
 // Gera src/data/stl-index.json: produto (slug) → STLs imprimíveis, a partir de ml/lote*/cenas.json (só no PC do dono).
+// Se existir ml/print/<lote>/<nome>.stl (versão orientada pra imprimir), ela vale no lugar do STL do render.
 // Objetos de cena que não se imprimem (biscoito, celular, vidro, chama…) ficam de fora.
 // Uso: node scripts/stl-index.mjs
 import fs from "node:fs";
@@ -21,7 +22,9 @@ for (const lote of fs.readdirSync(ML).filter((d) => /^lote\d+$/.test(d)).sort((a
     for (const s of Array.isArray(scenes) ? scenes : []) for (const o of s.objs ?? []) if (!isProp(o)) names.add(o.stl);
     const list = [];
     for (const n of names) {
-      const f = path.join(ML, lote, "stl", `${n}.stl`);
+      // ml/print/<lote>/<nome>.stl = versão de impressão (ex.: carimbo virado com base reta); senão o STL do render
+      const fix = path.join(ML, "print", lote, `${n}.stl`);
+      const f = fs.existsSync(fix) ? fix : path.join(ML, lote, "stl", `${n}.stl`);
       if (!fs.existsSync(f)) continue;
       const size = fs.statSync(f).size;
       list.push({ p: `${lote}/${n}.stl`, kb: Math.ceil(size / 1024) });

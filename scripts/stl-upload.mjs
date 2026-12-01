@@ -15,14 +15,16 @@ do {
   cursor = r.hasMore ? r.cursor : undefined;
 } while (cursor);
 
-const todo = wanted.filter((p) => have.get(`stl/${p}`) !== fs.statSync(path.join("ml", p.replace("/", "/stl/"))).size);
+// versão de impressão (ml/print) tem prioridade sobre o STL do render
+const source = (p) => (fs.existsSync(path.join("ml", "print", p)) ? path.join("ml", "print", p) : path.join("ml", p.replace("/", "/stl/")));
+const todo = wanted.filter((p) => have.get(`stl/${p}`) !== fs.statSync(source(p)).size);
 console.log(`${wanted.length} no índice, ${todo.length} para subir`);
 
 let done = 0;
 let failed = 0;
 const worker = async () => {
   for (let p; (p = todo.shift()); ) {
-    const file = path.join("ml", p.replace("/", "/stl/"));
+    const file = source(p);
     for (let attempt = 1; ; attempt++) {
       try {
         await put(`stl/${p}`, fs.readFileSync(file), { access: "private", addRandomSuffix: false, allowOverwrite: true, contentType: "model/stl" });
