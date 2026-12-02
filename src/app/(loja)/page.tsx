@@ -28,6 +28,7 @@ const CAT_ART: Record<string, { art: Art; color: string; bg: string; photo?: str
   mulheres: { art: "party", color: "rosa", bg: "#fdebf3", photo: "/produtos/l26-kit-cortador-e-carimbo-tulipa-1.webp" },
   pascoa: { art: "party", color: "ouro", bg: "#fff4d6", photo: "/produtos/l25-kit-cortador-e-carimbo-coelho-pascoa-1.webp" },
   escola: { art: "name", color: "oceano", bg: "#e6f4fd", photo: "/produtos/l25-kit-cortador-e-carimbo-lapis-escolar-1.webp" },
+  incenso: { art: "box", color: "ouro", bg: "#f4efe6", photo: "/produtos/l27-suporte-incenso-presepio-1.webp" },
   natal: { art: "party", color: "vermelho", bg: "#fdecee", photo: "/produtos/l2-kit-6-cortadores-natal-1.webp" },
   confeitaria: { art: "party", color: "ouro", bg: "#fff4d6", photo: "/produtos/l2-kit-4-cortadores-basicos-1.webp" },
   setup: { art: "box", color: "grafite", bg: "#eef0f3", photo: "/produtos/suporte-headset-1.webp" },
