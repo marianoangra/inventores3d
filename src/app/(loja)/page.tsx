@@ -25,7 +25,7 @@ const CAT_ART: Record<string, { art: Art; color: string; bg: string; photo?: str
   kits: { art: "party", color: "arcoiris", bg: "#fff4d6" },
   personalizados: { art: "name", color: "lava", bg: "#ffece6" },
   carnaval: { art: "party", color: "palco", bg: "#f3e9ff", photo: "/produtos/l22-kit-cortador-e-carimbo-mascara-de-carnaval-1.webp" },
-  mulheres: { art: "party", color: "rosa", bg: "#fdebf3" },
+  mulheres: { art: "party", color: "rosa", bg: "#fdebf3", photo: "/produtos/l26-kit-cortador-e-carimbo-tulipa-1.webp" },
   pascoa: { art: "party", color: "ouro", bg: "#fff4d6", photo: "/produtos/l25-kit-cortador-e-carimbo-coelho-pascoa-1.webp" },
   escola: { art: "name", color: "oceano", bg: "#e6f4fd", photo: "/produtos/l25-kit-cortador-e-carimbo-lapis-escolar-1.webp" },
   natal: { art: "party", color: "vermelho", bg: "#fdecee", photo: "/produtos/l2-kit-6-cortadores-natal-1.webp" },
