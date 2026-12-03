@@ -6492,8 +6492,8 @@ export const PRODUCTS: Product[] = [
     price: 81.9,
     short: "Rótulos à vista dentro da gaveta.",
     description:
-      "Organizador em degraus inclinados pra deitar os potes de tempero dentro da gaveta, com o rótulo virado pra cima. 4 fileiras pra cerca de 20 potes. Fotos do projeto 3D da peça.",
-    specs: ["23 x 22 x 4,8 cm","4 fileiras inclinadas","Para potes de até 4,5 cm de diâmetro"],
+      "Kit com 2 organizadores pra deitar os potes de tempero dentro da gaveta, com o rótulo virado pra cima. Cada módulo tem 2 fileiras de 5 berços: 10 potes por módulo, 20 no kit. O pote fica no berço sem rolar e a fileira de trás é mais alta pra ler todos os rótulos. Use lado a lado ou um atrás do outro. Potes não acompanham. Fotos do projeto 3D da peça.",
+    specs: ["Kit com 2 módulos (20 potes)","Cada módulo: 23 x 22 x 3,7 cm, 10 berços","Para potes de até 4,5 cm de diâmetro e 10 cm de altura"],
     colors: ["grafite","branco","salvia"],
   },
   {
