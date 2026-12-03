@@ -19,7 +19,10 @@ for (const lote of fs.readdirSync(ML).filter((d) => /^lote\d+$/.test(d)).sort((a
   const json = JSON.parse(fs.readFileSync(cenasFile, "utf8"));
   for (const [slug, scenes] of Object.entries(json.cenas ?? json)) {
     const names = new Set();
-    for (const s of Array.isArray(scenes) ? scenes : []) for (const o of s.objs ?? []) if (!isProp(o)) names.add(o.stl);
+    // ml/print/<lote>/<slug>.stl = o produto INTEIRO já montado pra imprimir (ex.: kit de plaquinhas em 2 mesas e 2 cores):
+    // vale sozinho no lugar das peças soltas do render; o projeto pronto vai no Blob como stl/<lote>/<slug>.3mf
+    if (fs.existsSync(path.join(ML, "print", lote, `${slug}.stl`))) names.add(slug);
+    else for (const s of Array.isArray(scenes) ? scenes : []) for (const o of s.objs ?? []) if (!isProp(o)) names.add(o.stl);
     const list = [];
     for (const n of names) {
       // ml/print/<lote>/<nome>.stl = versão de impressão (ex.: carimbo virado com base reta); senão o STL do render
