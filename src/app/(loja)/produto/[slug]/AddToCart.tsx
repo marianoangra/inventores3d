@@ -201,7 +201,7 @@ export default function AddToCart({ product: p }: { product: Product }) {
                   <li key={s} className="flex gap-2"><IconCheck size={18} className="text-mint shrink-0" />{s}</li>
                 ))}
                 {p.age && <li className="flex gap-2"><IconCheck size={18} className="text-mint shrink-0" />Idade recomendada: {p.age}</li>}
-                <li className="flex gap-2"><IconLeaf size={18} className="text-mint shrink-0" />PLA de origem vegetal, atóxico</li>
+                <li className="flex gap-2"><IconLeaf size={18} className="text-mint shrink-0" />{/PETG/i.test(p.name + p.description + p.specs.join(" ")) ? "PETG, resistente a água e calor" : "PLA de origem vegetal, atóxico"}</li>
               </ul>
             </Acc>
             <Acc title="Pagamento e entrega">

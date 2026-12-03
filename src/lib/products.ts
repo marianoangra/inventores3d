@@ -5278,8 +5278,8 @@ export const PRODUCTS: Product[] = [
     price: 39.9,
     short: "10 espetos com nome da erva em relevo. Não desbota na chuva.",
     description:
-      "Dez espetos de 14 cm com o nome da erva em relevo branco: Manjericão, Alecrim, Hortelã, Salsinha, Cebolinha, Coentro, Tomilho, Orégano, Pimenta e Tomate. Não desbotam como etiqueta de papel. Fotos do projeto 3D da peça.",
-    specs: ["5,6 x 14 x 0,4 cm","Nome em relevo de outra cor (não descasca)","Outros nomes: pergunte antes de comprar"],
+      "Dez espetos de 14 cm com o nome da erva em relevo branco: Manjericão, Alecrim, Hortelã, Salsinha, Cebolinha, Coentro, Tomilho, Orégano, Pimenta e Tomate. Feitas em PETG, que aguenta sol, chuva e rega sem amolecer nem desbotar como etiqueta de papel. Fotos do projeto 3D da peça.",
+    specs: ["5,6 x 14 x 0,4 cm","Material: PETG (resiste a sol e água)","Nome em relevo de outra cor (não descasca)","Outros nomes: pergunte antes de comprar"],
     colors: ["floresta","branco"],
   },
   {
