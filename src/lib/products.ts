@@ -17342,7 +17342,7 @@ export const PRODUCTS: Product[] = [
     short: "Três pneus guardando as canetas.",
     description:
       "Porta-canetas de 9 cm em formato de três pneus de corrida empilhados, com sulcos na banda e uma faixa colorida em cada pneu. Escolha a cor da faixa: vermelha, amarela ou branca. Fotos do projeto 3D da peça.",
-    specs: ["8,7 x 8,7 x 9 cm","Abertura de 6,7 cm","Faixas em outra cor"],
+    specs: ["8,7 x 8,7 x 9 cm","Abertura de 7,3 cm","Faixas em outra cor"],
     colors: ["grafite"],
   },
   {
