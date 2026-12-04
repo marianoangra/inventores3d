@@ -18354,6 +18354,31 @@ export const PRODUCTS: Product[] = [
     badge: "Personalizado",
     personalize: "Nome (até 8 letras)",
   },
+  // ── lote 39 (04/12/2026): 2 produtos — fotos são render do projeto 3D
+  {
+    slug: "escultura-toro-torcido",
+    name: "Escultura toro torcido",
+    category: "setup",
+    art: "box",
+    price: 36.9,
+    short: "Um anel que parece girar.",
+    description:
+      "Escultura de mesa de 13,4 cm em forma de anel com perfil de três lóbulos que gira ao longo da volta, criando um efeito de torção contínua. Fotos do projeto 3D da peça.",
+    specs: ["13,8 x 13,2 x 3,8 cm","13,4 cm de diâmetro","3,2 cm de altura"],
+    colors: ["prata","dourado","cobre"],
+  },
+  {
+    slug: "kit-cortador-e-carimbo-de-biscoito-pomba-do-batizado",
+    name: "Kit cortador e carimbo de biscoito pomba do batizado",
+    category: "confeitaria",
+    art: "box",
+    price: 26.9,
+    short: "A pomba do batizado, cortada e carimbada.",
+    description:
+      "Cortador em formato de pomba e carimbo do mesmo formato, de asas abertas, com o olho, o traço das asas e \"Batizado\" em letra cursiva. Corte e carimbe: o desenho sai certinho dentro do biscoito. Fotos do projeto 3D da peça.",
+    specs: ["17,4 x 5,1 x 3 cm","Pomba de 7,4 cm","Altura do cortador: 1,4 cm"],
+    colors: ["azul","rosa","branco"],
+  },
 ];
 
 export const getProduct = (slug: string) => PRODUCTS.find((p) => p.slug === slug);
