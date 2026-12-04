@@ -17269,7 +17269,7 @@ export const PRODUCTS: Product[] = [
     name: "Semáforo de largada decorativo de mesa",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 39.9,
     short: "As cinco luzes vermelhas na sua mesa.",
     description:
       "Enfeite de mesa de 12 cm em formato de semáforo de largada, com as cinco colunas de luzes em relevo vermelho, encaixado numa base com \"Largada\". Não acende: é decoração pra estante, setup e simulador de corrida. Fotos do projeto 3D da peça.",
@@ -17305,7 +17305,7 @@ export const PRODUCTS: Product[] = [
     name: "Pódio de mesa 1-2-3 para miniaturas",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 36.9,
     short: "O pódio da sua coleção.",
     description:
       "Pódio de mesa de 23 cm com três degraus e os números 1, 2 e 3 em relevo amarelo na frente. Cada degrau tem 7,6 x 4,2 cm, pra expor miniaturas de carro, bonecos e troféus pequenos. Fotos do projeto 3D da peça.",
@@ -17317,7 +17317,7 @@ export const PRODUCTS: Product[] = [
     name: "Rampa expositora para 5 miniaturas",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 44.9,
     short: "Cinco carrinhos em exposição.",
     description:
       "Expositor em escada com 5 degraus pra miniaturas de carro na escala 1:64 (carrinhos de até 7,8 cm). Cada degrau tem um batente na frente que não deixa o carrinho rolar. Fotos do projeto 3D da peça.",
@@ -17341,7 +17341,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-canetas pilha de pneus de corrida",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 44.9,
     short: "Três pneus guardando as canetas.",
     description:
       "Porta-canetas de 9 cm em formato de três pneus de corrida empilhados, com sulcos na banda e uma faixa colorida em cada pneu. Escolha a cor da faixa: vermelha, amarela ou branca. Fotos do projeto 3D da peça.",
