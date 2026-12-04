@@ -3,6 +3,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { PRODUCTS, CATEGORIES, COLORS } from "@/lib/products";
+import { SECOES_PERSONALIZADOS, ehPersonalizado, secaoDe } from "@/lib/personalizados";
+import { STORE } from "@/lib/config";
 import ProductCard from "@/components/ProductCard";
 import { IconSearch, IconX } from "@/components/Icons";
 
@@ -49,8 +51,11 @@ export default function Catalog() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [term]);
 
+  // A aba Personalizados junta tudo que leva nome ou marca, de qualquer categoria.
+  const personalizados = cat?.id === "personalizados";
+
   const list = useMemo(() => {
-    let l = PRODUCTS.filter((p) => !cat || p.category === cat.id);
+    let l = PRODUCTS.filter((p) => !cat || (cat.id === "personalizados" ? ehPersonalizado(p) : p.category === cat.id));
     if (q.trim()) {
       const t = norm(q.trim());
       l = l.filter((p) =>
@@ -62,6 +67,14 @@ export default function Catalog() {
     else l = [...l].sort((a, b) => Number(!!b.bestseller) - Number(!!a.bestseller));
     return l;
   }, [cat, q, sort]);
+
+  // Sem busca e na ordem padrão, a aba Personalizados aparece separada por tema.
+  const secoes = useMemo(() => {
+    if (!personalizados || q.trim() || sort !== "rel") return null;
+    return SECOES_PERSONALIZADOS.map((s) => ({ ...s, itens: list.filter((p) => secaoDe(p) === s.id) })).filter((s) => s.itens.length);
+  }, [personalizados, list, q, sort]);
+
+  const zapSobMedida = `https://wa.me/${STORE.whatsapp}?text=${encodeURIComponent("Oi! Vim pelo site da Inventores 3D e quero um orçamento de peça personalizada / sob medida: ")}`;
 
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6 pt-8 sm:pt-12">
@@ -115,12 +128,47 @@ export default function Catalog() {
         </div>
       </div>
 
+      {personalizados && (
+        <div className="mt-6 rounded-3xl bg-ink text-white p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center gap-4">
+          <div className="flex-1">
+            <p className="font-display text-xl sm:text-2xl font-bold">Não achou? A gente faz sob medida.</p>
+            <p className="text-white/75 mt-1 text-sm sm:text-base">
+              Peça de reposição, suporte, adaptador, placa de aviso ou brinde com a sua marca. Mande a ideia ou uma foto que a gente passa o orçamento.
+            </p>
+          </div>
+          <a href={zapSobMedida} target="_blank" rel="noopener" className="shrink-0 rounded-full bg-white text-ink font-semibold px-6 h-12 inline-flex items-center justify-center">
+            Pedir orçamento no WhatsApp
+          </a>
+        </div>
+      )}
+
       <p className="text-sm text-muted mt-5">
         {list.length} {list.length === 1 ? "produto" : "produtos"}
         {q && <> para “{q}”</>}
       </p>
 
-      {list.length === 0 ? (
+      {secoes ? (
+        <>
+          <nav aria-label="Temas" className="mt-3 flex flex-wrap gap-1.5">
+            {secoes.map((s) => (
+              <a key={s.id} href={`#p-${s.id}`} className="rounded-full bg-white border border-line hover:border-ink/30 px-3 h-9 inline-flex items-center text-sm font-medium">
+                {s.label} <span className="text-muted ml-1.5">{s.itens.length}</span>
+              </a>
+            ))}
+          </nav>
+          {secoes.map((s) => (
+            <section key={s.id} id={`p-${s.id}`} className="mt-10 scroll-mt-48 lg:scroll-mt-36">
+              <h2 className="font-display text-2xl sm:text-3xl font-bold tracking-tight">{s.label}</h2>
+              <p className="text-muted mt-1">{s.desc}</p>
+              <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-4 mt-4">
+                {s.itens.map((p, i) => (
+                  <ProductCard key={p.slug} p={p} i={i} />
+                ))}
+              </div>
+            </section>
+          ))}
+        </>
+      ) : list.length === 0 ? (
         <div className="text-center py-20">
           <p className="font-display text-2xl font-bold">Nada por aqui</p>
           <p className="text-muted mt-2">Tente outra palavra ou veja todas as categorias.</p>

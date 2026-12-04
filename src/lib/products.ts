@@ -32,7 +32,7 @@ export const CATEGORIES: { id: Category; label: string; desc: string }[] = [
   { id: "fidget", label: "Fidget & Antiestresse", desc: "Pra mão que não para quieta" },
   { id: "chaveiros", label: "Chaveiros", desc: "Mini articulados pra levar junto" },
   { id: "kits", label: "Kits & Festas", desc: "Lembrancinhas e caixas surpresa" },
-  { id: "personalizados", label: "Personalizados", desc: "Com nome, foto ou do seu jeito" },
+  { id: "personalizados", label: "Personalizados", desc: "Com nome ou marca: pro seu negócio, fé, escola, festa, pet e casa" },
   { id: "setup", label: "Setup & Casa", desc: "Suportes e organizadores pra mesa" },
   { id: "cozinha", label: "Mesa, Churrasco & Lanchonete", desc: "Porta-guardanapos, paliteiros, churrasco e balcão em PETG, muitos com o seu nome" },
   { id: "comercio", label: "Placas pra Comércio", desc: "Aberto/fechado, horário, banheiro, mesa e vitrine pra sua loja" },
