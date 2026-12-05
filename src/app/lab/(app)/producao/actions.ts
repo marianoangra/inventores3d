@@ -42,18 +42,19 @@ export async function addJob(_: FormState, f: FormData): Promise<FormState> {
 /** Avança a ordem: fila → imprimindo → pronto (desconta filamento) → entregue. */
 export async function advanceJob(_: FormState, f: FormData): Promise<FormState> {
   const supabase = await createClient();
-  const { data: job } = await supabase.from("production_jobs").select("id, status, filament_id, grams").eq("id", s(f, "id")).maybeSingle();
+  const { data: job } = await supabase.from("production_jobs").select("id, status, filament_id, grams, finished_at").eq("id", s(f, "id")).maybeSingle();
   if (!job) return { error: "Ordem não encontrada." };
   const next = NEXT_STATUS[job.status as JobStatus];
   if (!next) return { error: "Essa ordem já foi entregue." };
   const now = new Date().toISOString();
-  const stamp = next === "imprimindo" ? { started_at: now } : next === "pronto" ? { finished_at: now } : { delivered_at: now };
+  const stamp = next === "imprimindo" ? { started_at: now } : next === "pronto" ? { finished_at: job.finished_at ?? now } : { delivered_at: now };
   // só avança se ninguém mexeu antes (evita descontar filamento duas vezes com clique duplo)
   const { data: moved, error } = await supabase.from("production_jobs").update({ status: next, ...stamp }).eq("id", job.id).eq("status", job.status).select("id");
   if (error) return { error: "Não deu pra atualizar." };
   if (!moved?.length) return { ok: "Já estava atualizada." };
   let msg = next === "imprimindo" ? "Bora imprimir!" : next === "pronto" ? "Pronto!" : "Entregue!";
-  if (next === "pronto" && job.filament_id && Number(job.grams) > 0) {
+  // finished_at já preenchido = filamento já descontado (a ordem voltou de coluna no quadro da fila)
+  if (next === "pronto" && !job.finished_at && job.filament_id && Number(job.grams) > 0) {
     const { data: fil } = await supabase.from("filaments").select("grams_left").eq("id", job.filament_id).maybeSingle();
     const left = deductStock(fil?.grams_left === null || fil?.grams_left === undefined ? null : Number(fil.grams_left), Number(job.grams));
     if (left !== null) {

@@ -17,6 +17,7 @@ import { listingRef, queueNote } from "@/lib/admin/fila";
 import { advanceJob } from "@/app/lab/(app)/producao/actions";
 import { getWaOrder, KINDS, PLATFORMS, STAGES, STAT_CHANNELS } from "@/lib/admin/data";
 import type { FormState } from "@/components/lab/ActionForm";
+import { deductStock, type JobStatus } from "@/lib/lab/production";
 
 const DENIED: FormState = { error: "Sem permissão." };
 async function owner() {
@@ -283,6 +284,45 @@ export async function moveQueueJob(prev: FormState, f: FormData): Promise<FormSt
   const r = await advanceJob(prev, f);
   revalidatePath("/admin", "layout");
   return r.ok === "Entregue!" ? { ok: "Despachado!" } : r;
+}
+
+const BOARD: JobStatus[] = ["fila", "imprimindo", "pronto", "entregue"];
+
+/**
+ * Quadro (arrastar o cartão): leva a ordem direto pra qualquer coluna, pra frente ou pra trás.
+ * O filamento é descontado uma vez só, na 1ª vez que a ordem fica pronta (finished_at marca isso); voltar não devolve.
+ */
+export async function setQueueStatus(id: string, to: JobStatus): Promise<FormState> {
+  if (!(await owner())) return DENIED;
+  if (!isId(id) || !BOARD.includes(to)) return { error: "Ordem não encontrada." };
+  const supabase = await createClient();
+  const { data: job } = await supabase.from("production_jobs").select("id, status, filament_id, grams, started_at, finished_at").eq("id", id).maybeSingle();
+  if (!job) return { error: "Ordem não encontrada." };
+  if (job.status === to) return { ok: "Já estava aí." };
+  const now = new Date().toISOString();
+  const from = BOARD.indexOf(job.status as JobStatus);
+  const goal = BOARD.indexOf(to);
+  const patch: Record<string, string | null> = { status: to };
+  if (goal >= 1 && !job.started_at) patch.started_at = now;
+  const firstFinish = goal >= 2 && !job.finished_at;
+  if (firstFinish) patch.finished_at = now;
+  patch.delivered_at = to === "entregue" ? now : null;
+  // só move se ninguém mexeu antes (clique duplo / outra aba)
+  const { data: moved, error } = await supabase.from("production_jobs").update(patch).eq("id", id).eq("status", job.status).select("id");
+  if (error) return { error: "Não deu pra mover." };
+  if (!moved?.length) return { error: "Essa ordem mudou em outra tela. Recarregue a página." };
+  let msg = to === "fila" ? "Voltou pra fila." : to === "imprimindo" ? "Bora imprimir!" : to === "pronto" ? "Pronto!" : "Despachado!";
+  if (goal < from) msg = `Voltou pra "${to === "fila" ? "Para imprimir" : to === "imprimindo" ? "Imprimindo" : "Pronto"}".`;
+  if (firstFinish && job.filament_id && Number(job.grams) > 0) {
+    const { data: fil } = await supabase.from("filaments").select("grams_left").eq("id", job.filament_id).maybeSingle();
+    const left = deductStock(fil?.grams_left === null || fil?.grams_left === undefined ? null : Number(fil.grams_left), Number(job.grams));
+    if (left !== null) {
+      await supabase.from("filaments").update({ grams_left: left }).eq("id", job.filament_id);
+      msg += ` Descontei ${Number(job.grams)} g do rolo.`;
+    }
+  }
+  revalidatePath("/lab", "layout");
+  return done(msg);
 }
 
 /** Corrige a observação (cor, cliente, nº do pedido) e cola o link do anúncio. */
