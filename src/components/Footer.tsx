@@ -42,13 +42,13 @@ export default function Footer() {
         <div className="text-sm space-y-2.5">
           <p className="font-semibold text-white mb-3">Loja</p>
           <Link href="/produtos" className="block hover:text-white">Todos os produtos</Link>
-          <Link href="/produtos?c=invencoes" className="block hover:text-white">Invenções</Link>
-          <Link href="/produtos?c=articulados" className="block hover:text-white">Articulados</Link>
-          <Link href="/produtos?c=kits" className="block hover:text-white">Lembrancinhas de festa</Link>
-          <Link href="/produtos?c=personalizados" className="block hover:text-white">Personalizados</Link>
-          <Link href="/produtos?c=setup" className="block hover:text-white">Setup &amp; Casa</Link>
-          <Link href="/produtos?c=natal" className="block hover:text-white">Natal</Link>
-          <Link href="/produtos?c=confeitaria" className="block hover:text-white">Confeitaria</Link>
+          <Link href="/categoria/invencoes" className="block hover:text-white">Invenções</Link>
+          <Link href="/categoria/brinquedos-articulados" className="block hover:text-white">Articulados</Link>
+          <Link href="/categoria/lembrancinhas-de-festa" className="block hover:text-white">Lembrancinhas de festa</Link>
+          <Link href="/categoria/personalizados-com-nome" className="block hover:text-white">Personalizados</Link>
+          <Link href="/categoria/casa-e-organizacao" className="block hover:text-white">Setup &amp; Casa</Link>
+          <Link href="/categoria/natal" className="block hover:text-white">Natal</Link>
+          <Link href="/categoria/cortadores-e-carimbos-de-biscoito" className="block hover:text-white">Confeitaria</Link>
         </div>
         <div className="text-sm space-y-2.5">
           <p className="font-semibold text-white mb-3">Ajuda</p>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { urlCategoria } from "@/lib/seo-categorias";
 import Link from "next/link";
 import { Suspense } from "react";
 import { PRODUCTS, CATEGORIES } from "@/lib/products";
@@ -24,7 +25,7 @@ function CatalogoEstatico() {
         if (!itens.length) return null;
         return (
           <section key={c.id} className="mt-8">
-            <h2 className="font-display text-2xl font-bold">{c.label}</h2>
+            <h2 className="font-display text-2xl font-bold"><Link href={urlCategoria(c.id)} className="hover:underline">{c.label}</Link></h2>
             <ul className="mt-2 grid gap-1 sm:grid-cols-2 lg:grid-cols-3 text-sm">
               {itens.map((p) => (
                 <li key={p.slug}>

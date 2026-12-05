@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { urlCategoria } from "@/lib/seo-categorias";
 import { PRODUCTS, CATEGORIES } from "@/lib/products";
 import type { Art } from "@/lib/products";
 import ProductCard from "@/components/ProductCard";
@@ -130,7 +131,7 @@ export default function Home() {
             return (
               <Link
                 key={c.id}
-                href={`/produtos?c=${c.id}`}
+                href={urlCategoria(c.id)}
                 className="group snap-start shrink-0 w-[46%] sm:w-[30%] lg:w-auto rounded-[var(--radius-card)] p-4 flex flex-col transition hover:-translate-y-1"
                 style={{ background: a.bg }}
               >

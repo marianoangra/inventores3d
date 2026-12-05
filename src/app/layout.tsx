@@ -11,10 +11,10 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(STORE.url),
-  title: { default: "Inventores 3D — Invenções próprias impressas em 3D", template: "%s | Inventores 3D" },
+  title: { default: "Inventores 3D — Personalizados, placas e topos de bolo impressos em 3D", template: "%s | Inventores 3D" },
   description:
-    "Invenções próprias impressas em 3D: Rok-Cooler foguete, Snap-Pong, brinquedos articulados e personalizados sob encomenda. Frete grátis acima de R$199.",
-  keywords: ["invenções impressão 3d", "cooler foguete", "jogo de pong de lata", "boneco colecionável 3d", "dragão articulado", "brinquedo impressão 3d", "chaveiro articulado", "fidget 3d", "lembrancinha festa infantil", "axolote articulado"],
+    "Placas de porta com nome, topos de bolo, cortadores de biscoito, artigos católicos, brindes com a marca da sua empresa e enfeites de Natal, impressos em 3D sob encomenda.",
+  keywords: ["impressão 3d personalizada", "placa de porta com nome", "topo de bolo personalizado", "cortador de biscoito 3d", "carimbo de biscoito", "lembrancinha de batizado", "brindes personalizados para empresa", "enfeite de natal 3d", "artigos católicos", "loja de impressão 3d"],
   openGraph: { type: "website", locale: "pt_BR", siteName: STORE.name, url: STORE.url },
   alternates: { canonical: "/" },
 };

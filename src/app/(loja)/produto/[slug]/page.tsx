@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { urlCategoria } from "@/lib/seo-categorias";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { PRODUCTS, CATEGORIES, getProduct } from "@/lib/products";
@@ -59,7 +60,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
       <nav className="text-sm text-muted flex items-center gap-1.5 mb-5" aria-label="Você está em">
         <Link href="/" className="hover:text-ink">Início</Link>
         <span>/</span>
-        <Link href={`/produtos?c=${cat.id}`} className="hover:text-ink">{cat.label}</Link>
+        <Link href={urlCategoria(cat.id)} className="hover:text-ink">{cat.label}</Link>
         <span>/</span>
         <span className="text-ink truncate">{p.name}</span>
       </nav>
