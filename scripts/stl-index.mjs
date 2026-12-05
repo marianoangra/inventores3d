@@ -21,7 +21,10 @@ for (const lote of fs.readdirSync(ML).filter((d) => /^lote\d+$/.test(d)).sort((a
     const names = new Set();
     // ml/print/<lote>/<slug>.stl = o produto INTEIRO já montado pra imprimir (ex.: kit de plaquinhas em 2 mesas e 2 cores):
     // vale sozinho no lugar das peças soltas do render; o projeto pronto vai no Blob como stl/<lote>/<slug>.3mf
-    if (fs.existsSync(path.join(ML, "print", lote, `${slug}.stl`))) names.add(slug);
+    // ml/print/<lote>/<slug>.partes.json = o produto em várias mesas (ex.: kit de estrelas, 1 arquivo por cor): ["estrelas-verdes", …]
+    const partes = path.join(ML, "print", lote, `${slug}.partes.json`);
+    if (fs.existsSync(partes)) for (const n of JSON.parse(fs.readFileSync(partes, "utf8"))) names.add(n);
+    else if (fs.existsSync(path.join(ML, "print", lote, `${slug}.stl`))) names.add(slug);
     else for (const s of Array.isArray(scenes) ? scenes : []) for (const o of s.objs ?? []) if (!isProp(o)) names.add(o.stl);
     const list = [];
     for (const n of names) {
