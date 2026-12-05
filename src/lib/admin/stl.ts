@@ -36,16 +36,23 @@ export type StlInfo = { slug: string; product: string; exact: boolean; files: St
  */
 export function stlFor(description: string, notes: string | null): StlInfo | null {
   if (!key()) return null;
+  // Arquivo feito para UMA venda (ex.: placa com o nome do cliente): "arquivo: <chave do índice>" nas observações vale acima de tudo.
+  const own = notes?.match(/arquivo:\s*([\w-]+)/i)?.[1];
+  if (own && INDEX[own]?.length) return signed({ slug: own, name: getProduct(own)?.name ?? own }, true, INDEX[own]);
   const mlb = notes ? listingRef(notes) : null;
   const exactSlug = mlb ? ML[mlb] : undefined;
   const product = exactSlug ? { slug: exactSlug, name: getProduct(exactSlug)?.name ?? exactSlug } : matchProduct(description, PRODUCTS);
   const list = product ? INDEX[product.slug] : undefined;
   if (!product || !list?.length) return null;
+  return signed(product, Boolean(exactSlug), list);
+}
+
+function signed(product: { slug: string; name: string }, exact: boolean, list: { p: string; kb: number }[]): StlInfo {
   const exp = Math.floor(Date.now() / 1000) + TTL_S;
   return {
     slug: product.slug,
     product: product.name,
-    exact: Boolean(exactSlug),
+    exact,
     files: list.map(({ p, kb }) => {
       const url = `${STORE.url}/api/stl/${exp}/${sign(exp, p)}/${p}`;
       // o Bambu Studio só abre 3MF por link: a rota converte o STL na hora
