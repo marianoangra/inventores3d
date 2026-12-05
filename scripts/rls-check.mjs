@@ -79,7 +79,7 @@ try {
   check(!!mo.error || mo.data.length === 0, "usuário logado não lê pedidos do ML");
 
   // sala de vendas: parceiros, comissões, pedidos do WhatsApp, canais e plano são só do servidor
-  for (const t of ["admin_partners", "admin_partner_clicks", "admin_partner_orders", "store_wa_orders", "admin_channel_stats", "admin_tasks"]) {
+  for (const t of ["admin_partners", "admin_partner_clicks", "admin_partner_orders", "store_wa_orders", "admin_channel_stats", "admin_tasks", "admin_product_photos"]) {
     const r = await A.c.from(t).select("*").limit(1);
     check(!!r.error || r.data.length === 0, `usuário logado não lê ${t}`);
   }

@@ -7,7 +7,7 @@ import { Field, Select } from "@/components/admin/fields";
 import type { JobStatus } from "@/lib/lab/production";
 import type { Urgency } from "@/lib/admin/fila";
 import type { StlInfo } from "@/lib/admin/stl";
-import { addQueueSale, editQueueNotes, removeQueueJob, setQueueStatus } from "../actions";
+import { addQueueSale, editQueueNotes, removeQueueJob, setProductPhoto, setQueueStatus } from "../actions";
 
 // Quadro estilo Trello: 4 listas lado a lado, cartão pequeno que se arrasta, detalhes ao clicar.
 
@@ -27,6 +27,8 @@ export type BoardCard = {
   listingRaw: string | null;
   stl: StlInfo | null;
   sentOn: string | null; // "05/12"
+  /** foto real do PRODUTO (uma por produto): taken = dia AAAA-MM-DD ou null */
+  photo: { key: string; label: string; taken: string | null };
 };
 
 const LISTS: { status: JobStatus; title: string; empty: string }[] = [
@@ -47,7 +49,10 @@ const LABEL: Record<Urgency, string> = {
 };
 
 export default function Board({ cards, names, channels, today, soonDue }: { cards: BoardCard[]; names: string[]; channels: [string, string][]; today: string; soonDue: string }) {
-  const [list, move] = useOptimistic(cards, (cur, m: { id: string; to: JobStatus }) => cur.map((c) => (c.id === m.id ? { ...c, status: m.to } : c)));
+  type Change = { id: string; to: JobStatus } | { key: string; taken: string | null };
+  const [list, change] = useOptimistic(cards, (cur, m: Change) =>
+    "key" in m ? cur.map((c) => (c.photo.key === m.key ? { ...c, photo: { ...c.photo, taken: m.taken } } : c)) : cur.map((c) => (c.id === m.id ? { ...c, status: m.to } : c)),
+  );
   const [, start] = useTransition();
   const [drag, setDrag] = useState<string | null>(null);
   const [over, setOver] = useState<JobStatus | null>(null);
@@ -65,11 +70,23 @@ export default function Board({ cards, names, channels, today, soonDue }: { card
     const c = list.find((x) => x.id === id);
     if (!c || c.status === to) return;
     start(async () => {
-      move({ id, to });
+      change({ id, to });
       try {
         setToast(await setQueueStatus(id, to));
       } catch {
         setToast({ error: "Não deu pra mover. Confira a internet e tente de novo." });
+      }
+    });
+  };
+
+  const togglePhoto = (c: BoardCard) => {
+    const taken = !c.photo.taken;
+    start(async () => {
+      change({ key: c.photo.key, taken: taken ? new Date().toISOString().slice(0, 10) : null });
+      try {
+        setToast(await setProductPhoto(c.photo.key, c.photo.label, taken));
+      } catch {
+        setToast({ error: "Não deu pra salvar a foto. Tente de novo." });
       }
     });
   };
@@ -124,6 +141,7 @@ export default function Board({ cards, names, channels, today, soonDue }: { card
                         setOver(null);
                       }}
                       onOpen={() => setOpenId(c.id)}
+                      onPhoto={() => togglePhoto(c)}
                     />
                   ))}
                   {!items.length && <li className="rounded-xl border border-dashed border-lab-line px-3 py-4 text-center text-xs text-lab-muted">{empty}</li>}
@@ -146,7 +164,7 @@ export default function Board({ cards, names, channels, today, soonDue }: { card
       )}
 
       <Modal open={!!open} onClose={() => setOpenId(null)} title={open?.title ?? ""}>
-        {open && <CardDetail c={open} onMove={(to) => moveTo(open.id, to)} />}
+        {open && <CardDetail c={open} onMove={(to) => moveTo(open.id, to)} onPhoto={() => togglePhoto(open)} />}
       </Modal>
 
       <Modal open={adding} onClose={() => setAdding(false)} title="Pôr venda na fila">
@@ -179,11 +197,12 @@ export default function Board({ cards, names, channels, today, soonDue }: { card
   );
 }
 
-function MiniCard({ c, dragging, onDragStart, onDragEnd, onOpen }: { c: BoardCard; dragging: boolean; onDragStart: (e: React.DragEvent) => void; onDragEnd: () => void; onOpen: () => void }) {
+function MiniCard({ c, dragging, onDragStart, onDragEnd, onOpen, onPhoto }: { c: BoardCard; dragging: boolean; onDragStart: (e: React.DragEvent) => void; onDragEnd: () => void; onOpen: () => void; onPhoto: () => void }) {
   const sent = c.status === "entregue";
   const hot = !sent && (c.urgency === "atrasado" || c.urgency === "hoje");
   return (
-    <li>
+    <li className="relative">
+      <PhotoTag taken={c.photo.taken} onClick={onPhoto} className="absolute right-2 top-2 z-10" />
       <button
         draggable
         onDragStart={onDragStart}
@@ -191,7 +210,7 @@ function MiniCard({ c, dragging, onDragStart, onDragEnd, onOpen }: { c: BoardCar
         onClick={onOpen}
         className={`block w-full cursor-grab rounded-xl border bg-lab-card px-3 py-2 text-left shadow-[0_1px_0_rgba(0,0,0,0.08)] hover:border-brand/60 active:cursor-grabbing ${hot ? "border-coral" : "border-transparent"} ${dragging ? "opacity-40" : ""}`}
       >
-        <span className="flex flex-wrap items-center gap-1.5">
+        <span className="flex flex-wrap items-center gap-1.5 pr-[4.5rem]">
           {sent ? (
             <span className="rounded px-1.5 py-px text-[11px] font-bold bg-mint/15 text-mint">Saiu {c.sentOn ?? ""}</span>
           ) : (
@@ -224,7 +243,7 @@ function MiniCard({ c, dragging, onDragStart, onDragEnd, onOpen }: { c: BoardCar
   );
 }
 
-function CardDetail({ c, onMove }: { c: BoardCard; onMove: (to: JobStatus) => void }) {
+function CardDetail({ c, onMove, onPhoto }: { c: BoardCard; onMove: (to: JobStatus) => void; onPhoto: () => void }) {
   const sent = c.status === "entregue";
   return (
     <div className="space-y-5">
@@ -241,6 +260,19 @@ function CardDetail({ c, onMove }: { c: BoardCard; onMove: (to: JobStatus) => vo
       </div>
 
       {c.notes && <p className="rounded-xl bg-lab-soft px-3 py-2 text-[15px]">{c.notes}</p>}
+
+      <div className={`flex flex-wrap items-center justify-between gap-3 rounded-2xl border px-3 py-2.5 ${c.photo.taken ? "border-mint/40 bg-mint/10" : "border-sun bg-sun/15"}`}>
+        <p className="text-sm">
+          {c.photo.taken ? (
+            <>📷 <b>Foto ok</b> · {c.photo.label} já tem foto real ({c.photo.taken.slice(8, 10)}/{c.photo.taken.slice(5, 7)}).</>
+          ) : (
+            <>📷 <b>Falta foto</b> · quando sair da impressora, fotografe e marque. Vale pra todo cartão de {c.photo.label}.</>
+          )}
+        </p>
+        <button onClick={onPhoto} className={`h-9 rounded-full px-3 text-sm font-semibold ${c.photo.taken ? "text-lab-muted hover:bg-lab-soft" : "bg-ink text-white hover:bg-ink/85"}`}>
+          {c.photo.taken ? "Desmarcar" : "Tirei a foto"}
+        </button>
+      </div>
 
       <div>
         <p className="mb-1.5 text-xs font-semibold uppercase tracking-wide text-lab-muted">Mover para</p>
@@ -347,5 +379,18 @@ function Modal({ open, onClose, title, children }: { open: boolean; onClose: () 
         {children}
       </div>
     </dialog>
+  );
+}
+
+/** Tag do cartão: clique marca/desmarca a foto do produto sem abrir o cartão. */
+function PhotoTag({ taken, onClick, className = "" }: { taken: string | null; onClick: () => void; className?: string }) {
+  return (
+    <button
+      onClick={onClick}
+      title={taken ? "Esse produto já tem foto real. Clique pra desmarcar." : "Ainda não tem foto real desse produto. Clique quando fotografar."}
+      className={`rounded px-1.5 py-px text-[11px] font-bold ${taken ? "bg-mint/15 text-mint hover:bg-mint/25" : "bg-sun text-ink hover:brightness-95"} ${className}`}
+    >
+      {taken ? "📷 foto ok" : "📷 tirar foto"}
+    </button>
   );
 }

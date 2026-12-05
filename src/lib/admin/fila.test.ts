@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { byDue, daysUntil, listingRef, matchProduct, mlLinks, queueNote, urgency, urgencyLabel } from "./fila";
+import { byDue, daysUntil, listingRef, matchProduct, mlLinks, queueNote, urgency, urgencyLabel, photoKey } from "./fila";
 
 describe("fila de impressão", () => {
   const today = "2026-12-01";
@@ -74,5 +74,15 @@ describe("links do ML", () => {
     expect(mlLinks(n)).toEqual({ sale: "https://www.mercadolivre.com.br/vendas/2000016373627033/detalhe", listing: "https://produto.mercadolivre.com.br/MLB-5629417357" });
     expect(mlLinks("Shopee · Ana")).toEqual({ sale: null, listing: null });
     expect(mlLinks(null)).toEqual({ sale: null, listing: null });
+  });
+});
+
+describe("photoKey", () => {
+  it("usa o slug do produto quando a ordem casou", () => {
+    expect(photoKey("carimbo-meu-batizado", "Carimbo Meu Batizado Azul")).toBe("carimbo-meu-batizado");
+  });
+  it("sem produto: mesmo nome = mesma chave, ignora acento, caixa e quantidade", () => {
+    expect(photoKey(null, "Nó Trifólio Dourado")).toBe(photoKey(undefined, "no trifolio dourado"));
+    expect(photoKey(null, "2× Estrela de Belém")).toBe("nome:estrela-belem");
   });
 });

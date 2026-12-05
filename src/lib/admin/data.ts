@@ -57,6 +57,13 @@ export async function listQueue(): Promise<QueueJob[]> {
   });
 }
 
+/** Produtos que já têm foto real (chave → dia). Tabela só do servidor. */
+export async function listPhotoKeys(): Promise<Map<string, string>> {
+  await requireOwner();
+  const { data } = await createAdminClient().from("admin_product_photos").select("product_key, taken_at");
+  return new Map((data ?? []).map((r: Row) => [String(r.product_key), String(r.taken_at)]));
+}
+
 // ---- parceiros ----
 export const STAGES = ["lista", "contatado", "respondeu", "amostra", "postou", "ativo", "pausado"] as const;
 export type Stage = (typeof STAGES)[number];

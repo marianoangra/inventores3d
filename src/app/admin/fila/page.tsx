@@ -5,8 +5,8 @@ import { todayBR } from "@/lib/lab/results";
 import { fmtMinutes } from "@/lib/lab/production";
 import { PRODUCTS } from "@/lib/products";
 import { SALES_CHANNEL_DOT, SALES_CHANNEL_LABEL, SALES_CHANNEL_SHORT, SALES_CHANNELS, salesChannel } from "@/lib/admin/channels";
-import { byDue, mlLinks, urgency, urgencyLabel } from "@/lib/admin/fila";
-import { daysAgo, listQueue, requireOwner } from "@/lib/admin/data";
+import { byDue, mlLinks, photoKey, urgency, urgencyLabel } from "@/lib/admin/fila";
+import { daysAgo, listPhotoKeys, listQueue, requireOwner } from "@/lib/admin/data";
 import { stlFor } from "@/lib/admin/stl";
 import Board, { type BoardCard } from "./Board";
 
@@ -18,13 +18,15 @@ const plus = (today: string, n: number) => daysAgo(-n, today);
 export default async function Fila() {
   await requireOwner();
   const today = todayBR();
-  const [jobs, parts] = await Promise.all([listQueue(), listParts()]);
+  const [jobs, parts, photos] = await Promise.all([listQueue(), listParts(), listPhotoKeys()]);
   const names = [...new Set([...parts.map((p) => p.name), ...PRODUCTS.map((p) => p.name)])];
   const open = jobs.filter((j) => j.status !== "entregue").sort(byDue);
   const sent = jobs.filter((j) => j.status === "entregue").sort((a, b) => ((b.deliveredAt ?? "") < (a.deliveredAt ?? "") ? -1 : 1));
   const cards: BoardCard[] = [...open, ...sent].map((j) => {
     const ml = mlLinks(j.notes);
     const ch = j.channel ? salesChannel(j.channel, j.origin) : null;
+    const stl = stlFor(j.description, j.notes);
+    const key = photoKey(stl?.slug, j.description);
     return {
       id: j.id,
       status: j.status,
@@ -39,7 +41,8 @@ export default async function Fila() {
       saleUrl: ml.sale,
       listingUrl: ml.listing,
       listingRaw: ml.listing,
-      stl: j.status === "entregue" ? null : stlFor(j.description, j.notes),
+      stl: j.status === "entregue" ? null : stl,
+      photo: { key, label: stl?.product ?? j.description, taken: photos.get(key)?.slice(0, 10) ?? null },
       sentOn: j.deliveredAt ? day(j.deliveredAt.slice(0, 10)) : null,
     };
   });
@@ -47,6 +50,7 @@ export default async function Fila() {
   const machine = open.filter((j) => j.status !== "pronto").reduce((s, j) => s + j.printMinutes, 0);
   const noTime = open.filter((j) => j.status !== "pronto" && !j.printMinutes).length;
 
+  const missing = new Set(cards.filter((c) => !c.photo.taken).map((c) => c.photo.key)).size;
   const hours = machine ? fmtMinutes(machine) + (noTime ? "+" : "") : noTime ? "?" : "0";
 
   return (
@@ -64,6 +68,9 @@ export default async function Fila() {
         </div>
         <p className="text-sm text-lab-muted">
           <span className="font-semibold text-lab-text">{hours}</span> de máquina na fila
+          <span className="ml-3" title="Produtos com foto real tirada (uma por produto)">
+            📷 <span className="font-semibold text-lab-text">{photos.size}</span> com foto{missing > 0 && <> · <span className="font-semibold text-lab-text">{missing}</span> da fila sem foto</>}
+          </span>
           {urgent.length > 0 && (
             <span className="ml-3 rounded-full bg-coral px-2.5 py-0.5 text-xs font-bold text-white">
               {urgent.length === 1 ? "1 sai hoje" : `${urgent.length} saem hoje`}

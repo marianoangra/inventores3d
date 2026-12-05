@@ -325,6 +325,19 @@ export async function setQueueStatus(id: string, to: JobStatus): Promise<FormSta
   return done(msg);
 }
 
+/** Marca/desmarca "já tem foto real" do PRODUTO (vale pra todos os cartões dele). */
+export async function setProductPhoto(key: string, label: string, taken: boolean): Promise<FormState> {
+  if (!(await owner())) return DENIED;
+  const k = key.trim().slice(0, 160);
+  if (!/^(nome:)?[a-z0-9-]+$/.test(k)) return { error: "Produto não encontrado." };
+  const db = createAdminClient();
+  const { error } = taken
+    ? await db.from("admin_product_photos").upsert({ product_key: k, label: label.trim().slice(0, 120) || k }, { onConflict: "product_key", ignoreDuplicates: true })
+    : await db.from("admin_product_photos").delete().eq("product_key", k);
+  if (error) return { error: "Não deu pra salvar a foto." };
+  return done(taken ? "📷 Foto marcada para esse produto." : "Foto desmarcada.");
+}
+
 /** Corrige a observação (cor, cliente, nº do pedido) e cola o link do anúncio. */
 export async function editQueueNotes(_: FormState, f: FormData): Promise<FormState> {
   if (!(await owner())) return DENIED;

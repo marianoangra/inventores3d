@@ -93,3 +93,11 @@ export function mlLinks(notes: string | null): { sale: string | null; listing: s
     listing: mlb ? `https://produto.mercadolivre.com.br/${mlb}` : null,
   };
 }
+
+// ---- foto real do produto (uma por produto, não por venda) ----
+/** Mesmo produto = mesma chave: slug do site quando a ordem casou com um produto; senão o nome normalizado. */
+export function photoKey(slug: string | null | undefined, description: string): string {
+  if (slug) return slug;
+  const name = description.replace(/^\d+\s*[x×]\s*/i, "");
+  return "nome:" + tokens(name).join("-").slice(0, 120);
+}
