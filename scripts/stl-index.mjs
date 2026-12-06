@@ -7,8 +7,10 @@ import path from "node:path";
 
 const ML = "ml";
 const PROP_COLORS = new Set(["biscoito", "cabo", "madeira"]);
-const PROP_NAMES = new Set(["argola", "chave"]);
-const isProp = (o) => PROP_COLORS.has(o.cor) || String(o.cor).startsWith("x-") || o.stl.startsWith("x-") || PROP_NAMES.has(o.stl);
+// adereços de foto e poses de render (escova/cerdas do porta-escova, tela do celular, *_demo, *_pose dos articulados, aba aberta do chaveiro)
+const PROP_NAMES = new Set(["argola", "chave", "escova", "cerdas", "tela"]);
+const PROP_RE = /_(demo|pose|aberta)$/;
+const isProp = (o) => PROP_COLORS.has(o.cor) || String(o.cor).startsWith("x-") || o.stl.startsWith("x-") || PROP_NAMES.has(o.stl) || PROP_RE.test(o.stl);
 
 const index = {};
 let files = 0;
