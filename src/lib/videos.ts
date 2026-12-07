@@ -1535,6 +1535,10 @@ const COM_VIDEO = new Set<string>([
   "bota-de-natal-com-nome",
   "enfeite-natal-casal-com-nomes-e-ano",
   "kit-6-enfeites-floco-de-neve-com-nome",
+  "kit-6-marcadores-de-lugar-ceia-natal-com-nome",
+  "kit-6-marcadores-de-taca-natal-com-inicial",
+  "guirlanda-de-porta-natal-com-sobrenome",
+  "carimbo-biscoito-natal-com-nome-da-familia",
 ]);
 
 export const videoOf = (slug: string): string | null => (COM_VIDEO.has(slug) ? `/videos/${slug}.mp4` : null);
