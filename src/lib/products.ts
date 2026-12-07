@@ -13611,7 +13611,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 placas \"Peça aqui\" e \"Retire aqui\"",
     category: "cozinha",
     art: "box",
-    price: 36.9,
+    price: 82.9,
     short: "A fila sabe pra onde ir.",
     description:
       "Duas placas de balcão em pé, com base: uma mostra onde fazer o pedido e a outra onde retirar. A fila anda sozinha. Fotos do projeto 3D da peça.",
