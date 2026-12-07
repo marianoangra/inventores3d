@@ -5628,7 +5628,7 @@ const PRODUCTS_A: Product[] = [
     name: "Escultura nó trifólio",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 109.9,
     short: "Nó matemático sem começo nem fim, em PLA seda.",
     description:
       "O nó trifólio, forma matemática sem começo nem fim, como escultura de mesa em PLA seda de brilho metálico. Peça de estante, home office e presente diferente. Fotos do projeto 3D da peça.",
@@ -6494,7 +6494,7 @@ const PRODUCTS_A: Product[] = [
     name: "Organizador de temperos para gaveta",
     category: "setup",
     art: "box",
-    price: 81.9,
+    price: 163.9,
     short: "Rótulos à vista dentro da gaveta.",
     description:
       "Kit com 2 organizadores pra deitar os potes de tempero dentro da gaveta, com o rótulo virado pra cima. Cada módulo tem 2 fileiras de 5 berços: 10 potes por módulo, 20 no kit. O pote fica no berço sem rolar e a fileira de trás é mais alta pra ler todos os rótulos. Use lado a lado ou um atrás do outro. Potes não acompanham. Fotos do projeto 3D da peça.",
