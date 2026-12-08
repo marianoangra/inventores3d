@@ -15,6 +15,7 @@ import { shippingFor, ufFromCity } from "@/lib/shop/shipping";
 import { MAX_INSTALLMENTS } from "@/lib/shop/order";
 import { couponCents } from "@/lib/shop/coupon";
 import { useCoupon } from "@/components/useCoupon";
+import { gaCommerce, gaIds, gaItem } from "@/lib/gtag";
 
 type Pay = "pix" | "cartao";
 const LAST_ORDER = "i3d-last-order";
@@ -98,6 +99,12 @@ export default function Checkout({ online }: { online: boolean }) {
   // cota o frete quando o CEP fica completo (e de novo se a sacola mudar)
   const cepDigits = f.cep.replace(/\D/g, "");
   const itemsKey = items.map((i) => `${i.slug}:${i.color}:${i.qty}`).join("|");
+  const [gaStarted, setGaStarted] = useState(false);
+  useEffect(() => {
+    if (gaStarted || !items.length) return;
+    setGaStarted(true);
+    gaCommerce("begin_checkout", items.map((i) => gaItem(i.slug, i.color, i.qty, unitPrice(i.slug, i.color))));
+  }, [gaStarted, items]);
   useEffect(() => {
     if (!payOnline || cepDigits.length !== 8 || !items.length) {
       setShipOpts([]);
@@ -151,6 +158,7 @@ export default function Checkout({ online }: { online: boolean }) {
     }
     setBusy(true);
     try {
+      const ga = await gaIds(); // liga a venda (confirmada depois pelo webhook) à visita que veio do anúncio
       const r = await fetch("/api/pedido", {
         method: "POST",
         headers: { "content-type": "application/json" },
@@ -163,6 +171,7 @@ export default function Checkout({ online }: { online: boolean }) {
           notes: f.obs,
           coupon: coupon?.code,
           shipService: shipChosen?.id,
+          ga,
         }),
       });
       const j = (await r.json().catch(() => ({}))) as { url?: string; code?: string; erro?: string };
@@ -211,6 +220,7 @@ export default function Checkout({ online }: { online: boolean }) {
       .filter(Boolean)
       .join("\n");
     window.open(`https://wa.me/${STORE.whatsapp}?text=${encodeURIComponent(msg)}`, "_blank");
+    gaCommerce("generate_lead", items.map((i) => gaItem(i.slug, i.color, i.qty, unitPrice(i.slug, i.color))), { lead_source: "whatsapp", transaction_id: `WA-${pedido}` });
     // deixa o pedido registrado na loja (itens, cupom e contato), mesmo se a mensagem não for enviada
     fetch("/api/pedido-whatsapp", {
       method: "POST",

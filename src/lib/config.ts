@@ -16,6 +16,9 @@ export const STORE = {
   pixDiscount: 0.05,
   // Prazo de produção (dias úteis) — tudo é impresso sob encomenda.
   productionDays: 3,
+  // Google Analytics 4 (ID público "G-…"). Vazio = sem tag no site. A venda paga vai pelo servidor
+  // (Measurement Protocol, env GA4_MP_SECRET) e o Google Ads importa o evento "purchase" do GA4.
+  ga4Id: "",
 };
 
 export const brl = (v: number) =>

@@ -6,6 +6,7 @@ import { quoteShipping } from "@/lib/shop/melhorenvio";
 import { isUf } from "@/lib/shop/shipping";
 import { findCoupon } from "@/lib/shop/coupon-data";
 import { STORE } from "@/lib/config";
+import { cleanGa } from "@/lib/shop/ga4";
 
 export const dynamic = "force-dynamic";
 
@@ -53,6 +54,7 @@ export async function POST(req: NextRequest) {
   const order = buildOrder(input, { pixDiscount: STORE.pixDiscount, freeShippingFrom: STORE.freeShippingFrom, ufFromCep: cep.length === 8 ? await ufOfCep(cep) : null, coupon, ship });
   if ("error" in order) return fail(order.error);
 
+  const ga = cleanGa(input.ga);
   const db = createAdminClient();
   const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || req.headers.get("x-real-ip") || null;
   const hourAgo = new Date(Date.now() - 3600e3).toISOString();
@@ -77,6 +79,7 @@ export async function POST(req: NextRequest) {
         ...(order.coupon ? { coupon: order.coupon, coupon_discount: order.couponDiscount } : {}),
         shipping: order.shipping,
         ...(order.shippingService ? { shipping_service: order.shippingService } : {}),
+        ...(ga ? { ga } : {}),
         total: order.total,
         pay_method: order.pay,
         installments: order.installments,

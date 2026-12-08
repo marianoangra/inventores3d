@@ -3,6 +3,8 @@ import { NextResponse, type NextRequest } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { nextStatus, type OrderStatus } from "@/lib/shop/order";
 import { cancelPartnerOrder, recordPartnerOrder } from "@/lib/shop/coupon-data";
+import { cleanGa, sendGa4 } from "@/lib/shop/ga4";
+import type { OrderLine } from "@/lib/shop/order";
 
 export const dynamic = "force-dynamic";
 
@@ -34,7 +36,7 @@ export async function POST(req: NextRequest) {
   if (!UUID.test(ref)) return new NextResponse(null, { status: 200 });
 
   const db = createAdminClient();
-  const { data: order } = await db.from("store_orders").select("id, status, code, coupon, subtotal, discount").eq("id", ref).maybeSingle();
+  const { data: order } = await db.from("store_orders").select("id, status, code, coupon, subtotal, discount, shipping, total, items, ga").eq("id", ref).maybeSingle();
   if (!order) return new NextResponse(null, { status: 200 });
 
   const next = nextStatus(order.status as OrderStatus, event);
@@ -57,6 +59,17 @@ export async function POST(req: NextRequest) {
         if (next === "estornado") await cancelPartnerOrder(order.code);
       } catch (e) {
         console.error("[webhook-asaas] comissão", order.id, e instanceof Error ? e.message : e);
+      }
+    }
+    // venda (ou estorno) no GA4 → conversão do Google Ads. Falha aqui nunca derruba o webhook.
+    if (next === "pago" || next === "estornado") {
+      try {
+        await sendGa4(
+          { code: order.code, total: Number(order.total), shipping: Number(order.shipping), coupon: order.coupon, items: (order.items ?? []) as OrderLine[], ga: cleanGa(order.ga) },
+          next === "pago" ? "purchase" : "refund",
+        );
+      } catch (e) {
+        console.error("[webhook-asaas] GA4", order.id, e instanceof Error ? e.message : e);
       }
     }
   }

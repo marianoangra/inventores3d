@@ -11,6 +11,7 @@ import { photosOf } from "@/lib/photos";
 import { realVideoOf, videoOf } from "@/lib/videos";
 import { STORE, brl } from "@/lib/config";
 import { readyDate } from "@/lib/delivery";
+import { gaCommerce, gaItem } from "@/lib/gtag";
 import { IconCheck, IconChevron, IconLeaf, IconMinus, IconPlus, IconPrinter, IconShield, IconTruck, IconWhats } from "@/components/Icons";
 
 export default function AddToCart({ product: p }: { product: Product }) {
@@ -38,6 +39,7 @@ export default function AddToCart({ product: p }: { product: Product }) {
   const off = p.compareAt ? Math.round((1 - p.price / p.compareAt) * 100) : 0;
 
   useEffect(() => setReady(readyDate(STORE.productionDays)), []);
+  useEffect(() => gaCommerce("view_item", [gaItem(p.slug, p.colors[0], 1)]), [p.slug, p.colors]);
   useEffect(() => {
     const el = mainBtn.current;
     if (!el) return;
@@ -53,6 +55,7 @@ export default function AddToCart({ product: p }: { product: Product }) {
       return;
     }
     add(p.slug, color, note, qty);
+    gaCommerce("add_to_cart", [gaItem(p.slug, color, qty)]);
   };
 
   return (

@@ -29,6 +29,7 @@ export type OrderInput = {
   notes?: unknown;
   /** id do serviço do Melhor Envio escolhido no checkout (o preço é recotado no servidor) */
   shipService?: unknown;
+  ga?: unknown;
   coupon?: unknown;
 };
 
