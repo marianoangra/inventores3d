@@ -17,6 +17,8 @@ export const metadata: Metadata = {
   keywords: ["impressão 3d personalizada", "placa de porta com nome", "topo de bolo personalizado", "cortador de biscoito 3d", "carimbo de biscoito", "lembrancinha de batizado", "brindes personalizados para empresa", "enfeite de natal 3d", "artigos católicos", "loja de impressão 3d"],
   openGraph: { type: "website", locale: "pt_BR", siteName: STORE.name, url: STORE.url },
   alternates: { canonical: "/" },
+  // Merchant Center / Search Console da conta marianoangra@gmail.com (não remover)
+  verification: { google: "-MLVBCtqdSnmnnicMR1l3m2NZeYYi1je1AyCc5p0UC8" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
