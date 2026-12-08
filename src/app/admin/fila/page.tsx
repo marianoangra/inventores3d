@@ -8,12 +8,15 @@ import { SALES_CHANNEL_DOT, SALES_CHANNEL_LABEL, SALES_CHANNEL_SHORT, SALES_CHAN
 import { byDue, mlLinks, photoKey, urgency, urgencyLabel } from "@/lib/admin/fila";
 import { daysAgo, listPhotoKeys, listQueue, requireOwner } from "@/lib/admin/data";
 import { stlFor } from "@/lib/admin/stl";
+import printMinutes from "@/data/print-minutes.json";
 import Board, { type BoardCard } from "./Board";
 
 export const metadata: Metadata = { title: "Fila de impressão" };
 
 const day = (d: string) => d.slice(8, 10) + "/" + d.slice(5, 7);
 const plus = (today: string, n: number) => daysAgo(-n, today);
+// tempo de máquina estimado por produto (1 unidade), fatiado na X2D (0.20 + PLA): ml/print/tempos-fila.mjs
+const EST = printMinutes as Record<string, number>;
 
 export default async function Fila() {
   await requireOwner();
@@ -22,10 +25,14 @@ export default async function Fila() {
   const names = [...new Set([...parts.map((p) => p.name), ...PRODUCTS.map((p) => p.name)])];
   const open = jobs.filter((j) => j.status !== "entregue").sort(byDue);
   const sent = jobs.filter((j) => j.status === "entregue").sort((a, b) => ((b.deliveredAt ?? "") < (a.deliveredAt ?? "") ? -1 : 1));
+  const stlOf = new Map(jobs.map((j) => [j.id, stlFor(j.description, j.notes)]));
+  // minutos da ordem: o cadastrado na venda; sem ele, a estimativa do produto × quantidade
+  const est = (j: (typeof jobs)[number]) => { const s = stlOf.get(j.id)?.slug; return s && EST[s] ? EST[s] * j.qty : 0; };
+  const minutes = (j: (typeof jobs)[number]) => j.printMinutes || est(j);
   const cards: BoardCard[] = [...open, ...sent].map((j) => {
     const ml = mlLinks(j.notes);
     const ch = j.channel ? salesChannel(j.channel, j.origin) : null;
-    const stl = stlFor(j.description, j.notes);
+    const stl = stlOf.get(j.id) ?? null;
     const key = photoKey(stl?.slug, j.description);
     return {
       id: j.id,
@@ -36,7 +43,7 @@ export default async function Fila() {
       dueLabel: urgencyLabel(j.dueOn, today),
       dueShort: j.dueOn ? day(j.dueOn) : null,
       channel: ch ? { short: SALES_CHANNEL_SHORT[ch], dot: SALES_CHANNEL_DOT[ch] } : null,
-      machine: j.printMinutes ? fmtMinutes(j.printMinutes) : null,
+      machine: j.printMinutes ? fmtMinutes(j.printMinutes) : est(j) ? "~" + fmtMinutes(est(j)) : null,
       grams: j.grams,
       saleUrl: ml.sale,
       listingUrl: ml.listing,
@@ -47,8 +54,8 @@ export default async function Fila() {
     };
   });
   const urgent = open.filter((j) => ["atrasado", "hoje"].includes(urgency(j.dueOn, today)));
-  const machine = open.filter((j) => j.status !== "pronto").reduce((s, j) => s + j.printMinutes, 0);
-  const noTime = open.filter((j) => j.status !== "pronto" && !j.printMinutes).length;
+  const machine = open.filter((j) => j.status !== "pronto").reduce((s, j) => s + minutes(j), 0);
+  const noTime = open.filter((j) => j.status !== "pronto" && !minutes(j)).length;
 
   const missing = new Set(cards.filter((c) => !c.photo.taken).map((c) => c.photo.key)).size;
   const hours = machine ? fmtMinutes(machine) + (noTime ? "+" : "") : noTime ? "?" : "0";
