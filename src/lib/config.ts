@@ -18,7 +18,7 @@ export const STORE = {
   productionDays: 3,
   // Google Analytics 4 (ID público "G-…"). Vazio = sem tag no site. A venda paga vai pelo servidor
   // (Measurement Protocol, env GA4_MP_SECRET) e o Google Ads importa o evento "purchase" do GA4.
-  ga4Id: "",
+  ga4Id: "G-5H6HD4LY4R",
 };
 
 export const brl = (v: number) =>
