@@ -238,6 +238,13 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      {/* acesso discreto à sala de vendas (o /admin exige o login do dono) */}
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 mt-10 flex justify-end">
+        <Link href="/admin" rel="nofollow" className="inline-flex items-center rounded-full border border-line bg-white px-4 h-9 text-xs font-semibold text-muted hover:text-ink hover:border-ink/40 transition">
+          Admin
+        </Link>
+      </div>
     </>
   );
 }
