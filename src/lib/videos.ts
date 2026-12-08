@@ -1542,3 +1542,19 @@ const COM_VIDEO = new Set<string>([
 ]);
 
 export const videoOf = (slug: string): string | null => (COM_VIDEO.has(slug) ? `/videos/${slug}.mp4` : null);
+
+// Vídeos REAIS da peça impressa (gravados pelo Rafael, verticais 480x854). Arquivos em public/videos/real-<slug>.mp4.
+const COM_VIDEO_REAL = new Set<string>([
+  "kit-6-prendedores-de-toalha-de-mesa",
+  "kit-10-placas-de-horta-temperos-de-cozinha",
+  "placa-de-porta-quarto-com-nome",
+  "kit-4-enrolador-cabo-fone",
+  "estrela-de-belem-de-mesa",
+  "placa-home-office",
+  "topo-bolo-deus-e-fiel",
+  "kit-10-estrelas-arvore-biscoito",
+  "kit-2-placas-peca-aqui-e-retire-aqui",
+  "escultura-no-trifolio",
+]);
+
+export const realVideoOf = (slug: string): string | null => (COM_VIDEO_REAL.has(slug) ? `/videos/real-${slug}.mp4` : null);
