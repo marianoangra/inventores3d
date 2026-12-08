@@ -27,6 +27,8 @@ export type OrderInput = {
   customer?: { name?: unknown; cpf?: unknown; email?: unknown; phone?: unknown };
   address?: { cep?: unknown; street?: unknown; number?: unknown; complement?: unknown; district?: unknown; city?: unknown; uf?: unknown };
   notes?: unknown;
+  /** id do serviço do Melhor Envio escolhido no checkout (o preço é recotado no servidor) */
+  shipService?: unknown;
   coupon?: unknown;
 };
 
@@ -38,6 +40,7 @@ export type OrderDraft = {
   coupon: string | null;
   couponDiscount: number;
   shipping: number;
+  shippingService: string | null;
   total: number;
   pay: PayMethod;
   installments: number;
@@ -97,7 +100,7 @@ export function buildWaOrder(i: { items?: unknown; pay?: unknown }, opts: { pixD
  * nunca do navegador. `ufFromCep` (consultada no ViaCEP pelo servidor) tem prioridade sobre a UF digitada.
  * `coupon` já vem conferido no banco por quem chama.
  */
-export function buildOrder(i: OrderInput, opts: { pixDiscount: number; freeShippingFrom: number; ufFromCep?: string | null; coupon?: Coupon | null }): OrderDraft | { error: string } {
+export function buildOrder(i: OrderInput, opts: { pixDiscount: number; freeShippingFrom: number; ufFromCep?: string | null; coupon?: Coupon | null; ship?: { price: number; label: string } | null }): OrderDraft | { error: string } {
   const lines = buildLines(i.items);
   if ("error" in lines) return lines;
 
@@ -126,7 +129,8 @@ export function buildOrder(i: OrderInput, opts: { pixDiscount: number; freeShipp
   if (!isUf(uf)) return { error: "Não reconheci o estado do CEP. Confira o CEP." };
 
   const { subC, coupC, discC } = money(lines, pay, opts.pixDiscount, opts.coupon);
-  const ship = shippingFor(reais(subC), uf, opts.freeShippingFrom);
+  // frete cotado no Melhor Envio (já conferido pelo servidor) ou, sem ele, a tabela fixa por região
+  const ship = opts.ship ? (reais(subC) >= opts.freeShippingFrom ? 0 : opts.ship.price) : shippingFor(reais(subC), uf, opts.freeShippingFrom);
   if (ship === null) return { error: "Não deu pra calcular o frete. Confira o CEP." };
   const totalC = subC - discC + cents(ship);
 
@@ -141,6 +145,7 @@ export function buildOrder(i: OrderInput, opts: { pixDiscount: number; freeShipp
     coupon: opts.coupon && coupC > 0 ? opts.coupon.code : null,
     couponDiscount: reais(coupC),
     shipping: ship,
+    shippingService: opts.ship?.label ?? null,
     total: reais(totalC),
     pay,
     installments,

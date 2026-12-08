@@ -55,6 +55,20 @@ describe("buildOrder", () => {
     expect(r.lines[0]).toMatchObject({ name: "Snap-Pong — Pong de Lata", colorLabel: "Candy (multicolor)", unit: 89.9 });
   });
 
+  it("frete cotado no Melhor Envio substitui a tabela e fica grátis a partir do mínimo", () => {
+    const r = buildOrder(base(), { ...OPTS, ship: { price: 17.45, label: "Correios PAC (até 9 dias úteis)" } });
+    if ("error" in r) throw new Error(r.error);
+    expect(r.shipping).toBe(17.45);
+    expect(r.shippingService).toBe("Correios PAC (até 9 dias úteis)");
+    expect(r.total).toBe(102.85);
+    const g = buildOrder(base(), { ...OPTS, freeShippingFrom: 80, ship: { price: 17.45, label: "PAC" } });
+    if ("error" in g) throw new Error(g.error);
+    expect(g.shipping).toBe(0);
+    const t = buildOrder(base(), OPTS);
+    if ("error" in t) throw new Error(t.error);
+    expect(t.shippingService).toBeNull();
+  });
+
   it("ignora preço vindo do navegador e cobra o acréscimo da cor", () => {
     const r = buildOrder(base({ items: [{ slug: "dragao-articulado-cristal", color: "arcoiris", qty: 2, unit: 1, price: 1 }], pay: "cartao" }), OPTS);
     if ("error" in r) throw new Error(r.error);

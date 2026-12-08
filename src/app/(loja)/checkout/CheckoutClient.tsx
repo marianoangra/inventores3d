@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
+
+type ShipOpt = { id: number; name: string; company: string; price: number; days: number };
 import Link from "next/link";
 import { useCart, unitPrice } from "@/components/CartProvider";
 import Thumb from "@/components/Thumb";
@@ -42,6 +44,10 @@ export default function Checkout({ online }: { online: boolean }) {
   const [sent, setSent] = useState<string | null>(null);
   const [cepState, setCepState] = useState<"idle" | "loading" | "ok" | "err">("idle");
   const [tried, setTried] = useState(false);
+  // frete do Melhor Envio (vazio = tabela fixa por região)
+  const [shipOpts, setShipOpts] = useState<ShipOpt[]>([]);
+  const [shipSel, setShipSel] = useState<number | null>(null);
+  const [shipLoading, setShipLoading] = useState(false);
   const [ready, setReady] = useState("");
 
   useEffect(() => setReady(readyDate(STORE.productionDays)), []);
@@ -86,7 +92,39 @@ export default function Checkout({ online }: { online: boolean }) {
   const cupomDesc = cupomC / 100;
   const desconto = pay === "pix" ? Math.round((subC - cupomC) * STORE.pixDiscount) / 100 : 0;
   const freteGratis = subtotal >= STORE.freeShippingFrom;
-  const frete = payOnline ? shippingFor(subtotal, uf || ufFromCity(f.cidade), STORE.freeShippingFrom) : null;
+  const shipChosen = shipOpts.find((o) => o.id === shipSel) ?? null;
+  const frete = !payOnline ? null : shipChosen ? (freteGratis ? 0 : shipChosen.price) : shippingFor(subtotal, uf || ufFromCity(f.cidade), STORE.freeShippingFrom);
+
+  // cota o frete quando o CEP fica completo (e de novo se a sacola mudar)
+  const cepDigits = f.cep.replace(/\D/g, "");
+  const itemsKey = items.map((i) => `${i.slug}:${i.color}:${i.qty}`).join("|");
+  useEffect(() => {
+    if (!payOnline || cepDigits.length !== 8 || !items.length) {
+      setShipOpts([]);
+      setShipSel(null);
+      return;
+    }
+    let alive = true;
+    setShipLoading(true);
+    fetch("/api/frete", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ cep: cepDigits, items: items.map(({ slug, color, note, qty }) => ({ slug, color, note: note || "-", qty })) }),
+    })
+      .then((r) => r.json())
+      .then((j: { options?: ShipOpt[] }) => {
+        if (!alive) return;
+        const o = Array.isArray(j.options) ? j.options : [];
+        setShipOpts(o);
+        setShipSel(o[0]?.id ?? null);
+      })
+      .catch(() => alive && (setShipOpts([]), setShipSel(null)))
+      .finally(() => alive && setShipLoading(false));
+    return () => {
+      alive = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [payOnline, cepDigits, itemsKey]);
   const total = Math.round((subtotal - cupomDesc - desconto + (frete ?? 0)) * 100) / 100;
   const errors = {
     nome: !f.nome.trim() ? "Informe seu nome" : payOnline && !f.nome.trim().includes(" ") ? "Nome e sobrenome" : "",
@@ -124,6 +162,7 @@ export default function Checkout({ online }: { online: boolean }) {
           address: { cep: f.cep, street: f.rua, number: f.numero, complement: f.comp, district: f.bairro, city: f.cidade, uf: uf || ufFromCity(f.cidade) || "" },
           notes: f.obs,
           coupon: coupon?.code,
+          shipService: shipChosen?.id,
         }),
       });
       const j = (await r.json().catch(() => ({}))) as { url?: string; code?: string; erro?: string };
@@ -278,6 +317,36 @@ export default function Checkout({ online }: { online: boolean }) {
             <div className="col-span-6 sm:col-span-3">
               <Field id="cidade" label="Cidade/UF" v={f.cidade} on={set("cidade")} err={err("cidade")} autoComplete="address-level2" />
             </div>
+            {payOnline && (shipLoading || shipOpts.length > 0) && (
+              <fieldset className="col-span-6">
+                <legend className="text-sm font-medium">Frete</legend>
+                {shipLoading && !shipOpts.length ? (
+                  <p className="mt-1.5 text-sm text-muted">Calculando o frete…</p>
+                ) : freteGratis && shipChosen ? (
+                  <p className="mt-1.5 rounded-2xl border-2 border-line bg-white px-4 py-3 text-sm">
+                    <b className="text-mint-ink">Frete grátis</b> · {shipChosen.company} {shipChosen.name} · chega em até {shipChosen.days} dias úteis
+                  </p>
+                ) : (
+                  <div className="mt-1.5 grid gap-2">
+                    {shipOpts.map((o) => (
+                      <button
+                        key={o.id}
+                        type="button"
+                        onClick={() => setShipSel(o.id)}
+                        aria-pressed={shipSel === o.id}
+                        className={`flex items-center justify-between gap-3 rounded-2xl border-2 bg-white px-4 py-3 text-left text-sm transition ${shipSel === o.id ? "border-ink" : "border-line hover:border-ink/30"}`}
+                      >
+                        <span>
+                          <b>{o.company} {o.name}</b>
+                          <span className="block text-xs text-muted">chega em até {o.days} dias úteis (já com a produção)</span>
+                        </span>
+                        <span className="font-semibold tabular-nums">{brl(o.price)}</span>
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </fieldset>
+            )}
             <label className="col-span-6 block">
               <span className="text-sm font-medium">Observações (opcional)</span>
               <textarea value={f.obs} onChange={set("obs")} rows={2} placeholder="Ex.: é presente, embrulhar" className="mt-1.5 w-full rounded-2xl bg-white border-2 border-line focus:border-ink outline-none px-4 py-3" />

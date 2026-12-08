@@ -1,7 +1,8 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { asaasConfigured, asaasEnv, createPayment, findOrCreateCustomer } from "@/lib/shop/asaas";
-import { buildOrder, orderCode, type OrderInput } from "@/lib/shop/order";
+import { buildLines, buildOrder, orderCode, type OrderInput } from "@/lib/shop/order";
+import { quoteShipping } from "@/lib/shop/melhorenvio";
 import { isUf } from "@/lib/shop/shipping";
 import { findCoupon } from "@/lib/shop/coupon-data";
 import { STORE } from "@/lib/config";
@@ -37,7 +38,19 @@ export async function POST(req: NextRequest) {
   }
   const cep = String(input.address?.cep ?? "").replace(/\D/g, "");
   const coupon = input.coupon ? await findCoupon(input.coupon) : null;
-  const order = buildOrder(input, { pixDiscount: STORE.pixDiscount, freeShippingFrom: STORE.freeShippingFrom, ufFromCep: cep.length === 8 ? await ufOfCep(cep) : null, coupon });
+  // frete escolhido no checkout: recota no servidor (o preço nunca vem do navegador). Melhor Envio fora → tabela fixa.
+  let ship: { price: number; label: string } | null = null;
+  const service = Number(input.shipService);
+  if (Number.isInteger(service) && service > 0 && cep.length === 8) {
+    const lines = buildLines(input.items);
+    const quote = "error" in lines ? null : await quoteShipping(cep, lines);
+    if (quote) {
+      const s = quote.find((o) => o.id === service);
+      if (!s) return fail("O frete escolhido não está mais disponível. Escolha outro.");
+      ship = { price: s.price, label: `${s.company} ${s.name} (até ${s.days} dias úteis)`.trim() };
+    }
+  }
+  const order = buildOrder(input, { pixDiscount: STORE.pixDiscount, freeShippingFrom: STORE.freeShippingFrom, ufFromCep: cep.length === 8 ? await ufOfCep(cep) : null, coupon, ship });
   if ("error" in order) return fail(order.error);
 
   const db = createAdminClient();
@@ -63,6 +76,7 @@ export async function POST(req: NextRequest) {
         discount: order.discount,
         ...(order.coupon ? { coupon: order.coupon, coupon_discount: order.couponDiscount } : {}),
         shipping: order.shipping,
+        ...(order.shippingService ? { shipping_service: order.shippingService } : {}),
         total: order.total,
         pay_method: order.pay,
         installments: order.installments,

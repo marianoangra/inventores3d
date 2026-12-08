@@ -10,6 +10,8 @@ export const STORE = {
   instagram: "inventores3d",
   // Frete grátis acima deste valor (R$). Puxa o ticket médio pra cima.
   freeShippingFrom: 99,
+  // CEP de onde saem os pacotes (cotação do Melhor Envio).
+  shipFromCep: "12630202",
   // Desconto no Pix (fração). 0.05 = 5%.
   pixDiscount: 0.05,
   // Prazo de produção (dias úteis) — tudo é impresso sob encomenda.
