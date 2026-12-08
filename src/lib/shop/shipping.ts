@@ -1,12 +1,12 @@
 // Frete fixo por região (saindo de SP). Estimativa de Correios PAC/Mini Envios pra pacote pequeno.
 // Mude os valores aqui — vale pro site inteiro (checkout, servidor e página Como funciona).
 export const SHIPPING_BY_REGION = {
-  SP: { label: "Estado de São Paulo", price: 14.9 },
-  SE: { label: "RJ, MG e ES", price: 19.9 },
-  S: { label: "Sul", price: 22.9 },
-  CO: { label: "Centro-Oeste", price: 26.9 },
-  NE: { label: "Nordeste", price: 29.9 },
-  N: { label: "Norte", price: 34.9 },
+  SP: { label: "Estado de São Paulo", price: 9.9 },
+  SE: { label: "RJ, MG e ES", price: 12.9 },
+  S: { label: "Sul", price: 14.9 },
+  CO: { label: "Centro-Oeste", price: 16.9 },
+  NE: { label: "Nordeste", price: 16.9 },
+  N: { label: "Norte", price: 19.9 },
 } as const;
 export type Region = keyof typeof SHIPPING_BY_REGION;
 

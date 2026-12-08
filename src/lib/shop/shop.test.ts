@@ -28,9 +28,9 @@ describe("cpf", () => {
 
 describe("frete", () => {
   it("por região e grátis acima do mínimo", () => {
-    expect(shippingFor(50, "SP", 199)).toBe(14.9);
-    expect(shippingFor(50, "rj", 199)).toBe(19.9);
-    expect(shippingFor(50, "AM", 199)).toBe(34.9);
+    expect(shippingFor(50, "SP", 199)).toBe(9.9);
+    expect(shippingFor(50, "rj", 199)).toBe(12.9);
+    expect(shippingFor(50, "AM", 199)).toBe(19.9);
     expect(shippingFor(199, "AM", 199)).toBe(0);
     expect(shippingFor(50, null, 199)).toBeNull();
     expect(shippingFor(50, "XX", 199)).toBeNull();
@@ -48,8 +48,8 @@ describe("buildOrder", () => {
     if ("error" in r) throw new Error(r.error);
     expect(r.subtotal).toBe(89.9);
     expect(r.discount).toBe(4.5); // 4,495 arredondado em centavos
-    expect(r.shipping).toBe(14.9);
-    expect(r.total).toBe(100.3);
+    expect(r.shipping).toBe(9.9);
+    expect(r.total).toBe(95.3);
     expect(r.customer).toEqual({ name: "Ana Souza", cpf: "52998224725", email: "ana@exemplo.com", phone: "11987654321" });
     expect(r.address.city).toBe("São Paulo");
     expect(r.lines[0]).toMatchObject({ name: "Snap-Pong — Pong de Lata", colorLabel: "Candy (multicolor)", unit: 89.9 });
@@ -79,7 +79,7 @@ describe("buildOrder", () => {
     // item mais barato + frete ainda fica acima da parcela mínima em 3x
     const tiny = buildOrder(base({ pay: "cartao", installments: 3, items: [{ slug: "chaveiro-articulado", color: "galaxy", qty: 1, note: "Dino" }] }), OPTS);
     if ("error" in tiny) throw new Error(tiny.error);
-    expect(tiny.total).toBe(29.8);
+    expect(tiny.total).toBe(24.8);
     expect(tiny.lines[0].note).toBe("Dino");
   });
 

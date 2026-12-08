@@ -71,7 +71,7 @@ beforeEach(() => {
 afterEach(() => vi.unstubAllGlobals());
 
 const order = (o: Row = {}) => ({
-  items: [{ slug: "snap-pong", color: "candy", note: "", qty: 2, unit: 0.01 }],
+  items: [{ slug: "snap-pong", color: "candy", note: "", qty: 1, unit: 0.01 }],
   pay: "pix",
   customer: { name: "Ana Souza", cpf: "529.982.247-25", email: "ana@exemplo.com", phone: "(21) 98765-4321" },
   address: { cep: "20040-020", street: "Rua X", number: "10", city: "Rio de Janeiro/SP", uf: "SP" },
@@ -88,11 +88,11 @@ describe("POST /api/pedido", () => {
     expect(j.url).toBe("https://sandbox.asaas.com/i/pay_1");
     expect(j.code).toMatch(/^I3D-/);
     const pay = calls.find((c) => c.url.endsWith("/payments"))!;
-    // 2 × 89,90 = 179,80; −5% Pix = 170,81; + frete RJ (19,90, UF do ViaCEP e não a digitada) = 190,71
-    expect(pay.body).toMatchObject({ customer: "cus_1", billingType: "PIX", value: 190.71 });
+    // 1 × 89,90 (abaixo do frete grátis de 99); −5% Pix = 85,40; + frete RJ (12,90, UF do ViaCEP e não a digitada) = 98,30
+    expect(pay.body).toMatchObject({ customer: "cus_1", billingType: "PIX", value: 98.3 });
     expect(pay.url.startsWith("https://api-sandbox.asaas.com/v3")).toBe(true);
     const row = db.rows[0];
-    expect(row).toMatchObject({ status: "pendente", uf: "RJ", total: 190.71, asaas_payment: "pay_1", env: "sandbox" });
+    expect(row).toMatchObject({ status: "pendente", uf: "RJ", total: 98.3, asaas_payment: "pay_1", env: "sandbox" });
     expect(pay.body?.externalReference).toBe(row.id);
   });
 
@@ -100,7 +100,7 @@ describe("POST /api/pedido", () => {
     const { POST } = await import("./route");
     await POST(post(order({ pay: "cartao", installments: 3 })));
     const pay = calls.find((c) => c.url.endsWith("/payments"))!;
-    expect(pay.body).toMatchObject({ billingType: "CREDIT_CARD", installmentCount: 3, totalValue: 199.7 });
+    expect(pay.body).toMatchObject({ billingType: "CREDIT_CARD", installmentCount: 3, totalValue: 102.8 });
     expect(pay.body).not.toHaveProperty("value");
   });
 

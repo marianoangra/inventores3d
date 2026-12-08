@@ -47,15 +47,15 @@ describe("pedido com cupom", () => {
     expect(r.coupon).toBe("MARIA");
     expect(r.couponDiscount).toBe(8.99);
     expect(r.discount).toBe(13.04); // 8,99 do cupom + 5% de 80,91 = 4,05
-    expect(r.shipping).toBe(14.9);
-    expect(r.total).toBe(91.76);
+    expect(r.shipping).toBe(9.9);
+    expect(r.total).toBe(86.76);
   });
 
   it("no cartão só o cupom desconta", () => {
     const r = buildOrder(base({ pay: "cartao" }), { ...OPTS, coupon: { code: "MARIA", pct: 10 } });
     if ("error" in r) throw new Error(r.error);
     expect(r.discount).toBe(8.99);
-    expect(r.total).toBe(95.81);
+    expect(r.total).toBe(90.81);
   });
 
   it("sem cupom fica como antes", () => {
@@ -64,7 +64,7 @@ describe("pedido com cupom", () => {
     expect(r.coupon).toBeNull();
     expect(r.couponDiscount).toBe(0);
     expect(r.discount).toBe(4.5);
-    expect(r.total).toBe(100.3);
+    expect(r.total).toBe(95.3);
   });
 
   it("cupom de 0% não é gravado no pedido", () => {

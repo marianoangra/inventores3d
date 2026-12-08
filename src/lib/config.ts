@@ -9,7 +9,7 @@ export const STORE = {
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP || "5500000000000",
   instagram: "inventores3d",
   // Frete grátis acima deste valor (R$). Puxa o ticket médio pra cima.
-  freeShippingFrom: 199,
+  freeShippingFrom: 99,
   // Desconto no Pix (fração). 0.05 = 5%.
   pixDiscount: 0.05,
   // Prazo de produção (dias úteis) — tudo é impresso sob encomenda.
