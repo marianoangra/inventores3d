@@ -7,7 +7,8 @@ export const STORE = {
   // Número do WhatsApp que recebe os pedidos (só dígitos, com DDI 55).
   // Defina NEXT_PUBLIC_WHATSAPP na Vercel; o valor abaixo é só fallback.
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP || "5500000000000",
-  instagram: "inventores3d",
+  instagram: "inventores3doficial",
+  facebook: "inventores3d",
   // Frete grátis acima deste valor (R$). Puxa o ticket médio pra cima.
   freeShippingFrom: 99,
   // CEP de onde saem os pacotes (cotação do Melhor Envio).

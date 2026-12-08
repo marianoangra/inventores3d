@@ -57,6 +57,7 @@ export default function Footer() {
           <Link href="/sobre#trocas" className="block hover:text-white">Trocas e devoluções</Link>
           <Link href="/sobre#privacidade" className="block hover:text-white">Privacidade</Link>
           <a href={`https://instagram.com/${STORE.instagram}`} target="_blank" rel="noopener" className="block hover:text-white">Instagram @{STORE.instagram}</a>
+          <a href={`https://www.facebook.com/${STORE.facebook}`} target="_blank" rel="noopener" className="block hover:text-white">Facebook</a>
         </div>
       </div>
       <div className="border-t border-white/10">

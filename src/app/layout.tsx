@@ -39,7 +39,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               priceRange: "R$",
               currenciesAccepted: "BRL",
               paymentAccepted: "Pix, cartão de crédito",
-              sameAs: [`https://instagram.com/${STORE.instagram}`],
+              sameAs: [`https://instagram.com/${STORE.instagram}`, `https://www.facebook.com/${STORE.facebook}`],
             }),
           }}
         />
