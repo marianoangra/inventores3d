@@ -31,7 +31,7 @@ export default function Sobre() {
       <section>
         <h2 id="trocas" className="font-display text-2xl font-bold text-ink scroll-mt-28">Trocas e devoluções</h2>
         <p className="mt-3">
-          Pelo Código de Defesa do Consumidor, você pode desistir da compra em até 7 dias após o recebimento. Se a peça chegar quebrada ou com defeito, mande uma foto pelo WhatsApp: reimprimimos e reenviamos sem custo. Itens personalizados (com nome, foto ou tema) não podem ser devolvidos por arrependimento, só por defeito.
+          Pelo Código de Defesa do Consumidor, você pode desistir da compra em até 7 dias após o recebimento. Se a peça chegar quebrada ou com defeito, mande uma foto pelo WhatsApp: reimprimimos e reenviamos sem custo. Itens personalizados (com nome, foto ou tema) não podem ser devolvidos por arrependimento, só por defeito. Para devolver, chame a gente no WhatsApp: mandamos o código de postagem pelos Correios sem custo pra você, e o reembolso sai em até 7 dias depois que a peça chega aqui, pelo mesmo meio de pagamento.
         </p>
       </section>
       <section>
