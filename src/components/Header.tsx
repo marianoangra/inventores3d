@@ -106,9 +106,6 @@ export default function Header() {
                 Lab grátis
               </Link>
             )}
-            <Link href="/admin" rel="nofollow" className="flex items-center h-10 rounded-full border border-line bg-white px-3.5 text-sm font-semibold text-muted hover:text-ink hover:border-ink/30 transition">
-              Admin
-            </Link>
             <button
               onClick={() => setSearchOpen(true)}
               className="flex items-center gap-2 h-10 rounded-full border border-line bg-white px-3 sm:pl-3.5 sm:pr-5 text-sm text-muted hover:border-ink/30 transition"
