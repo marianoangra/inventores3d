@@ -1,11 +1,12 @@
 import type { Channel } from "@/lib/lab/fees";
 
 /** Canais de venda como aparecem na sala de vendas. O Lab guarda 3 canais; a origem detalha a venda direta. */
-export type SalesChannel = "ml" | "shopee" | "facebook" | "site" | "whatsapp" | "direto";
-export const SALES_CHANNELS: SalesChannel[] = ["ml", "shopee", "facebook", "site", "whatsapp", "direto"];
+export type SalesChannel = "ml" | "shopee" | "amazon" | "facebook" | "site" | "whatsapp" | "direto";
+export const SALES_CHANNELS: SalesChannel[] = ["ml", "shopee", "amazon", "facebook", "site", "whatsapp", "direto"];
 export const SALES_CHANNEL_LABEL: Record<SalesChannel, string> = {
   ml: "Mercado Livre",
   shopee: "Shopee",
+  amazon: "Amazon",
   facebook: "Facebook Marketplace",
   site: "Site (pago online)",
   whatsapp: "Site pelo WhatsApp",
@@ -15,6 +16,7 @@ export const SALES_CHANNEL_LABEL: Record<SalesChannel, string> = {
 export const SALES_CHANNEL_SHORT: Record<SalesChannel, string> = {
   ml: "ML",
   shopee: "Shopee",
+  amazon: "Amazon",
   facebook: "Facebook",
   site: "Site",
   whatsapp: "WhatsApp",
@@ -24,18 +26,19 @@ export const SALES_CHANNEL_SHORT: Record<SalesChannel, string> = {
 export const SALES_CHANNEL_DOT: Record<SalesChannel, string> = {
   ml: "bg-sun",
   shopee: "bg-coral",
+  amazon: "bg-lime",
   facebook: "bg-sky",
   site: "bg-brand",
   whatsapp: "bg-mint",
   direto: "bg-lab-muted",
 };
 
-export type Origin = "site" | "whatsapp" | "facebook" | "instagram" | "outro";
+export type Origin = "site" | "whatsapp" | "facebook" | "amazon" | "instagram" | "outro";
 
 /** Canal do Lab + origem → canal da sala de vendas. */
 export function salesChannel(channel: string, origin?: string | null): SalesChannel {
   if (channel === "ml" || channel === "shopee") return channel;
-  if (origin === "facebook" || origin === "site" || origin === "whatsapp") return origin;
+  if (origin === "facebook" || origin === "site" || origin === "whatsapp" || origin === "amazon") return origin;
   return "direto";
 }
 

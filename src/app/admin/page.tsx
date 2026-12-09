@@ -35,6 +35,7 @@ export default async function Painel() {
     { key: "shopee", stat: "shopee", sales: by.shopee.sales, revenue: by.shopee.revenue },
     { key: "facebook", stat: "facebook", sales: by.facebook.sales, revenue: by.facebook.revenue },
     { key: "site", stat: "site", sales: by.site.sales + by.whatsapp.sales, revenue: Math.round((by.site.revenue + by.whatsapp.revenue) * 100) / 100 },
+    ...(by.amazon.sales ? [{ key: "amazon" as const, stat: null, sales: by.amazon.sales, revenue: by.amazon.revenue }] : []),
     ...(by.direto.sales ? [{ key: "direto" as const, stat: null, sales: by.direto.sales, revenue: by.direto.revenue }] : []),
   ];
   const label = (k: SalesChannel) => (k === "site" ? "Site" : SALES_CHANNEL_LABEL[k]);

@@ -53,12 +53,13 @@ describe("canais", () => {
     expect(salesChannel("direto", "facebook")).toBe("facebook");
     expect(salesChannel("direto", "site")).toBe("site");
     expect(salesChannel("direto", "whatsapp")).toBe("whatsapp");
+    expect(salesChannel("direto", "amazon")).toBe("amazon");
     expect(salesChannel("direto", "instagram")).toBe("direto");
     expect(salesChannel("direto", null)).toBe("direto");
   });
 
   it("ida e volta com o Lab", () => {
-    for (const c of ["ml", "shopee", "facebook", "site", "whatsapp", "direto"] as const) {
+    for (const c of ["ml", "shopee", "amazon", "facebook", "site", "whatsapp", "direto"] as const) {
       const lab = toLab(c);
       expect(salesChannel(lab.channel, lab.origin)).toBe(c);
     }
