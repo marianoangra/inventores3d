@@ -20,8 +20,9 @@ export async function GET(_: Request, ctx: { params: Promise<{ exp: string; sig:
   const r = await get(`stl/${p}`, { access: "private" });
   if (!r || r.statusCode !== 200) return new Response("Arquivo não encontrado.", { status: 404 });
   const headers = { "content-type": want3mf ? "model/3mf" : "application/octet-stream", "content-disposition": `attachment; filename="${filename}"`, "cache-control": "private, no-store", "x-robots-tag": "noindex" };
-  if (!want3mf) return new Response(r.stream, { headers: { ...headers, "content-length": String(r.blob.size) } });
+  // lê o arquivo inteiro antes de responder: repassar o stream do Blob levava 47 s–4 min por STL de 500 KB (09/12/2026)
   const stl = new Uint8Array(await new Response(r.stream).arrayBuffer());
+  if (!want3mf) return new Response(Buffer.from(stl), { headers: { ...headers, "content-length": String(stl.length) } });
   const body = stlTo3mf(stl, filename!.replace(/\.3mf$/, ""));
   return new Response(Buffer.from(body), { headers: { ...headers, "content-length": String(body.length) } });
 }
