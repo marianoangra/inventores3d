@@ -185,7 +185,7 @@ const PRODUCTS_A: Product[] = [
     name: "Ovo de Dragão Surpresa",
     category: "articulados",
     art: "egg",
-    price: 71.9,
+    price: 75.9,
     short: "Um ovo que abre e tem um dragãozinho articulado dentro.",
     description:
       "O ovo é texturizado como escama e abre ao meio. Lá dentro, um dragão articulado enrolado esperando pra nascer. Momento de abrir = vídeo garantido.",
@@ -5196,7 +5196,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso autoirrigável 12 cm",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 145.9,
     short: "Rega sozinho por dias: reservatório + coluna de terra, sem pavio.",
     description:
       "Vaso de 2 peças que rega sozinho: a água fica no reservatório de baixo e sobe pela coluna de terra do vaso interno, sem pavio. A planta pega só a umidade que precisa e você rega bem menos. Fotos do projeto 3D da peça.",
@@ -5208,7 +5208,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso autoirrigável 16 cm",
     category: "setup",
     art: "box",
-    price: 81.9,
+    price: 250.9,
     short: "Vaso grande que rega sozinho, com reservatório e coluna de terra.",
     description:
       "Versão grande do vaso que rega sozinho: reservatório canelado embaixo e vaso interno com coluna de terra que puxa a água conforme a planta precisa. Sem pavio pra trocar. Fotos do projeto 3D da peça.",
@@ -5220,7 +5220,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 cachepôs suspensos",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 127.9,
     short: "3 tamanhos pra pendurar com cordão. Cores areia, terracota e sálvia.",
     description:
       "Três cachepôs de tamanhos diferentes (14, 12 e 10 cm) pra pendurar com cordão. Cada um tem 3 orelhas com furo e frisos decorativos. Lindos com suculentas, jiboia e samambaia. Fotos do projeto 3D da peça.",
@@ -5232,7 +5232,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso canelado 18 cm com pratinho",
     category: "setup",
     art: "box",
-    price: 66.9,
+    price: 221.9,
     short: "Vaso alto canelado com furo de drenagem e pratinho.",
     description:
       "Vaso alto canelado, o estilo que está em toda decoração hoje. Tem furo de drenagem e vem com pratinho do mesmo acabamento. Fica ótimo com espada-de-são-jorge, zamioculca e costela-de-adão jovem. Fotos do projeto 3D da peça.",
@@ -5244,7 +5244,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso ondulado torcido 20 cm",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 177.9,
     short: "Vaso escultural torcido efeito mármore pra flores secas.",
     description:
       "Vaso escultural com 6 ondas que giram e abrem até a boca. Em PLA efeito mármore. Feito pra flores secas, capim-dos-pampas e galhos; também serve de cachepô. Fotos do projeto 3D da peça.",
@@ -5256,7 +5256,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 vasos facetados com pratinho",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 118.9,
     short: "3 vasinhos geométricos com pratinho, pra suculentas e cactos.",
     description:
       "Três vasinhos geométricos facetados (9, 7,6 e 6,2 cm) com pratinho cada. Furo de drenagem no fundo. Feitos pra suculentas, cactos e mudas na mesa ou na janela. Fotos do projeto 3D da peça.",
@@ -5268,7 +5268,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 vasos de parede canelados",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 173.9,
     short: "Jardim vertical: 3 vasos meia-lua com fixação escondida.",
     description:
       "Jardim vertical sem furar muito: três vasos meia-lua com frente canelada e costas retas, que penduram num parafuso cada pelo furo tipo fechadura escondido. Fotos do projeto 3D da peça.",
@@ -5280,7 +5280,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 10 placas de identificação de horta",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 49.9,
     short: "10 espetos com nome da erva em relevo. Não desbota na chuva.",
     description:
       "Dez espetos de 14 cm com o nome da erva em relevo branco: Manjericão, Alecrim, Hortelã, Salsinha, Cebolinha, Coentro, Tomilho, Orégano, Pimenta e Tomate. Feitas em PETG, que aguenta sol, chuva e rega sem amolecer nem desbotar como etiqueta de papel. Fotos do projeto 3D da peça.",
@@ -5292,7 +5292,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-cápsulas Nespresso 24",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 192.9,
     short: "24 cápsulas em pé, em 4 degraus. Linha Original.",
     description:
       "Arquibancada de 4 degraus que deixa 24 cápsulas em pé, à vista, cada uma no seu encaixe. Você enxerga todos os sabores de uma vez e a bancada fica organizada. Fotos do projeto 3D da peça.",
@@ -5304,7 +5304,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-cápsulas Dolce Gusto 16",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 179.9,
     short: "2 andares, 16 cápsulas, monta por encaixe.",
     description:
       "Estante de 2 andares com 16 berços rasos pra cápsulas Dolce Gusto. O andar de cima encaixa nos pinos da bandeja de baixo, sem cola e sem parafuso. Fotos do projeto 3D da peça.",
@@ -5316,7 +5316,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-temperos escada 3 níveis",
     category: "setup",
     art: "box",
-    price: 76.9,
+    price: 267.9,
     short: "3 degraus pra 12 potes de tempero, com borda anti-queda.",
     description:
       "Degraus pra enxergar todos os potes de tempero de uma vez, com borda na frente de cada degrau pra nada escorregar. Cabe 12 potes de até 5 cm de diâmetro (4 por degrau). Fotos do projeto 3D da peça.",
@@ -5328,7 +5328,7 @@ const PRODUCTS_A: Product[] = [
     name: "Organizador de tampas de panela",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 146.9,
     short: "5 tampas em pé, cada uma na sua divisória.",
     description:
       "Guarda 5 tampas em pé, uma em cada divisória curva, dentro do armário ou na bancada. Acaba a pilha de tampa caindo quando você abre a porta. Fotos do projeto 3D da peça.",
@@ -5340,7 +5340,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de papel-toalha com rosca",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 125.9,
     short: "Base larga e haste rosqueada que desmonta. Rolos até 24 cm.",
     description:
       "Base larga com haste de 2 partes que rosqueiam entre si e na base (rosca impressa). Desmonta pra lavar e guardar. Cabe rolos de até 24 cm de altura. Fotos do projeto 3D da peça.",
@@ -5352,7 +5352,7 @@ const PRODUCTS_A: Product[] = [
     name: "Dispenser de sacolas de parede",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 123.9,
     short: "Guarda ~30 sacolas e solta uma por vez.",
     description:
       "Coloque as sacolas por cima e puxe uma de cada vez pela abertura de baixo. Frente vazada em colmeia pra ver quando está acabando. Fixa na parede ou na porta do armário. Fotos do projeto 3D da peça.",
@@ -5364,7 +5364,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-guardanapos ondas",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 71.9,
     short: "Ondas desencontradas que seguram o guardanapo em pé.",
     description:
       "Duas lâminas onduladas e desencontradas que seguram o guardanapo em pé. Peça de mesa bonita pra cozinha, mesa posta e café. Fotos do projeto 3D da peça.",
@@ -5376,7 +5376,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-ovos 12 unidades",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 125.9,
     short: "12 ovos em berços fundos, com alças pra tirar da geladeira.",
     description:
       "Bandeja com 12 berços fundos que seguram o ovo deitado de pé, e alças vazadas nas pontas pra tirar da geladeira. Empilha com outra igual. Fotos do projeto 3D da peça.",
@@ -5400,7 +5400,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de headset com apoio de celular",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 135.9,
     short: "Berço curvo pro fone + apoio de celular na base.",
     description:
       "Haste curva com berço largo que acompanha o arco do fone (não marca a espuma) e, na base, um apoio inclinado pro celular. Dois itens da mesa num lugar só. Fotos do projeto 3D da peça.",
@@ -5412,7 +5412,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de mesa para 2 controles",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 129.9,
     short: "2 controles em pé, com PLAYER 1 e PLAYER 2 gravados.",
     description:
       "Base com 4 pinos arredondados que seguram 2 controles inclinados pelas alças, com \"PLAYER 1\" e \"PLAYER 2\" gravados. Passagem de cabo na divisória pra carregar sem tirar do lugar. Fotos do projeto 3D da peça.",
@@ -5436,7 +5436,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-jogos 12 mídias",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 194.9,
     short: "12 caixas de jogo em pé, com divisórias.",
     description:
       "Organiza 12 caixas de jogo ou filme em pé com divisórias curvas e encosto alto atrás. Você lê a lombada de todos e tira um sem derrubar os outros. Fotos do projeto 3D da peça.",
@@ -5448,7 +5448,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-cartuchos 24 jogos",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 61.9,
     short: "24 cartões de jogo à vista em fileiras.",
     description:
       "Arquibancada compacta com 24 fendas pros cartões de jogo do console portátil. Cada fileira sobe um pouco pra todos os jogos ficarem à vista. Fotos do projeto 3D da peça.",
@@ -5460,7 +5460,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte vertical notebook + tablet",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 165.9,
     short: "Notebook, tablet e celular em pé, em 3 vãos.",
     description:
       "Guarda notebook, tablet e celular em pé, liberando a mesa. Três vãos com aletas arredondadas que não riscam e base larga e pesada. Fotos do projeto 3D da peça.",
@@ -5472,7 +5472,7 @@ const PRODUCTS_A: Product[] = [
     name: "Organizador de gaveta modular (Gridfinity)",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 135.9,
     short: "Base 3x3 + 5 caixas que você rearranja. Padrão Gridfinity.",
     description:
       "Sistema modular no padrão aberto Gridfinity: a base 3x3 trava as caixinhas, que você troca de lugar como quiser. Empilha e aceita módulos de outros fabricantes do padrão. Fotos do projeto 3D da peça.",
@@ -5484,7 +5484,7 @@ const PRODUCTS_A: Product[] = [
     name: "Estação de carregamento 3 em 1",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 138.9,
     short: "Celular, relógio e fone carregando num lugar só.",
     description:
       "Junta os carregadores que você já tem num lugar só: encosto inclinado com encaixe pro carregador magnético do celular, poste com encaixe pro carregador do relógio e berço pro estojo do fone. Fotos do projeto 3D da peça.",
@@ -5508,7 +5508,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de parede para roteador",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 162.9,
     short: "Prateleira ventilada pra tirar o roteador do chão.",
     description:
       "Prateleira de parede com fundo vazado em colmeia (ventila o aparelho), bordas laterais e 2 mãos-francesas. Tira o roteador do chão e melhora o sinal. Fotos do projeto 3D da peça.",
@@ -5520,7 +5520,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta 3 controles remotos de parede",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 117.9,
     short: "Controles da TV, ar e TV box num lugar só.",
     description:
       "Três divisórias pra TV, ar-condicionado e TV box, com frente ondulada que deixa os controles à vista. Fixa na parede do lado da cama ou do sofá. Fotos do projeto 3D da peça.",
@@ -5532,7 +5532,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de secador de cabelo",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 56.9,
     short: "Secador pendurado pelo bico, com gancho pro fio.",
     description:
       "Anel de parede que segura o secador pelo bico, com abertura pro fio e gancho logo abaixo pra enrolar o cabo. Banheiro organizado e secador sempre à mão. Fotos do projeto 3D da peça.",
@@ -5544,7 +5544,7 @@ const PRODUCTS_A: Product[] = [
     name: "Organizador de pincéis e batons",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 195.9,
     short: "Pincéis, batons e lápis em pé, em 3 níveis.",
     description:
       "Três níveis: 5 tubos altos pros pincéis, 7 encaixes pra batom e uma canaleta na frente pra lápis, delineador e grampos. Tudo em pé e à vista na penteadeira. Fotos do projeto 3D da peça.",
@@ -5556,7 +5556,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-joias hexagonal com tampa",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 110.9,
     short: "Caixa com tampa e 4 divisões pra anéis e brincos.",
     description:
       "Caixa hexagonal com tampa de encaixe decorada em relevo e 4 divisões por dentro (3 pétalas e 1 centro) pra anéis, brincos e colares. Fotos do projeto 3D da peça.",
@@ -5568,7 +5568,7 @@ const PRODUCTS_A: Product[] = [
     name: "Árvore porta-brincos e colares",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 55.9,
     short: "Galhos furados pros brincos e prato pros anéis.",
     description:
       "Árvore com galhos furados pra pendurar brincos de gancho e de pino, pontas pra colares e um pratinho na base pra anéis e relógio. Fotos do projeto 3D da peça.",
@@ -5580,7 +5580,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte para 3 óculos",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 108.9,
     short: "3 óculos à vista sem riscar as lentes.",
     description:
       "Torre com 3 \"narizes\" onde os óculos descansam pela ponte, com as hastes abertas. Os óculos de grau, de sol e de leitura ficam fora da gaveta e sem riscar. Fotos do projeto 3D da peça.",
@@ -5604,7 +5604,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-chaves casinha com porta-cartas",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 134.9,
     short: "Casinha com bolso pra cartas e 5 ganchos.",
     description:
       "Casinha de parede com bolso pra cartas e boletos, janelinha vazada, \"CHAVES\" em relevo e 5 ganchos. Pra entrada de casa nunca mais perder chave. Fotos do projeto 3D da peça.",
@@ -5616,7 +5616,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-retrato 10x15 canelado",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 118.9,
     short: "Moldura canelada pra foto 10x15, entra por cima.",
     description:
       "Moldura com borda canelada e pé de apoio inclinado, pra foto 10x15 em pé. A foto entra por cima, sem abrir nada. Fotos do projeto 3D da peça.",
@@ -5652,7 +5652,7 @@ const PRODUCTS_A: Product[] = [
     name: "Lanterna vazada giroide",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 51.9,
     short: "Parede vazada que desenha a luz da vela de LED.",
     description:
       "Cilindro de parede vazada em giroide (a mesma estrutura de ossos e asas de borboleta) que espalha a luz de uma vela de LED em desenhos na parede. Fotos do projeto 3D da peça.",
@@ -5678,7 +5678,7 @@ const PRODUCTS_A: Product[] = [
     name: "Placa Wi-Fi com QR code",
     category: "personalizados",
     art: "box",
-    price: 44.9,
+    price: 72.9,
     short: "Conecta no Wi-Fi apontando a câmera.",
     description:
       "Visita, cliente ou hóspede aponta a câmera e conecta no Wi-Fi sem digitar senha. QR code em relevo de outra cor, gerado com a sua rede. Depois da compra, envie o nome da rede e a senha pelo WhatsApp. A produção começa quando recebermos; fazemos exatamente como for enviado. Fotos do projeto 3D da peça.",
@@ -5692,7 +5692,7 @@ const PRODUCTS_A: Product[] = [
     name: "Placa Pix com QR code",
     category: "personalizados",
     art: "box",
-    price: 44.9,
+    price: 72.9,
     short: "Cliente aponta a câmera e paga no Pix.",
     description:
       "Placa de balcão com QR code da sua chave Pix em relevo: o cliente aponta a câmera e paga. Durável, não amassa nem molha como papel. Depois da compra, envie a sua chave Pix (ou o código \"copia e cola\") pelo WhatsApp. A produção começa quando recebermos; fazemos exatamente como for enviado. Fotos do projeto 3D da peça.",
@@ -5706,7 +5706,7 @@ const PRODUCTS_A: Product[] = [
     name: "Pote hexagonal com tampa de rosca",
     category: "setup",
     art: "box",
-    price: 49.9,
+    price: 104.9,
     short: "Pote sextavado com tampa de rosca de verdade.",
     description:
       "Pote sextavado com tampa que rosqueia de verdade (rosca impressa). Guarda grampos, clipes, sementes, balas embaladas, chá em sachê e bijuterias. Fotos do projeto 3D da peça.",
@@ -5718,7 +5718,7 @@ const PRODUCTS_A: Product[] = [
     name: "Cofrinho com nome",
     category: "personalizados",
     art: "box",
-    price: 54.9,
+    price: 125.9,
     short: "Nome em relevo e tampa de rosca embaixo.",
     description:
       "Cofrinho com o nome da criança em letra cursiva e coração em relevo branco. Fenda pra moeda e nota dobrada e tampa de rosca embaixo pra tirar o dinheiro sem quebrar. Depois da compra, envie o nome (até 10 letras) pelo WhatsApp. A produção começa quando recebermos; fazemos exatamente como for enviado. Fotos do projeto 3D da peça.",
@@ -5732,7 +5732,7 @@ const PRODUCTS_A: Product[] = [
     name: "Presépio moderno em silhueta",
     category: "natal",
     art: "box",
-    price: 56.9,
+    price: 101.9,
     short: "Silhuetas brancas sob arco dourado, encaixa na base.",
     description:
       "Presépio minimalista: Maria, José e o Menino na manjedoura em silhuetas brancas, sob um arco dourado com a estrela. Encaixa numa base de madeira, sem cola. Fotos do projeto 3D da peça.",
@@ -5744,7 +5744,7 @@ const PRODUCTS_A: Product[] = [
     name: "Presépio em camadas",
     category: "natal",
     art: "box",
-    price: 61.9,
+    price: 177.9,
     short: "Cena de Natal em 3 camadas com estrelas vazadas.",
     description:
       "Cena do presépio em 3 camadas dentro de uma caixa: céu azul com estrelas vazadas, estábulo e Sagrada Família em dourado, e moldura em arco na frente. Com um pisca-pisca ou LED atrás, as estrelas acendem. Fotos do projeto 3D da peça.",
@@ -5756,7 +5756,7 @@ const PRODUCTS_A: Product[] = [
     name: "Árvore de Natal de estrelas empilhadas",
     category: "natal",
     art: "box",
-    price: 61.9,
+    price: 154.9,
     short: "11 estrelas que você gira na haste, com estrela no topo.",
     description:
       "Árvore de mesa montada com 11 estrelas de 6 pontas empilhadas na haste: gire cada uma pra deixar o formato do seu jeito. Estrela dourada no topo. Fotos do projeto 3D da peça.",
@@ -5768,7 +5768,7 @@ const PRODUCTS_A: Product[] = [
     name: "Castiçal estrela para vela de LED",
     category: "natal",
     art: "box",
-    price: 49.9,
+    price: 92.9,
     short: "Projeta estrelas com uma vela de LED dentro.",
     description:
       "Estrela de 6 pontas oca com estrelinhas vazadas nas paredes: com uma vela de LED dentro, projeta estrelas na mesa da ceia. Fotos do projeto 3D da peça.",
@@ -5792,7 +5792,7 @@ const PRODUCTS_A: Product[] = [
     name: "Boneco de neve low poly",
     category: "natal",
     art: "box",
-    price: 54.9,
+    price: 99.9,
     short: "Geométrico, com cartola, cachecol e nariz de cenoura.",
     description:
       "Boneco de neve geométrico (low poly) com cartola, nariz de cenoura, cachecol vermelho e botões, cada parte na sua cor. 18,6 cm de altura. Fotos do projeto 3D da peça.",
@@ -5805,7 +5805,7 @@ const PRODUCTS_A: Product[] = [
     name: "Jardineira autoirrigável 24 cm",
     category: "setup",
     art: "box",
-    price: 71.9,
+    price: 236.9,
     short: "Horta na janela que rega sozinha: 3 poços de terra.",
     description:
       "Jardineira de 2 peças pra horta de temperos na janela: o reservatório embaixo guarda água e os 3 poços de terra do vaso interno puxam a umidade sozinhos. Tem tubo de abastecimento no canto. Fotos do projeto 3D da peça.",
@@ -5817,7 +5817,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso quadrado torcido 18 cm",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 202.9,
     short: "Quadrado que gira 90°, com pratinho.",
     description:
       "Vaso quadrado de cantos arredondados que gira 90° da base até a boca. Furo de drenagem e pratinho quadrado combinando. Fotos do projeto 3D da peça.",
@@ -5829,7 +5829,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso de bonsai retangular com prato",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 183.9,
     short: "Raso, com pés e prato: bonsai e mini jardim.",
     description:
       "Vaso raso estilo bonsai, com pés, borda reforçada e 2 furos de drenagem. Ótimo pra mini jardim de suculentas e cactos ou pra bonsai. Fotos do projeto 3D da peça.",
@@ -5841,7 +5841,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 vasos listrados",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 166.9,
     short: "3 vasos com faixas em relevo e drenagem.",
     description:
       "Três vasos cilíndricos com faixas horizontais em relevo (9,4, 7,6 e 6,4 cm). Furo de drenagem em todos. Fotos do projeto 3D da peça.",
@@ -5853,7 +5853,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de vaso de chão (pés palito)",
     category: "setup",
     art: "box",
-    price: 71.9,
+    price: 107.9,
     short: "Pés palito: tira o vaso do chão.",
     description:
       "Suporte estilo pés palito: anel com aba pra vasos de até 19 cm de base e 3 pernas de 23 cm que encaixam sem cola. Tira o vaso do chão e valoriza a planta. Fotos do projeto 3D da peça.",
@@ -5865,7 +5865,7 @@ const PRODUCTS_A: Product[] = [
     name: "Cachepô geodésico 17 cm",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 132.9,
     short: "Facetado, estilo pedra lapidada.",
     description:
       "Cachepô facetado em estilo low poly, como uma pedra lapidada. Cabe um vaso plástico de até 15 cm dentro. Fotos do projeto 3D da peça.",
@@ -5877,7 +5877,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 4 pés elevadores de vaso",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 37.9,
     short: "Levanta o vaso: água escoa e o piso não mancha.",
     description:
       "Quatro calços com degrau que levantam o vaso do piso: a água escoa, o piso não mancha e a raiz respira. Servem em vasos redondos e quadrados. Fotos do projeto 3D da peça.",
@@ -5889,7 +5889,7 @@ const PRODUCTS_A: Product[] = [
     name: "Escorredor de talheres com pratinho",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 119.9,
     short: "Vazado, 3 divisões e pratinho pra água.",
     description:
       "Porta-talheres vazado com 3 divisões e furos no fundo: a água escorre pro pratinho. Separa garfo, faca e colher. Fotos do projeto 3D da peça.",
@@ -5901,7 +5901,7 @@ const PRODUCTS_A: Product[] = [
     name: "Organizador de talheres para gaveta",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 187.9,
     short: "5 divisões pra gaveta de talheres.",
     description:
       "Bandeja com 5 divisórias e recortes de pega pra arrumar a gaveta de talheres. Paredes finas, cabe mais coisa. Fotos do projeto 3D da peça.",
@@ -5913,7 +5913,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de tablet para receitas",
     category: "setup",
     art: "box",
-    price: 49.9,
+    price: 93.9,
     short: "Tablet ou livro de pé na bancada.",
     description:
       "Apoio inclinado pra tablet ou livro de receitas na bancada, com borda alta que segura e \"RECEITAS\" gravado. A tela fica longe da sujeira da pia. Fotos do projeto 3D da peça.",
@@ -5925,7 +5925,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-filtro de café",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 100.9,
     short: "Filtros 102/103 em pé, um de cada vez.",
     description:
       "Guarda os filtros de papel tamanho 102 e 103 em pé, inclinados e protegidos da poeira, com recorte pra pegar um de cada vez. Fotos do projeto 3D da peça.",
@@ -5937,7 +5937,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-saquinhos de chá com tampa",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 202.9,
     short: "6 sabores separados, tampa com janela.",
     description:
       "Caixa com 6 divisões pra separar os sabores de chá, com tampa de encaixe com janela pra ver o que tem dentro. Fotos do projeto 3D da peça.",
@@ -5949,7 +5949,7 @@ const PRODUCTS_A: Product[] = [
     name: "Fruteira vazada 24 cm",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 121.9,
     short: "Vazada em hexágonos: fruta ventilada.",
     description:
       "Fruteira larga com 3 anéis de furos hexagonais que ventilam a fruta e deixam a peça leve. Centro de mesa bonito. Fotos do projeto 3D da peça.",
@@ -5961,7 +5961,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-garrafas de vinho para 3",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 111.9,
     short: "3 garrafas deitadas, empilhável.",
     description:
       "Berço pra 3 garrafas deitadas (rolha molhada). Os encaixes no topo deixam empilhar vários e montar uma adega. Fotos do projeto 3D da peça.",
@@ -5973,7 +5973,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte árvore para 6 xícaras",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 78.9,
     short: "6 canecas penduradas no cantinho do café.",
     description:
       "Árvore de canecas pro cantinho do café: 6 galhos em alturas diferentes pra pendurar xícaras e canecas pela alça. Fotos do projeto 3D da peça.",
@@ -5985,7 +5985,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-panos de prato de parede",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 41.9,
     short: "3 argolas pra panos secarem à mão.",
     description:
       "Barra de parede com 3 argolas pra panos de prato e toalhinhas: secam esticados e ficam à mão. Fotos do projeto 3D da peça.",
@@ -5997,7 +5997,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de celular dobrável",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 47.9,
     short: "Dobra e vai na mochila; dobradiça já montada.",
     description:
       "Suporte que dobra fechado (cabe na mochila) e abre com dobradiça impressa já montada, sem peça solta. Base com batente pro celular não escorregar. Fotos do projeto 3D da peça.",
@@ -6021,7 +6021,7 @@ const PRODUCTS_A: Product[] = [
     name: "Calha de cabos sob a mesa",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 88.9,
     short: "Esconde filtro de linha e cabos sob a mesa.",
     description:
       "Calha que parafusa embaixo do tampo e esconde filtro de linha, fontes e sobra de cabos. Fundo vazado pra ventilar. Fotos do projeto 3D da peça.",
@@ -6033,7 +6033,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-pendrives e cartões",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 64.9,
     short: "18 vagas: pendrives, SD e microSD.",
     description:
       "Bloco de mesa com 18 vagas: 6 pendrives (USB-A), 6 cartões SD e 6 microSD. Acaba com cartão perdido na gaveta. Fotos do projeto 3D da peça.",
@@ -6045,7 +6045,7 @@ const PRODUCTS_A: Product[] = [
     name: "Estação para 5 celulares",
     category: "setup",
     art: "box",
-    price: 71.9,
+    price: 200.9,
     short: "5 celulares carregando em pé.",
     description:
       "Cinco vãos com divisórias curvas pra deixar os celulares da família (ou da loja) carregando em pé, com furo de cabo em cada vão. Fotos do projeto 3D da peça.",
@@ -6057,7 +6057,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte para caixa de som redonda",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 58.9,
     short: "Caixa de som redonda inclinada, sem rolar.",
     description:
       "Berço inclinado pra caixas de som e assistentes redondos de 9 a 10 cm: o som vai pra frente e a caixa não rola. Saída de cabo atrás. Fotos do projeto 3D da peça.",
@@ -6081,7 +6081,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte para console portátil",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 94.9,
     short: "Console portátil de pé na mesa.",
     description:
       "Apoio inclinado pra console portátil: assiste ou joga com controle sem segurar o aparelho, e o cabo passa por baixo. Fotos do projeto 3D da peça.",
@@ -6093,7 +6093,7 @@ const PRODUCTS_A: Product[] = [
     name: "Organizador de mesa com gaveta",
     category: "setup",
     art: "box",
-    price: 81.9,
+    price: 302.9,
     short: "Canetas em cima e gaveta embaixo.",
     description:
       "Dois copos pra canetas, bandeja pra celular e clipes e uma gaveta embaixo que desliza. Tudo da mesa num bloco só. Fotos do projeto 3D da peça.",
@@ -6105,7 +6105,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte vertical para 4 controles",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 169.9,
     short: "4 controles numa torre compacta.",
     description:
       "Torre com 4 níveis de pinos que guardam 4 controles em pé ocupando pouco espaço na estante. Fotos do projeto 3D da peça.",
@@ -6117,7 +6117,7 @@ const PRODUCTS_A: Product[] = [
     name: "Prateleira de canto para banheiro",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 109.9,
     short: "Canto do box com fundo vazado.",
     description:
       "Prateleira de canto com fundo vazado (a água escorre) e borda que segura shampoo, condicionador e sabonete. Fotos do projeto 3D da peça.",
@@ -6129,7 +6129,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta papel higiênico com apoio",
     category: "setup",
     art: "box",
-    price: 49.9,
+    price: 134.9,
     short: "Papel higiênico + prateleira pro celular.",
     description:
       "Suporte de papel higiênico com prateleira em cima pro celular, chave ou perfume. Troca o rolo pela ponta aberta. Fotos do projeto 3D da peça.",
@@ -6141,7 +6141,7 @@ const PRODUCTS_A: Product[] = [
     name: "Organizador de perfumes em degraus",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 208.9,
     short: "Perfumes à vista em 3 degraus.",
     description:
       "Três degraus curvos pra expor perfumes na penteadeira: todos à vista, os do fundo mais altos. Fotos do projeto 3D da peça.",
@@ -6177,7 +6177,7 @@ const PRODUCTS_A: Product[] = [
     name: "Organizador colmeia 8 nichos",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 129.9,
     short: "8 nichos pra meias e roupas íntimas.",
     description:
       "Colmeia de 8 nichos hexagonais pra gaveta de meias, cuecas, lingerie, gravatas e cintos enrolados. Fotos do projeto 3D da peça.",
@@ -6189,7 +6189,7 @@ const PRODUCTS_A: Product[] = [
     name: "Torre para elásticos e presilhas",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 55.9,
     short: "Xuxinhas na haste, presilhas no prato.",
     description:
       "Haste pra empilhar xuxinhas e elásticos e pratinho na base pra presilhas e grampos. Fotos do projeto 3D da peça.",
@@ -6201,7 +6201,7 @@ const PRODUCTS_A: Product[] = [
     name: "Pote duplo para cotonete e algodão",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 131.9,
     short: "Algodão e cotonete com tampa, lado a lado.",
     description:
       "Dois potes unidos com tampa cada: um pra algodão, outro pra cotonete. Fecham bem e ocupam pouco espaço na pia. Fotos do projeto 3D da peça.",
@@ -6225,7 +6225,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-comprimidos semanal",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 74.9,
     short: "7 dias com tampa e letra colorida.",
     description:
       "Sete compartimentos com tampa de encaixe e a letra do dia em relevo colorido (D S T Q Q S S). Ajuda a não esquecer o remédio. Fotos do projeto 3D da peça.",
@@ -6237,7 +6237,7 @@ const PRODUCTS_A: Product[] = [
     name: "Mandala de parede em camadas",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 121.9,
     short: "3 camadas que fazem sombra na parede.",
     description:
       "Mandala de 23 cm em 3 camadas sobrepostas (grafite, dourado e branco), com recortes que fazem sombra na parede. Pendura num parafuso. Fotos do projeto 3D da peça.",
@@ -6249,7 +6249,7 @@ const PRODUCTS_A: Product[] = [
     name: "Placa de número da casa personalizada",
     category: "personalizados",
     art: "box",
-    price: 61.9,
+    price: 92.9,
     short: "Número e nome da família em relevo.",
     description:
       "Placa de 24 cm com o número da casa grande e o nome da família em letra cursiva, em relevo de outra cor. Depois da compra, envie o número e o nome pelo WhatsApp. A produção começa quando recebermos; fazemos exatamente como for enviado. Fotos do projeto 3D da peça.",
@@ -6263,7 +6263,7 @@ const PRODUCTS_A: Product[] = [
     name: "Par de aparadores de livros",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 110.9,
     short: "Silhueta de montanhas segurando os livros.",
     description:
       "Dois aparadores em L com silhueta de montanhas vazada. Os livros prendem a base e eles seguram a fileira em pé. Fotos do projeto 3D da peça.",
@@ -6275,7 +6275,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte para livro aberto",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 139.9,
     short: "Livro aberto e inclinado, páginas presas.",
     description:
       "Apoio inclinado com 2 presilhas que seguram as páginas: estudo, leitura e receita sem livro fechando sozinho. Fotos do projeto 3D da peça.",
@@ -6287,7 +6287,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-retrato duplo 10x15",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 142.9,
     short: "2 fotos 10x15 em V, de pé sozinho.",
     description:
       "Duas molduras 10x15 unidas em V que ficam em pé sozinhas. As fotos entram por cima. Fotos do projeto 3D da peça.",
@@ -6311,7 +6311,7 @@ const PRODUCTS_A: Product[] = [
     name: "Escultura cubo giroide",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 166.9,
     short: "Cubo matemático em PLA seda.",
     description:
       "Cubo de 8 cm com a estrutura giroide, superfície matemática que se repete nas 3 direções. PLA seda com base preta. Fotos do projeto 3D da peça.",
@@ -6323,7 +6323,7 @@ const PRODUCTS_A: Product[] = [
     name: "Escultura espiral dupla",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 75.9,
     short: "Duas hélices entrelaçadas em PLA seda.",
     description:
       "Duas hélices entrelaçadas com degraus, como uma escada em espiral, numa base preta. Peça de estante e presente pra quem gosta de ciência. Fotos do projeto 3D da peça.",
@@ -6335,7 +6335,7 @@ const PRODUCTS_A: Product[] = [
     name: "Palavra \"Gratidão\" de mesa",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 52.9,
     short: "\"Gratidão\" em letra cursiva.",
     description:
       "Letreiro \"Gratidão\" em letra cursiva sobre base, pra estante, aparador e recepção. Outra palavra (Família, Fé, Amor)? Pergunte antes de comprar. Fotos do projeto 3D da peça.",
@@ -6347,7 +6347,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 casinhas de Natal luminária",
     category: "natal",
     art: "box",
-    price: 71.9,
+    price: 231.9,
     short: "Vila natalina que acende com LED.",
     description:
       "Três casinhas com janelas, porta e estrela vazadas e neve no telhado. Com pisca-pisca ou vela de LED dentro, viram uma vila natalina iluminada. Fotos do projeto 3D da peça.",
@@ -6359,7 +6359,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 4 bolas de Natal com nome",
     category: "personalizados",
     art: "box",
-    price: 44.9,
+    price: 57.9,
     short: "Um enfeite com o nome de cada um.",
     description:
       "Quatro enfeites de árvore com o nome de cada pessoa da família em relevo branco, com argola pra pendurar. Depois da compra, envie os 4 nomes (até 8 letras cada) pelo WhatsApp. A produção começa quando recebermos; fazemos exatamente como for enviado. Fotos do projeto 3D da peça.",
@@ -6373,7 +6373,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 flocos de neve de encaixe",
     category: "natal",
     art: "box",
-    price: 36.9,
+    price: 51.9,
     short: "Flocos em cruz que ficam em pé.",
     description:
       "Três flocos de neve de 2 peças que encaixam em cruz e ficam em pé, em 3 tamanhos. Também penduram na árvore pela ponta. Fotos do projeto 3D da peça.",
@@ -6385,7 +6385,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 pinheiros low poly",
     category: "natal",
     art: "box",
-    price: 61.9,
+    price: 196.9,
     short: "3 pinheiros facetados com estrela.",
     description:
       "Três pinheiros facetados de 19, 15 e 11,5 cm com estrela dourada no topo. Decoração de Natal moderna pra mesa e aparador. Fotos do projeto 3D da peça.",
@@ -6397,7 +6397,7 @@ const PRODUCTS_A: Product[] = [
     name: "Bota de Natal porta-doces",
     category: "natal",
     art: "box",
-    price: 39.9,
+    price: 105.9,
     short: "Bota oca pra encher de doces.",
     description:
       "Bota de Natal oca com punho branco pra encher de balas, chocolates e pirulitos. Enfeite de mesa e lembrancinha. Fotos do projeto 3D da peça.",
@@ -6410,7 +6410,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte para bananas",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 78.9,
     short: "Banana pendurada não amassa.",
     description:
       "Suporte de bancada com gancho pra pendurar o cacho de bananas. Pendurada, a banana não amassa por baixo e amadurece por igual. Base larga e pesada pra não tombar. Fotos do projeto 3D da peça.",
@@ -6422,7 +6422,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-fitas adesivas para 3 rolos",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 99.9,
     short: "3 rolos num eixo, com serrinha.",
     description:
       "Dispenser de mesa pra até 3 rolos de fita (durex, crepe, washi) num eixo só, com serrinha de corte na frente. Base pesada que não sai do lugar quando você puxa a fita. Fotos do projeto 3D da peça.",
@@ -6434,7 +6434,7 @@ const PRODUCTS_A: Product[] = [
     name: "Organizador de esmaltes de parede",
     category: "setup",
     art: "box",
-    price: 81.9,
+    price: 190.9,
     short: "24 esmaltes à vista na parede.",
     description:
       "Painel de parede com 3 prateleiras com borda frontal, pra cerca de 24 vidros de esmalte à vista. Fixa por 2 furos tipo fechadura (parafusos inclusos não). Fotos do projeto 3D da peça.",
@@ -6470,7 +6470,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de parede para secador",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 48.9,
     short: "Secador e fio guardados na parede.",
     description:
       "Anel de parede que segura o secador pelo bico, com abertura pro cabo e gancho embaixo pra enrolar o fio ou pendurar a chapinha. Fotos do projeto 3D da peça.",
@@ -6482,7 +6482,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de saco de lixo para porta de armário",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 67.9,
     short: "Lixeira na porta do armário, sem furar.",
     description:
       "Encaixa por cima da porta do armário da pia, sem furar, e segura a boca do saco aberta num aro. Ótimo pra lixo de cozinha ou de orgânicos enquanto cozinha. Fotos do projeto 3D da peça.",
@@ -6494,7 +6494,7 @@ const PRODUCTS_A: Product[] = [
     name: "Organizador de temperos para gaveta",
     category: "setup",
     art: "box",
-    price: 163.9,
+    price: 311.9,
     short: "Rótulos à vista dentro da gaveta.",
     description:
       "Kit com 2 organizadores pra deitar os potes de tempero dentro da gaveta, com o rótulo virado pra cima. Cada módulo tem 2 fileiras de 5 berços: 10 potes por módulo, 20 no kit. O pote fica no berço sem rolar e a fileira de trás é mais alta pra ler todos os rótulos. Use lado a lado ou um atrás do outro. Potes não acompanham. Fotos do projeto 3D da peça.",
@@ -6506,7 +6506,7 @@ const PRODUCTS_A: Product[] = [
     name: "Escorredor de copos com 6 pinos",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 158.9,
     short: "6 copos secando de boca pra baixo.",
     description:
       "Bandeja com 6 pinos pra secar copos e garrafinhas de boca pra baixo. A água escorre pelas fendas e fica na borda da bandeja. Fotos do projeto 3D da peça.",
@@ -6518,7 +6518,7 @@ const PRODUCTS_A: Product[] = [
     name: "Separador de moedas (5 tubos)",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 146.9,
     short: "Uma coluna para cada moeda do real.",
     description:
       "Cinco tubos, um pra cada moeda do real (5, 10, 25, 50 centavos e 1 real), com o valor marcado na base. A fenda lateral deixa ver quanto tem em cada um. Fotos do projeto 3D da peça.",
@@ -6530,7 +6530,7 @@ const PRODUCTS_A: Product[] = [
     name: "Capa para caixa de lenço (colmeia)",
     category: "setup",
     art: "box",
-    price: 49.9,
+    price: 161.9,
     short: "Esconde a caixa de lenço.",
     description:
       "Capa vazada em colmeia que vai por cima da caixa de lenço de papel comum e esconde a embalagem. Abertura no topo pra puxar o lenço. Fotos do projeto 3D da peça.",
@@ -6542,7 +6542,7 @@ const PRODUCTS_A: Product[] = [
     name: "Lixeira de mesa com tampa",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 192.9,
     short: "Lixeirinha canelada com tampa.",
     description:
       "Lixeirinha de mesa com textura canelada e tampa com abertura, pra papel, cascas e embalagens na escrivaninha ou na bancada. Fotos do projeto 3D da peça.",
@@ -6554,7 +6554,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 nichos hexagonais",
     category: "setup",
     art: "box",
-    price: 141.9,
+    price: 495.9,
     short: "Colmeia de nichos na parede.",
     description:
       "Três nichos hexagonais de 20 cm pra montar uma colmeia na parede: suculentas, livros pequenos, velas e bonecos. Fixe cada um com parafuso pelo fundo. Fotos do projeto 3D da peça.",
@@ -6566,7 +6566,7 @@ const PRODUCTS_A: Product[] = [
     name: "Caixa organizadora de carregadores",
     category: "setup",
     art: "box",
-    price: 71.9,
+    price: 214.9,
     short: "Esconde régua e carregadores.",
     description:
       "Caixa que esconde o filtro de linha e as fontes: os cabos saem por 5 furos na tampa e a régua entra pelo vão lateral. Fim do emaranhado na mesa. Fotos do projeto 3D da peça.",
@@ -6578,7 +6578,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 molduras estilo polaroid",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 72.9,
     short: "Fotos instantâneas na parede.",
     description:
       "Molduras no formato instantânea pra fotos de 8 x 8 cm: a foto desliza por cima no trilho e fica presa. Ficam lindas em trio, levemente tortas na parede. Fotos do projeto 3D da peça.",
@@ -6590,7 +6590,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 6 marcadores de lugar de Natal",
     category: "natal",
     art: "box",
-    price: 44.9,
+    price: 58.9,
     short: "O nome de cada um na mesa da ceia.",
     description:
       "Seis pinheirinhos com fenda pra cartão: marque o lugar de cada convidado na ceia ou use como porta-cardápio. 3 vermelhos e 3 verdes. Fotos do projeto 3D da peça.",
@@ -6614,7 +6614,7 @@ const PRODUCTS_A: Product[] = [
     name: "Escada para 3 vasinhos",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 122.9,
     short: "3 vasinhos em degraus.",
     description:
       "Escadinha de 3 degraus pra vasinhos de suculenta e cacto, um mais alto que o outro. Fica bonita em mesa, janela ou estante. Fotos do projeto 3D da peça.",
@@ -6626,7 +6626,7 @@ const PRODUCTS_A: Product[] = [
     name: "Organizador de correspondência",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 215.9,
     short: "Contas e cartas separadas.",
     description:
       "Três divisórias em alturas diferentes pra separar contas a pagar, cartas e papéis do dia. Fica na entrada ou na escrivaninha. Fotos do projeto 3D da peça.",
@@ -6638,7 +6638,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-sachês de açúcar e adoçante",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 69.9,
     short: "Cantinho do café organizado.",
     description:
       "Caixinha com 3 divisões e frente rebaixada pra sachês de açúcar, adoçante e chá no cantinho do café. Fotos do projeto 3D da peça.",
@@ -6651,7 +6651,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-utensílios de cozinha canelado",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 168.9,
     short: "Utensílios em pé e separados.",
     description:
       "Pote canelado de 15 cm pra colheres de pau, conchas e espátulas do lado do fogão. Por dentro tem 3 divisões que separam os utensílios e não deixam tudo cair pro mesmo lado. Fotos do projeto 3D da peça.",
@@ -6663,7 +6663,7 @@ const PRODUCTS_A: Product[] = [
     name: "Descanso de colher e concha",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 54.9,
     short: "Fogão limpo enquanto cozinha.",
     description:
       "Apoio de bancada pra largar a colher ou a concha enquanto cozinha, sem sujar o fogão. Borda alta segura o molho e o encaixe na ponta apoia o cabo. Fotos do projeto 3D da peça.",
@@ -6675,7 +6675,7 @@ const PRODUCTS_A: Product[] = [
     name: "Cepo de facas universal",
     category: "setup",
     art: "box",
-    price: 91.9,
+    price: 306.9,
     short: "Qualquer faca, em qualquer lugar.",
     description:
       "Cepo sem fendas fixas: o miolo é uma grade de varetas que aceita facas de qualquer tamanho e formato, em qualquer posição. Topo inclinado pra facilitar tirar e guardar. Fotos do projeto 3D da peça.",
@@ -6687,7 +6687,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de aparelho de barbear e pincel",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 48.9,
     short: "Aparelho e pincel secando direito.",
     description:
       "Suporte de bancada com 2 garfos: o aparelho fica pendurado pela cabeça e o pincel de cabeça pra baixo, pra secar direito e durar mais. Fotos do projeto 3D da peça.",
@@ -6699,7 +6699,7 @@ const PRODUCTS_A: Product[] = [
     name: "Cesto organizador de banheiro vazado",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 148.9,
     short: "Banheiro organizado e ventilado.",
     description:
       "Cesto vazado de 22 cm pra cremes, shampoos e maquiagem no armário ou na bancada. As fendas deixam ventilar e mostram o que tem dentro; tem pegador nas laterais. Fotos do projeto 3D da peça.",
@@ -6711,7 +6711,7 @@ const PRODUCTS_A: Product[] = [
     name: "Comedouro elevado inclinado para gato",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 142.9,
     short: "Pescoço do gato agradece.",
     description:
       "Suporte que eleva a tigela a 10 cm e inclina 15°, deixando o pescoço do gato numa posição mais confortável pra comer. Tigela não inclusa. Fotos do projeto 3D da peça.",
@@ -6723,7 +6723,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-saquinhos pet com tampa de rosca",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 36.9,
     short: "Saquinhos sempre na guia.",
     description:
       "Tubinho pra levar o rolo de saquinhos de cocô no passeio. A tampa rosqueia e tem alça pra prender na guia; o saquinho sai pela fenda lateral. Fotos do projeto 3D da peça.",
@@ -6735,7 +6735,7 @@ const PRODUCTS_A: Product[] = [
     name: "Bola dispenser de ração",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 52.9,
     short: "Comer brincando, mais devagar.",
     description:
       "Bola de 8,4 cm que abre ao meio: coloque ração ou petisco seco e o pet rola a bola pra fazer os grãos caírem pelos furos. Distrai e faz comer mais devagar. Fotos do projeto 3D da peça.",
@@ -6747,7 +6747,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 4 bicos regadores para garrafa PET",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 46.9,
     short: "Garrafa PET vira regador.",
     description:
       "Rosqueie na garrafa de refrigerante comum e ela vira regador: 2 bicos chuveirinho pra mudas e horta e 2 bicos finos pra vasos pequenos e suculentas. Fotos do projeto 3D da peça.",
@@ -6759,7 +6759,7 @@ const PRODUCTS_A: Product[] = [
     name: "Comedouro de pássaros casinha",
     category: "setup",
     art: "box",
-    price: 81.9,
+    price: 294.9,
     short: "Sementes descendo sozinhas.",
     description:
       "Comedouro em forma de casinha com silo central: as sementes descem sozinhas pra bandeja conforme os pássaros comem. Telhado de encaixe e argola pra pendurar. Fotos do projeto 3D da peça.",
@@ -6771,7 +6771,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta post-it com 3 canetas",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 69.9,
     short: "Bloco e caneta sempre juntos.",
     description:
       "Base pro bloco de notas adesivas de 7,6 x 7,6 cm com 3 furos pra canetas ao lado. Recorte frontal pra pegar a folha fácil. Fotos do projeto 3D da peça.",
@@ -6783,7 +6783,7 @@ const PRODUCTS_A: Product[] = [
     name: "Pegboard de mesa com 3 acessórios",
     category: "setup",
     art: "box",
-    price: 111.9,
+    price: 172.9,
     short: "Setup organizado na vertical.",
     description:
       "Painel perfurado de mesa com pés, pra organizar o setup na vertical. Vem com copo pra canetas, prateleira e gancho que encaixam em qualquer furo. Fotos do projeto 3D da peça.",
@@ -6795,7 +6795,7 @@ const PRODUCTS_A: Product[] = [
     name: "Par de suportes de notebook inclinado",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 101.9,
     short: "Notebook inclinado e ventilado.",
     description:
       "Dois calços laterais que inclinam o notebook pra digitar melhor e ventilar por baixo. A borda na frente segura o notebook no lugar. Fotos do projeto 3D da peça.",
@@ -6807,7 +6807,7 @@ const PRODUCTS_A: Product[] = [
     name: "Expositor para 3 relógios",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 121.9,
     short: "3 relógios à mostra.",
     description:
       "Expositor de mesa com 3 almofadas ovais em alturas diferentes, pra deixar os relógios fechados e à mostra na cômoda ou na loja. Fotos do projeto 3D da peça.",
@@ -6819,7 +6819,7 @@ const PRODUCTS_A: Product[] = [
     name: "Organizador de brocas e bits",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 187.9,
     short: "Cada broca no seu número.",
     description:
       "Bloco em 3 degraus: 14 encaixes sextavados de 1/4\" pra bits, 14 furos numerados pra brocas de 1,5 a 10 mm e 10 encaixes pra soquetes e adaptadores. Fotos do projeto 3D da peça.",
@@ -6831,7 +6831,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de parede para furadeira",
     category: "setup",
     art: "box",
-    price: 49.9,
+    price: 91.9,
     short: "Furadeira pendurada na parede.",
     description:
       "Suporte de parede com 2 vãos: a furadeira e a parafusadeira encaixam pelo cabo e ficam penduradas pela cabeça. Reforço em mão-francesa. Fotos do projeto 3D da peça.",
@@ -6843,7 +6843,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de parede para 8 chaves de fenda",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 60.9,
     short: "8 chaves à mão na parede.",
     description:
       "Barra de parede com 8 encaixes abertos pela frente, em 2 tamanhos alternados, pra pendurar chaves de fenda e Phillips pelo cabo. Fotos do projeto 3D da peça.",
@@ -6855,7 +6855,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-palhetas em forma de violão",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 47.9,
     short: "Palhetas guardadas num violão.",
     description:
       "Caixinha em forma de violão com braço e tampa preta com boca e cordas em relevo. Guarda as palhetas e fica bonita na mesa de quem toca. Fotos do projeto 3D da peça.",
@@ -6867,7 +6867,7 @@ const PRODUCTS_A: Product[] = [
     name: "Estojo redondo para fones e cabos",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 45.9,
     short: "Fone sem nó na mochila.",
     description:
       "Estojo de 7 cm pra levar fone com fio, cabo de carregador ou pen drive na mochila sem embolar. A tampa encaixa com firmeza. Fotos do projeto 3D da peça.",
@@ -6879,7 +6879,7 @@ const PRODUCTS_A: Product[] = [
     name: "Apoio de livro aberto em triângulo",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 91.9,
     short: "Pausa na leitura sem dobrar o livro.",
     description:
       "Apoie o livro aberto por cima do triângulo e ele guarda a página sem forçar a lombada. A fenda no topo também funciona como marcador. Fotos do projeto 3D da peça.",
@@ -6891,7 +6891,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 4 puxadores de gaveta 128 mm",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 62.9,
     short: "Móvel renovado sem furar de novo.",
     description:
       "Puxadores em arco com furação padrão de 128 mm entre centros, pra renovar gavetas e armários sem refazer furos. Furo guia pra parafuso M4. Fotos do projeto 3D da peça.",
@@ -6927,7 +6927,7 @@ const PRODUCTS_A: Product[] = [
     name: "Bandeja porta-chaves de entrada",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 98.9,
     short: "Chaves sempre no mesmo lugar.",
     description:
       "Bandeja de aparador com 3 nichos: chaves de um lado, moedas e fone do outro. Bordas arredondadas e fundo liso. Fotos do projeto 3D da peça.",
@@ -6939,7 +6939,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-carretéis de linha (20 pinos)",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 138.9,
     short: "20 linhas organizadas por cor.",
     description:
       "Base com 20 pinos levemente inclinados pra organizar carretéis de linha de costura por cor, à vista na mesa da máquina. Fotos do projeto 3D da peça.",
@@ -6951,7 +6951,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 porta-velas tealight geométricos",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 92.9,
     short: "Trio torcido para velas de LED.",
     description:
       "Três porta-velas facetados e torcidos, de 3,6, 4,6 e 6 cm, em PLA seda brilhante. Para velas de LED tipo rechaud. Fotos do projeto 3D da peça.",
@@ -6963,7 +6963,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso rosto decorativo",
     category: "setup",
     art: "box",
-    price: 71.9,
+    price: 138.9,
     short: "Vaso com rosto sereno.",
     description:
       "Vaso escultural de 17 cm com rosto sereno de olhos fechados em relevo. Furo de drenagem no fundo; fica lindo com espada-de-são-jorge ou flores secas. Fotos do projeto 3D da peça.",
@@ -6975,7 +6975,7 @@ const PRODUCTS_A: Product[] = [
     name: "Estação de propagação com 3 tubos",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 89.9,
     short: "Mudas na água à vista.",
     description:
       "Suporte pra enraizar mudas na água e acompanhar as raízes crescendo. Segura 3 tubos de ensaio de 25 mm pela boca; tubos não inclusos. Fotos do projeto 3D da peça.",
@@ -6987,7 +6987,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso para orquídea vazado",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 123.9,
     short: "Raiz de orquídea respirando.",
     description:
       "Vaso com fendas nas laterais e furos no fundo pra ventilar as raízes da orquídea e escoar a água, como pedem as epífitas. Fotos do projeto 3D da peça.",
@@ -6999,7 +6999,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-rolos reserva (2 rolos)",
     category: "setup",
     art: "box",
-    price: 49.9,
+    price: 89.9,
     short: "Rolo reserva sempre à mão.",
     description:
       "Haste de chão com base redonda pra deixar 2 rolos de reserva ao lado do vaso. Nunca mais faltar papel na hora errada. Fotos do projeto 3D da peça.",
@@ -7011,7 +7011,7 @@ const PRODUCTS_A: Product[] = [
     name: "Jogo de xadrez completo",
     category: "setup",
     art: "box",
-    price: 121.9,
+    price: 269.9,
     short: "Xadrez completo, pronto pra jogar.",
     description:
       "Tabuleiro de 24 cm com casas em 2 cores e as 32 peças clássicas (rei de 5,8 cm), brancas e pretas. Fotos do projeto 3D da peça.",
@@ -7023,7 +7023,7 @@ const PRODUCTS_A: Product[] = [
     name: "Labirinto de bolinha",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 105.9,
     short: "Do verde ao vermelho sem errar.",
     description:
       "Labirinto de 12 x 12 caminhos: incline a caixa pra levar a bolinha do ponto verde ao vermelho. Bolinha de aço e tampa não inclusas (use bolinha de 6 mm). Fotos do projeto 3D da peça.",
@@ -7035,7 +7035,7 @@ const PRODUCTS_A: Product[] = [
     name: "Torre de dados RPG com bandeja",
     category: "setup",
     art: "box",
-    price: 81.9,
+    price: 191.9,
     short: "Rolagem justa no RPG.",
     description:
       "Solte os dados no topo da torre: eles batem em 3 rampas internas e saem pela porta em arco direto na bandeja. Rolagem justa e sem dado caindo da mesa. Fotos do projeto 3D da peça.",
@@ -7047,7 +7047,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 2 ioiôs",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 55.9,
     short: "Brinquedo retrô em dobro.",
     description:
       "Dois ioiôs clássicos de 6 cm, um vermelho e um azul. Cada um tem 2 metades e um eixo de encaixe; é só passar o cordão. Cordão não incluso. Fotos do projeto 3D da peça.",
@@ -7059,7 +7059,7 @@ const PRODUCTS_A: Product[] = [
     name: "Jogo Resta Um",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 120.9,
     short: "Sobra um só? Você venceu.",
     description:
       "O clássico de raciocínio: 33 furos em cruz e 32 pinos. Pule um pino por cima do outro pra retirá-lo, até sobrar só um no centro. Fotos do projeto 3D da peça.",
@@ -7071,7 +7071,7 @@ const PRODUCTS_A: Product[] = [
     name: "Guirlanda de Natal low poly",
     category: "natal",
     art: "box",
-    price: 91.9,
+    price: 116.9,
     short: "Guirlanda que dura o Natal todo.",
     description:
       "Guirlanda de 23 cm de folhas facetadas, com 6 bolinhas e laço vermelho de encaixe. Pra porta ou parede; não perde folha nem desbota no sol como as de plástico. Fotos do projeto 3D da peça.",
@@ -7083,7 +7083,7 @@ const PRODUCTS_A: Product[] = [
     name: "Anjo de Natal de mesa",
     category: "natal",
     art: "box",
-    price: 39.9,
+    price: 47.9,
     short: "Anjo dourado da ceia.",
     description:
       "Anjo de 15 cm em silhueta com asas em camada e auréola, sobre base. Em PLA seda brilhante, pra presépio, aparador ou mesa da ceia. Fotos do projeto 3D da peça.",
@@ -7095,7 +7095,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 6 argolas de guardanapo de Natal",
     category: "natal",
     art: "box",
-    price: 39.9,
+    price: 67.9,
     short: "Guardanapo de ceia caprichado.",
     description:
       "Seis argolas de guardanapo pra mesa da ceia: 3 douradas com estrela e 3 verdes com pinheirinho no topo. Fotos do projeto 3D da peça.",
@@ -7107,7 +7107,7 @@ const PRODUCTS_A: Product[] = [
     name: "Trenó de Natal porta-doces",
     category: "natal",
     art: "box",
-    price: 71.9,
+    price: 98.9,
     short: "Bombons chegando de trenó.",
     description:
       "Trenó de 22 cm com esquis curvos pra servir bombons ou guardar enfeites no centro da mesa de Natal. Fotos do projeto 3D da peça.",
@@ -7119,7 +7119,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 ganchos folha de costela-de-adão",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 63.9,
     short: "Folha que segura suas coisas.",
     description:
       "Ganchos de parede no formato da folha de costela-de-adão, com os recortes e furos da folha de verdade. Pra chaves, bolsas, toalhas e fones. Fotos do projeto 3D da peça.",
@@ -7132,7 +7132,7 @@ const PRODUCTS_A: Product[] = [
     name: "Espremedor de cítricos com copo",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 121.9,
     short: "Suco direto no copo.",
     description:
       "Espremedor manual em 2 peças: o cone com frisos e a peneira encaixam por cima do copo com bico e alça. Esprema, tire o cone e sirva direto do copo. Fotos do projeto 3D da peça.",
@@ -7144,7 +7144,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 funis encaixáveis",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 46.9,
     short: "3 tamanhos, um dentro do outro.",
     description:
       "Três funis de 6,4, 9,2 e 12 cm que guardam um dentro do outro. Com alça pra pendurar; servem pra potes, garrafas e temperos. Fotos do projeto 3D da peça.",
@@ -7156,7 +7156,7 @@ const PRODUCTS_A: Product[] = [
     name: "Organizador vertical de tampas",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 251.9,
     short: "Fim da avalanche de tampas.",
     description:
       "Separa as tampas dos potes em pé, em 6 divisões, pra achar a certa sem derrubar a pilha toda do armário. Fotos do projeto 3D da peça.",
@@ -7168,7 +7168,7 @@ const PRODUCTS_A: Product[] = [
     name: "Paliteiro com tampa",
     category: "setup",
     art: "box",
-    price: 21.9,
+    price: 33.9,
     short: "Palitos limpos e à mão.",
     description:
       "Porta-palitos octogonal com tampa de puxador redondo que protege os palitos da poeira. Cabe um pacote inteiro. Fotos do projeto 3D da peça.",
@@ -7180,7 +7180,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit saleiro e pimenteiro",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 69.9,
     short: "Sal e pimenta sem confusão.",
     description:
       "Saleiro branco e pimenteiro grafite com SAL e PIMENTA em relevo e tampas de rosca: 7 furos finos pro sal, 4 maiores pra pimenta. Fotos do projeto 3D da peça.",
@@ -7192,7 +7192,7 @@ const PRODUCTS_A: Product[] = [
     name: "Dispenser de latas para geladeira",
     category: "setup",
     art: "box",
-    price: 71.9,
+    price: 264.9,
     short: "Pegou uma, chega a próxima.",
     description:
       "Organizador em 2 andares: coloque as latas por cima e elas rolam pra frente sozinhas. Tire uma, a próxima já vem. Cabe 6 latas de 350 ml. Fotos do projeto 3D da peça.",
@@ -7204,7 +7204,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-tábuas de corte",
     category: "setup",
     art: "box",
-    price: 49.9,
+    price: 177.9,
     short: "Tábuas em pé, secando.",
     description:
       "Suporte de bancada com 4 vãos pra guardar tábuas de corte e assadeiras em pé, secando e ventilando. Fotos do projeto 3D da peça.",
@@ -7216,7 +7216,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de parede para chapinha e babyliss",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 74.9,
     short: "Chapinha e babyliss guardados.",
     description:
       "Dois bolsos de parede pra guardar a chapinha e o modelador de cachos, com fenda no fundo pro fio e gancho pra enrolar o cabo. Fotos do projeto 3D da peça.",
@@ -7228,7 +7228,7 @@ const PRODUCTS_A: Product[] = [
     name: "Bandeja de pia de banheiro",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 67.9,
     short: "Pia arrumada.",
     description:
       "Bandeja de bancada pra pia do banheiro ou lavabo, com divisória pro sabonete em barra. Junta sabonete líquido, perfume e escova num lugar só. Fotos do projeto 3D da peça.",
@@ -7240,7 +7240,7 @@ const PRODUCTS_A: Product[] = [
     name: "Brinquedo torre de bolinhas para gato",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 195.9,
     short: "Gato entretido por horas.",
     description:
       "Três pistas circulares com bolinhas que o gato empurra pelas aberturas. Base larga pra não tombar e topo pra segurar. Fotos do projeto 3D da peça.",
@@ -7264,7 +7264,7 @@ const PRODUCTS_A: Product[] = [
     name: "Calendário perpétuo de mesa",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 94.9,
     short: "Calendário pra vida toda.",
     description:
       "Calendário que nunca acaba: 2 cubos com números gravados formam todos os dias do mês e as plaquinhas trocam o mês. O 6 virado vira 9. Fotos do projeto 3D da peça.",
@@ -7276,7 +7276,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-lápis de cor (60 furos)",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 222.9,
     short: "60 cores à vista.",
     description:
       "Organizador em 5 degraus com 60 furos pra lápis de cor, canetinhas e lápis aquarelável, todos à vista e na ordem das cores. Fotos do projeto 3D da peça.",
@@ -7288,7 +7288,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-canetas para quadro branco",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 52.9,
     short: "Pincel sempre no quadro.",
     description:
       "Calha de 20 cm pra pincéis de quadro branco e apagador. Cola com fita dupla face na borda do quadro ou na parede. Fotos do projeto 3D da peça.",
@@ -7300,7 +7300,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-baralho duplo",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 63.9,
     short: "2 baralhos protegidos.",
     description:
       "Caixa pra 2 baralhos comuns, com divisória no meio e tampa que desliza no trilho. Protege as cartas na mochila e na mesa de jogo. Fotos do projeto 3D da peça.",
@@ -7312,7 +7312,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-canetas gatinho",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 65.9,
     short: "Mesa mais fofa.",
     description:
       "Porta-canetas em forma de gatinho com orelhas e carinha preta em relevo. Fofo pra mesa de estudo ou escritório. Fotos do projeto 3D da peça.",
@@ -7324,7 +7324,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte para jogo de chaves Allen",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 56.9,
     short: "Cada chave Allen no seu número.",
     description:
       "Base com 9 encaixes sextavados numerados pra chaves Allen de 1,5 a 10 mm. Cada chave no seu lugar, de pé. Fotos do projeto 3D da peça.",
@@ -7336,7 +7336,7 @@ const PRODUCTS_A: Product[] = [
     name: "Caixa organizadora de parafusos (12 divisões)",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 206.9,
     short: "12 divisões, nada misturado.",
     description:
       "Caixa de 20 x 13 cm com 12 divisões e tampa de encaixe, pra parafusos, buchas, pregos, porcas e miçangas. Fotos do projeto 3D da peça.",
@@ -7360,7 +7360,7 @@ const PRODUCTS_A: Product[] = [
     name: "Cabide organizador de cintos (10 ganchos)",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 43.9,
     short: "10 cintos à vista no armário.",
     description:
       "Cabide que pendura no varão do guarda-roupa com 10 ganchos pra cintos, gravatas, lenços e colares. Fotos do projeto 3D da peça.",
@@ -7372,7 +7372,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 vasinhos de flor única",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 92.9,
     short: "Uma flor, três vasinhos.",
     description:
       "Trio de vasinhos de gargalo fino pra uma flor só, um galho seco ou uma folhagem: um ânfora, um bojudo e um torcido de 14 cm. Recebem água. Fotos do projeto 3D da peça.",
@@ -7384,7 +7384,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-retrato coração",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 102.9,
     short: "A foto vira coração.",
     description:
       "Moldura de mesa em forma de coração com apoio traseiro. A foto entra pelo trilho de cima e fica recortada no formato do coração. Fotos do projeto 3D da peça.",
@@ -7396,7 +7396,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de parede para vaso (anel)",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 49.9,
     short: "Planta flutuando na parede.",
     description:
       "Suporte de parede com anel que segura vasos de 11 a 12 cm pela borda. Deixa a planta flutuando na parede. Fotos do projeto 3D da peça.",
@@ -7408,7 +7408,7 @@ const PRODUCTS_A: Product[] = [
     name: "Cabideiro sobre a porta (5 ganchos)",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 58.9,
     short: "5 ganchos sem furar nada.",
     description:
       "Encaixa por cima da porta, sem furar, e dá 5 ganchos pra toalhas, roupões, bolsas e mochilas. Fotos do projeto 3D da peça.",
@@ -7432,7 +7432,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 6 ganchos S",
     category: "setup",
     art: "box",
-    price: 21.9,
+    price: 31.9,
     short: "Mais espaço no varão.",
     description:
       "Ganchos em S pra pendurar bolsas, cachecóis, panos e utensílios no varão do armário ou na barra da cozinha. Fotos do projeto 3D da peça.",
@@ -7444,7 +7444,7 @@ const PRODUCTS_A: Product[] = [
     name: "Letreiro LOVE de mesa",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 53.9,
     short: "LOVE na estante.",
     description:
       "Letreiro LOVE em letras grossas de 7 cm, em pé sobre base, pra estante, quarto ou mesa de festa. Fotos do projeto 3D da peça.",
@@ -7456,7 +7456,7 @@ const PRODUCTS_A: Product[] = [
     name: "Luminária cogumelo para vela de LED",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 92.9,
     short: "Cogumelo de luz pro quarto.",
     description:
       "Cogumelo de 12 cm com chapéu vazado que espalha bolinhas de luz pelo quarto. Por dentro vai uma vela de LED tipo rechaud (não inclusa). Fotos do projeto 3D da peça.",
@@ -7468,7 +7468,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 20 clips para orquídea (borboleta)",
     category: "setup",
     art: "box",
-    price: 21.9,
+    price: 32.9,
     short: "Haste presa sem machucar.",
     description:
       "Clipes com borboletinha pra prender a haste da orquídea no tutor sem machucar. 20 unidades em 4 cores. Fotos do projeto 3D da peça.",
@@ -7480,7 +7480,7 @@ const PRODUCTS_A: Product[] = [
     name: "Sementeira de 15 cavidades",
     category: "setup",
     art: "box",
-    price: 49.9,
+    price: 217.9,
     short: "Horta começando do zero.",
     description:
       "Bandeja de mudas com 15 copinhos cônicos furados e bandeja de água por baixo. Para germinar sementes de horta e flores antes do transplante. Fotos do projeto 3D da peça.",
@@ -7492,7 +7492,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 mini ferramentas de jardinagem",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 54.9,
     short: "Jardinagem de vaso.",
     description:
       "Pazinha larga, pazinha estreita e ancinho de 20 cm pra vasos, suculentas e hortas pequenas. Furo no cabo pra pendurar. Fotos do projeto 3D da peça.",
@@ -7504,7 +7504,7 @@ const PRODUCTS_A: Product[] = [
     name: "Relógio de sol de jardim",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 141.9,
     short: "A hora pela sombra.",
     description:
       "Relógio de sol de 22 cm com marcas de 6h às 18h e gnômon dourado. Decoração de jardim que mostra a hora com a sombra. Fotos do projeto 3D da peça.",
@@ -7516,7 +7516,7 @@ const PRODUCTS_A: Product[] = [
     name: "Jogo de damas",
     category: "setup",
     art: "box",
-    price: 81.9,
+    price: 227.9,
     short: "Damas pra família toda.",
     description:
       "Tabuleiro de 24 cm com casas de 2,8 cm e 24 peças (12 brancas e 12 vermelhas) com sulco pra empilhar a dama. Fotos do projeto 3D da peça.",
@@ -7528,7 +7528,7 @@ const PRODUCTS_A: Product[] = [
     name: "Dominó 28 peças com estojo",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 186.9,
     short: "Dominó clássico pro fim de semana.",
     description:
       "Dominó completo de 28 peças (duplo 6) com pontos em baixo-relevo e estojo pra guardar. Fotos do projeto 3D da peça.",
@@ -7540,7 +7540,7 @@ const PRODUCTS_A: Product[] = [
     name: "Catapulta de mesa",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 67.9,
     short: "Arremesso medieval na mesa.",
     description:
       "Catapulta medieval de montar: aperte a ponta do braço e solte pra arremessar uma bolinha de papel ou de pingue-pongue. Fotos do projeto 3D da peça.",
@@ -7552,7 +7552,7 @@ const PRODUCTS_A: Product[] = [
     name: "Torre de blocos de equilíbrio (48 peças)",
     category: "setup",
     art: "box",
-    price: 111.9,
+    price: 438.9,
     short: "Quem derrubar perde.",
     description:
       "Jogo de equilíbrio com 48 blocos de 7,5 x 2,5 x 1,5 cm: monte a torre de 16 andares e tire um bloco por vez sem derrubar. Fotos do projeto 3D da peça.",
@@ -7564,7 +7564,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-retrato de Natal pinheiro",
     category: "natal",
     art: "box",
-    price: 49.9,
+    price: 95.9,
     short: "A foto da família na árvore.",
     description:
       "Moldura de mesa em forma de pinheiro com estrela no topo, pra foto 10 x 10 cm da família no Natal. Fotos do projeto 3D da peça.",
@@ -7576,7 +7576,7 @@ const PRODUCTS_A: Product[] = [
     name: "Coroa do Advento para 4 velas",
     category: "natal",
     art: "box",
-    price: 81.9,
+    price: 143.9,
     short: "Uma vela por semana até o Natal.",
     description:
       "Coroa de 23,6 cm com folhagem facetada, bagas vermelhas e 4 suportes pra velas de LED de até 4 cm, pra acender uma por semana até o Natal. Fotos do projeto 3D da peça.",
@@ -7588,7 +7588,7 @@ const PRODUCTS_A: Product[] = [
     name: "Papai Noel low poly",
     category: "natal",
     art: "box",
-    price: 49.9,
+    price: 141.9,
     short: "Noel geométrico na estante.",
     description:
       "Papai Noel facetado de 17 cm em 4 cores (roupa, barba, rosto e cinto), pra estante, aparador ou mesa da ceia. Fotos do projeto 3D da peça.",
@@ -7600,7 +7600,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 6 caixinhas de presente de Natal",
     category: "natal",
     art: "box",
-    price: 61.9,
+    price: 160.9,
     short: "Presentinhos que viram enfeite.",
     description:
       "Seis caixinhas de presente com tampa e laço em relevo, de 4 a 6 cm. Viram enfeite embaixo da árvore ou embalagem pra lembrancinha. Fotos do projeto 3D da peça.",
@@ -7613,7 +7613,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso gato com pratinho",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 122.9,
     short: "Gatinho que guarda sua planta.",
     description:
       "Vaso de 10 cm com carinha de gatinho com orelhas pontudas e bigodes em relevo. Tem furo de drenagem e pratinho, pra suculenta, cacto ou mudinha. Fotos do projeto 3D da peça.",
@@ -7625,7 +7625,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso urso com pratinho",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 122.9,
     short: "Ursinho que guarda sua planta.",
     description:
       "Vaso de 10 cm com carinha de ursinho com orelhas redondas e focinho em relevo. Tem furo de drenagem e pratinho, pra suculenta, cacto ou mudinha. Fotos do projeto 3D da peça.",
@@ -7637,7 +7637,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso coelho com pratinho",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 121.9,
     short: "Coelhinho que guarda sua planta.",
     description:
       "Vaso de 10 cm com orelhas compridas de coelho e dentinhos em relevo. Tem furo de drenagem e pratinho, pra suculenta, cacto ou mudinha. Fotos do projeto 3D da peça.",
@@ -7649,7 +7649,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso sapo com pratinho",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 121.9,
     short: "Sapinho que guarda sua planta.",
     description:
       "Vaso de 10 cm com olhos saltados de sapinho e sorriso largo em relevo. Tem furo de drenagem e pratinho, pra suculenta, cacto ou mudinha. Fotos do projeto 3D da peça.",
@@ -7661,7 +7661,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso ondulado 15 cm",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 198.9,
     short: "Ondas que giram.",
     description:
       "Vaso de 15 cm com ondas que giram 45° da base até a boca. Furo de drenagem e pratinho redondo. Fotos do projeto 3D da peça.",
@@ -7673,7 +7673,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso cubo low poly",
     category: "setup",
     art: "box",
-    price: 49.9,
+    price: 119.9,
     short: "Cubo torcido e facetado.",
     description:
       "Vaso facetado de 11 cm em estilo low poly, com faces torcidas que pegam luz de jeitos diferentes. Furo de drenagem. Fotos do projeto 3D da peça.",
@@ -7685,7 +7685,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso canelado alto 24 cm",
     category: "setup",
     art: "box",
-    price: 71.9,
+    price: 130.9,
     short: "Galhos secos em destaque.",
     description:
       "Vaso alto e canelado que afina no gargalo, pra galhos secos, capim dos pampas e flores desidratadas no aparador ou no chão. Fotos do projeto 3D da peça.",
@@ -7697,7 +7697,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso bola com 3 pés",
     category: "setup",
     art: "box",
-    price: 49.9,
+    price: 97.9,
     short: "Bolinha de planta em 3 pés.",
     description:
       "Vaso redondo como uma bola cortada, apoiado em 3 pezinhos. Furo de drenagem; ideal pra suculentas e cactos. Fotos do projeto 3D da peça.",
@@ -7709,7 +7709,7 @@ const PRODUCTS_A: Product[] = [
     name: "Tigela canelada para mini jardim",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 151.9,
     short: "Mini jardim numa tigela.",
     description:
       "Vaso baixo e largo de 22 cm pra montar um mini jardim de suculentas e cactos. Borda canelada e 3 furos de drenagem. Fotos do projeto 3D da peça.",
@@ -7721,7 +7721,7 @@ const PRODUCTS_A: Product[] = [
     name: "Vaso coração",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 78.9,
     short: "Presente que cresce.",
     description:
       "Vaso em forma de coração de 10 cm com furo de drenagem. Com 2 suculentas vira presente pronto. Fotos do projeto 3D da peça.",
@@ -7733,7 +7733,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-canetas urso",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 64.9,
     short: "Ursinho guardando as canetas.",
     description:
       "Porta-canetas de 7,6 cm com carinha de ursinho com orelhas redondas e focinho em relevo. Fofo pra mesa de estudo, escritório ou quarto infantil. Fotos do projeto 3D da peça.",
@@ -7745,7 +7745,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-canetas coelho",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 63.9,
     short: "Coelhinho guardando as canetas.",
     description:
       "Porta-canetas de 7,6 cm com orelhas compridas de coelho e dentinhos em relevo. Fofo pra mesa de estudo, escritório ou quarto infantil. Fotos do projeto 3D da peça.",
@@ -7757,7 +7757,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-canetas sapo",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 63.9,
     short: "Sapinho guardando as canetas.",
     description:
       "Porta-canetas de 7,6 cm com olhos saltados de sapinho e sorriso largo em relevo. Fofo pra mesa de estudo, escritório ou quarto infantil. Fotos do projeto 3D da peça.",
@@ -7769,7 +7769,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de celular gato",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 56.9,
     short: "Gatinho segurando o celular.",
     description:
       "Suporte de celular de mesa com cabeça de gato vazada no encosto. Segura o celular inclinado em pé ou deitado pra vídeo e chamada. Fotos do projeto 3D da peça.",
@@ -7781,7 +7781,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de celular urso",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 56.9,
     short: "Ursinho segurando o celular.",
     description:
       "Suporte de celular de mesa com cabeça de urso vazada no encosto. Segura o celular inclinado em pé ou deitado pra vídeo e chamada. Fotos do projeto 3D da peça.",
@@ -7793,7 +7793,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de celular coelho",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 58.9,
     short: "Coelhinho segurando o celular.",
     description:
       "Suporte de celular de mesa com cabeça de coelho vazada no encosto. Segura o celular inclinado em pé ou deitado pra vídeo e chamada. Fotos do projeto 3D da peça.",
@@ -7805,7 +7805,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de celular sapo",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 55.9,
     short: "Sapinho segurando o celular.",
     description:
       "Suporte de celular de mesa com cabeça de sapo vazada no encosto. Segura o celular inclinado em pé ou deitado pra vídeo e chamada. Fotos do projeto 3D da peça.",
@@ -7817,7 +7817,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de celular minimalista angular",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 56.9,
     short: "Reto, simples e firme.",
     description:
       "Suporte de linhas retas com recorte central, que segura o celular inclinado a 70° e deixa passar o cabo de carga. Fotos do projeto 3D da peça.",
@@ -7829,7 +7829,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte para 2 celulares",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 145.9,
     short: "Dois celulares, uma mesa.",
     description:
       "Suporte de 18 cm pra 2 celulares lado a lado: o pessoal e o do trabalho, ou celular e tablet pequeno. Fotos do projeto 3D da peça.",
@@ -7841,7 +7841,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-canetas cacto",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 140.9,
     short: "Um cacto que não espeta.",
     description:
       "Cacto de 3 partes com vasinho terracota e florzinha rosa: as canetas vão no tronco e nos 2 braços. Fotos do projeto 3D da peça.",
@@ -7853,7 +7853,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-canetas foguete",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 74.9,
     short: "Canetas prontas pra decolar.",
     description:
       "Porta-canetas em forma de foguete com 3 aletas vermelhas e janela azul. Faz sucesso na mesa de estudo da criançada. Fotos do projeto 3D da peça.",
@@ -7865,7 +7865,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-chaves de parede gatinho",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 67.9,
     short: "Gatinho guardando as chaves.",
     description:
       "Cabeça de gatinho com olhos e bigodes vazados e 4 ganchos embaixo, pra chaves, coleira e fones na entrada de casa. Fotos do projeto 3D da peça.",
@@ -7877,7 +7877,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-joias ursinho",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 75.9,
     short: "Ursinho guardando as joias.",
     description:
       "Caixinha redonda com 2 divisões e tampa de cabeça de ursinho, pra anéis, brincos e colares na penteadeira. Fotos do projeto 3D da peça.",
@@ -7889,7 +7889,7 @@ const PRODUCTS_A: Product[] = [
     name: "Cofrinho porquinho",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 91.9,
     short: "Poupança sem quebrar o porquinho.",
     description:
       "Porquinho de 14 cm com fenda pra moedas e notas dobradas e tampa embaixo pra tirar o dinheiro sem quebrar. Fotos do projeto 3D da peça.",
@@ -7901,7 +7901,7 @@ const PRODUCTS_A: Product[] = [
     name: "Luminária lua para vela de LED",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 114.9,
     short: "A lua no seu quarto.",
     description:
       "Lua de 14 cm com crateras em relevo sobre base de madeira. Com uma vela de LED dentro (não inclusa), vira um abajur suave pro quarto. Fotos do projeto 3D da peça.",
@@ -7913,7 +7913,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-controle gatinho",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 104.9,
     short: "Controles no lugar e um gato na sala.",
     description:
       "Organizador com 3 divisões pros controles da TV, do ar e do som, com orelhas e carinha de gato. Fotos do projeto 3D da peça.",
@@ -7925,7 +7925,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de óculos nariz",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 51.9,
     short: "Óculos no nariz certo.",
     description:
       "Rosto minimalista de perfil com nariz em relevo pra apoiar os óculos. Guarda e decora a mesa de cabeceira. Fotos do projeto 3D da peça.",
@@ -7937,7 +7937,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-guardanapos gatinho",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 91.9,
     short: "Guardanapos entre gatinhos.",
     description:
       "Porta-guardanapos com 2 cabeças de gatinho nas laterais, com olhos e bigodes vazados. Fotos do projeto 3D da peça.",
@@ -7949,7 +7949,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-joias coração",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 65.9,
     short: "Joias guardadas num coração.",
     description:
       "Caixinha em forma de coração com tampa de encaixe e coraçãozinho de puxador. Pra anéis e brincos, ou pra entregar um presente. Fotos do projeto 3D da peça.",
@@ -7961,7 +7961,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-escovas de dente ursinho",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 77.9,
     short: "Escovar os dentes com o ursinho.",
     description:
       "Porta-escovas com orelhas e carinha de ursinho e tampa com 4 furos pra escovas e furinho pro fio dental. Tampa sai pra lavar. Fotos do projeto 3D da peça.",
@@ -7973,7 +7973,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 6 bolas de Natal low poly",
     category: "natal",
     art: "box",
-    price: 44.9,
+    price: 93.9,
     short: "Bolas que não quebram.",
     description:
       "Seis bolas facetadas de 6,4 cm em 3 níveis de facetas, que não quebram como as de vidro. Com argolinha pra pendurar. Fotos do projeto 3D da peça.",
@@ -7997,7 +7997,7 @@ const PRODUCTS_A: Product[] = [
     name: "Boneco de neve porta-doces",
     category: "natal",
     art: "box",
-    price: 71.9,
+    price: 201.9,
     short: "Bombons dentro do boneco de neve.",
     description:
       "Boneco de neve de 20 cm que vira pote: a cabeça com cartola sai e o corpo guarda bombons e balas. Com cachecol vermelho e nariz de cenoura. Fotos do projeto 3D da peça.",
@@ -8009,7 +8009,7 @@ const PRODUCTS_A: Product[] = [
     name: "Casinha de gengibre porta-doces",
     category: "natal",
     art: "box",
-    price: 71.9,
+    price: 137.9,
     short: "Doces na casinha de gengibre.",
     description:
       "Casinha de biscoito de gengibre com glacê, janelas amarelas e telhado vermelho com neve, que tira pra guardar os doces. Fotos do projeto 3D da peça.",
@@ -8021,7 +8021,7 @@ const PRODUCTS_A: Product[] = [
     name: "Sino de Natal de mesa",
     category: "natal",
     art: "box",
-    price: 49.9,
+    price: 98.9,
     short: "Sino dourado na ceia.",
     description:
       "Sino de 14 cm em PLA seda dourado com laço vermelho de encaixe. Decoração de aparador e mesa da ceia. Fotos do projeto 3D da peça.",
@@ -8033,7 +8033,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 3 pinguins de Natal",
     category: "natal",
     art: "box",
-    price: 56.9,
+    price: 126.9,
     short: "Família pinguim de Natal.",
     description:
       "Família de 3 pinguins (de 9,5 a 14,6 cm) com gorrinho de Natal, barriga branca e bico laranja. Fotos do projeto 3D da peça.",
@@ -8057,7 +8057,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-velas pinheiro (3 velas)",
     category: "natal",
     art: "box",
-    price: 61.9,
+    price: 128.9,
     short: "Pinheiro de luz na ceia.",
     description:
       "Silhueta de pinheiro de 16 cm com base e 3 suportes pra velas de LED tipo rechaud (não inclusas). Centro de mesa pra ceia. Fotos do projeto 3D da peça.",
@@ -8069,7 +8069,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 4 enfeites geodésicos",
     category: "natal",
     art: "box",
-    price: 39.9,
+    price: 47.9,
     short: "Natal geométrico.",
     description:
       "Quatro enfeites vazados em forma de icosaedro, de 6 e 7,2 cm, com argolinha. Natal moderno e minimalista. Fotos do projeto 3D da peça.",
@@ -8081,7 +8081,7 @@ const PRODUCTS_A: Product[] = [
     name: "Pinheiro luminária vazado",
     category: "natal",
     art: "box",
-    price: 71.9,
+    price: 117.9,
     short: "Estrelas na parede.",
     description:
       "Pinheiro facetado de 23 cm com 60 estrelinhas vazadas: com vela de LED ou pisca-pisca dentro, projeta estrelas na parede. Fotos do projeto 3D da peça.",
@@ -8432,7 +8432,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 6 porta-copos com inicial",
     category: "personalizados",
     art: "box",
-    price: 71.9,
+    price: 124.9,
     short: "A inicial da família na mesa.",
     description:
       "6 porta-copos redondos de 9,6 cm com a inicial do sobrenome e borda dupla em relevo branco. Presente de casa nova e de casamento. Fotos do projeto 3D da peça.",
@@ -8446,7 +8446,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 4 porta-copos de Natal",
     category: "natal",
     art: "box",
-    price: 54.9,
+    price: 78.9,
     short: "Mesa de Natal pronta.",
     description:
       "4 porta-copos redondos de 9,6 cm com pinheiro, estrela, floco de neve e sino em relevo branco. Mesa de Natal e presente de amigo secreto. Fotos do projeto 3D da peça.",
@@ -9160,7 +9160,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 6 porta-copos em PETG transparente",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 124.9,
     short: "Mesa protegida, sem marca de copo.",
     description:
       "6 porta-copos redondos de 9,6 cm com borda dupla em relevo, em PETG transparente. PETG não absorve água e aguenta copo gelado e xícara de café. Fotos do projeto 3D da peça.",
@@ -9172,7 +9172,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 6 porta-copos hexagonais em PETG transparente",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 122.9,
     short: "Mesa protegida, sem marca de copo.",
     description:
       "6 porta-copos hexagonais de 10,4 cm com borda dupla em relevo, em PETG transparente. PETG não absorve água e aguenta copo gelado e xícara de café. Fotos do projeto 3D da peça.",
@@ -9220,7 +9220,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-vela torcido em PETG transparente",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 35.9,
     short: "Luz de vela torcida.",
     description:
       "Porta-vela octogonal torcido de 7 cm pra vela rechaud (tealight). Em PETG transparente, a luz da vela atravessa a parede e desenha a torção. Fotos do projeto 3D da peça.",
@@ -9288,7 +9288,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 10 marcadores de lugar com nome em PETG transparente",
     category: "personalizados",
     art: "box",
-    price: 81.9,
+    price: 91.9,
     short: "Cada convidado no seu lugar.",
     description:
       "10 plaquinhas em pé com o nome de cada convidado em letra cursiva, em PETG transparente. Mesa de casamento, aniversário, jantar e ceia; depois viram lembrança. Fotos do projeto 3D da peça.",
@@ -9328,7 +9328,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-escova sextavado em PETG transparente",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 50.9,
     short: "Banheiro organizado.",
     description:
       "Copo sextavado de 10 cm pra escovas e pasta, em PETG transparente. PETG aguenta a umidade do banheiro melhor que o PLA. Fotos do projeto 3D da peça.",
@@ -9380,7 +9380,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 6 porta-copos com inicial em PETG preto",
     category: "personalizados",
     art: "box",
-    price: 71.9,
+    price: 124.9,
     short: "A inicial da família na mesa.",
     description:
       "6 porta-copos redondos de 9,6 cm com borda dupla em relevo e a inicial do sobrenome no centro, em PETG preto. PETG não absorve água e aguenta copo gelado e xícara de café. Fotos do projeto 3D da peça.",
@@ -9422,7 +9422,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de celular de mesa em PETG preto",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 36.9,
     short: "Celular em pé na mesa.",
     description:
       "Suporte inclinado de 7 cm de largura que segura o celular em pé ou deitado, com passagem pro cabo do carregador. Em PETG preto. Fotos do projeto 3D da peça.",
@@ -9434,7 +9434,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-cartão de visita em PETG preto",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 34.9,
     short: "Seu cartão sempre à mão.",
     description:
       "Porta-cartões de mesa de 10 cm com fenda inclinada pra cerca de 40 cartões de visita. Em PETG preto, pra balcão, escritório e consultório. Fotos do projeto 3D da peça.",
@@ -9472,7 +9472,7 @@ const PRODUCTS_A: Product[] = [
     name: "Placa Wi-Fi com rede e senha em PETG preto",
     category: "personalizados",
     art: "box",
-    price: 39.9,
+    price: 54.9,
     short: "Ninguém mais pergunta a senha.",
     description:
       "Placa de mesa com o símbolo do Wi-Fi, o nome da rede e a senha em relevo, em PETG preto. Pra recepção, consultório, Airbnb e sala de casa. Fotos do projeto 3D da peça.",
@@ -9486,7 +9486,7 @@ const PRODUCTS_A: Product[] = [
     name: "Bandeja porta-chaves em PETG preto",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 51.9,
     short: "Chave sempre no lugar.",
     description:
       "Bandeja de 16 x 10 cm pra chave, carteira, óculos e moedas no aparador da entrada. Em PETG preto, minimalista. Fotos do projeto 3D da peça.",
@@ -9540,7 +9540,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 6 porta-copos com inicial em PETG branco",
     category: "personalizados",
     art: "box",
-    price: 71.9,
+    price: 124.9,
     short: "A inicial da família na mesa.",
     description:
       "6 porta-copos redondos de 9,6 cm com borda dupla em relevo e a inicial do sobrenome no centro, em PETG branco. PETG não absorve água e aguenta copo gelado e xícara de café. Fotos do projeto 3D da peça.",
@@ -9646,7 +9646,7 @@ const PRODUCTS_A: Product[] = [
     name: "Porta-cartão de visita em PETG branco",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 34.9,
     short: "Seu cartão sempre à mão.",
     description:
       "Porta-cartões de mesa de 10 cm com fenda inclinada pra cerca de 40 cartões de visita. Em PETG branco, pra balcão, escritório e consultório. Fotos do projeto 3D da peça.",
@@ -9670,7 +9670,7 @@ const PRODUCTS_A: Product[] = [
     name: "Suporte de celular de mesa em PETG branco",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 36.9,
     short: "Celular em pé na mesa.",
     description:
       "Suporte inclinado de 7 cm de largura que segura o celular em pé ou deitado, com passagem pro cabo do carregador. Em PETG branco. Fotos do projeto 3D da peça.",
@@ -9855,7 +9855,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 4 porta-copos de Carnaval",
     category: "carnaval",
     art: "box",
-    price: 54.9,
+    price: 78.9,
     short: "A mesa da festa pronta.",
     description:
       "4 porta-copos redondos de 9,6 cm com máscara, pandeiro, estrela e coroa em relevo branco. Pra mesa da festa, do bar e presente. Fotos do projeto 3D da peça.",
@@ -10014,7 +10014,7 @@ const PRODUCTS_A: Product[] = [
     name: "Placa de porta \"Aqui tem Folia!\"",
     category: "carnaval",
     art: "box",
-    price: 44.9,
+    price: 52.9,
     short: "A folia anunciada na porta.",
     description:
       "Placa de 19 cm com \"Aqui tem Folia!\" em letra cursiva, uma máscara, confetes e moldura em relevo amarelo. Dois furos pra pendurar com fita. Pra porta de casa, do salão, da loja e do camarote. Fotos do projeto 3D da peça.",
@@ -10415,7 +10415,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 12 confetes gigantes para pendurar",
     category: "carnaval",
     art: "box",
-    price: 49.9,
+    price: 60.9,
     short: "Confete gigante que não some.",
     description:
       "12 confetes de 5 cm em 6 cores, 4 com \"Folia\" e 8 com confetinhos em relevo branco, com argola pra fita. Pra varal, cortina de festa e vitrine. Fotos do projeto 3D da peça.",
@@ -10427,7 +10427,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 6 porta-copos sombrinhas de frevo",
     category: "carnaval",
     art: "box",
-    price: 61.9,
+    price: 122.9,
     short: "As cores do frevo na mesa.",
     description:
       "6 porta-copos redondos de 9,6 cm, cada um numa cor do frevo, com a sombrinha em relevo branco. Fotos do projeto 3D da peça.",
@@ -10439,7 +10439,7 @@ const PRODUCTS_A: Product[] = [
     name: "Kit 4 porta-copos \"Samba, Frevo, Axé e Folia\"",
     category: "carnaval",
     art: "box",
-    price: 54.9,
+    price: 76.9,
     short: "Os ritmos do Carnaval na mesa.",
     description:
       "4 porta-copos redondos de 9,6 cm com \"Samba\", \"Frevo\", \"Axé\" e \"Folia\" em letra cursiva e confetes em relevo branco. Fotos do projeto 3D da peça.",
@@ -10477,7 +10477,7 @@ const PRODUCTS_A: Product[] = [
     name: "Placa decorativa \"Hoje tem Folia!\"",
     category: "carnaval",
     art: "box",
-    price: 44.9,
+    price: 54.9,
     short: "Avisa que hoje tem folia.",
     description:
       "Placa de 20 cm com \"Hoje tem Folia!\" em letra cursiva, uma sombrinha de frevo, confetes e moldura em relevo vermelho. Dois furos pra pendurar com fita. Fotos do projeto 3D da peça.",
@@ -10866,7 +10866,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 porta-copos de Páscoa",
     category: "pascoa",
     art: "box",
-    price: 54.9,
+    price: 78.9,
     short: "A mesa de Páscoa completa.",
     description:
       "4 porta-copos redondos de 9,6 cm com coelho, ovo, cenoura e pegada em relevo branco. Pra mesa do almoço de Páscoa. Fotos do projeto 3D da peça.",
@@ -10892,7 +10892,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta \"Feliz Páscoa!\"",
     category: "pascoa",
     art: "box",
-    price: 44.9,
+    price: 52.9,
     short: "A Páscoa já na porta.",
     description:
       "Placa de 19 cm com \"Feliz Páscoa!\" em letra cursiva, um coelhinho e dois ovos em relevo branco. Dois furos pra pendurar com fita. Fotos do projeto 3D da peça.",
@@ -10904,7 +10904,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Ele vive!\"",
     category: "pascoa",
     art: "box",
-    price: 44.9,
+    price: 52.9,
     short: "Ele vive! na parede.",
     description:
       "Placa de 19 cm com uma cruz, \"Ele vive!\" em letra cursiva e \"Mateus 28:6\" em relevo dourado. Pra parede, porta e igreja. Fotos do projeto 3D da peça.",
@@ -11026,7 +11026,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 5 marcadores de página \"Leia, Estude, Sonhe\"",
     category: "escola",
     art: "box",
-    price: 36.9,
+    price: 46.9,
     short: "Um recado em cada livro.",
     description:
       "5 marcadores de 13 cm em 5 cores com \"Leia\", \"Estude\", \"Sonhe\", \"Aprenda\" e \"Brilhe\" em letra cursiva e um desenho no alto: lápis, maçã, livro, coruja e estrela. Fotos do projeto 3D da peça.",
@@ -11134,7 +11134,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-lápis hexagonal",
     category: "escola",
     art: "box",
-    price: 26.9,
+    price: 49.9,
     short: "Os lápis em pé na mesa.",
     description:
       "Porta-lápis sextavado de 9,5 cm de altura, no formato de lápis, pra mesa de estudo e escritório. Fotos do projeto 3D da peça.",
@@ -11483,7 +11483,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 6 porta-copos tropicais",
     category: "carnaval",
     art: "box",
-    price: 61.9,
+    price: 120.9,
     short: "Um desenho em cada copo.",
     description:
       "6 porta-copos redondos de 9,6 cm em 6 cores, com flamingo, abacaxi, folha, cauda de sereia, corneta e tambor em relevo branco. Fotos do projeto 3D da peça.",
@@ -11523,7 +11523,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Proibido ficar triste!\"",
     category: "carnaval",
     art: "box",
-    price: 44.9,
+    price: 53.9,
     short: "A regra do Carnaval na parede.",
     description:
       "Placa de 20 cm com \"Proibido ficar triste!\" em letra cursiva, uma máscara e confetes em relevo amarelo. Dois furos pra pendurar com fita. Fotos do projeto 3D da peça.",
@@ -11535,7 +11535,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta \"Bloco das Sereias\"",
     category: "carnaval",
     art: "box",
-    price: 44.9,
+    price: 52.9,
     short: "O bloco das sereias na porta.",
     description:
       "Placa de 19 cm com \"Bloco das Sereias\" em letra cursiva, uma cauda de sereia e confetes em relevo branco. Dois furos pra pendurar com fita. Fotos do projeto 3D da peça.",
@@ -11751,7 +11751,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Mulher virtuosa\"",
     category: "mulheres",
     art: "box",
-    price: 44.9,
+    price: 51.9,
     short: "Provérbios 31 na parede.",
     description:
       "Placa de 19 cm com \"Mulher virtuosa, quem a achará?\" em letra cursiva, \"Provérbios 31:10\" e uma tulipa em relevo rosa. Dois furos pra pendurar com fita. Fotos do projeto 3D da peça.",
@@ -11787,7 +11787,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 porta-copos de flores",
     category: "mulheres",
     art: "box",
-    price: 54.9,
+    price: 76.9,
     short: "Flores debaixo do copo.",
     description:
       "4 porta-copos redondos de 9,6 cm com tulipas e margaridas em relevo branco. Pra mesa do café, presente de Dia da Mulher e Dia das Mães. Fotos do projeto 3D da peça.",
@@ -11800,7 +11800,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso canoa cruz",
     category: "incenso",
     art: "box",
-    price: 26.9,
+    price: 30.9,
     short: "A cruz guardando o incenso.",
     description:
       "Suporte de incenso em forma de canoa com uma cruz na ponta e o contorno em relevo dourado. A bandeja de 22 cm apara a cinza da vareta inteira, e o furo inclinado deixa o incenso deitado sobre ela. Fotos do projeto 3D da peça.",
@@ -11812,7 +11812,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso canoa pomba do Espírito Santo",
     category: "incenso",
     art: "box",
-    price: 26.9,
+    price: 31.9,
     short: "A pomba do Espírito Santo.",
     description:
       "Suporte de incenso em forma de canoa com a pomba do Espírito Santo na ponta e o contorno em relevo azul. A bandeja de 22 cm apara a cinza da vareta inteira, e o furo inclinado deixa o incenso deitado sobre ela. Fotos do projeto 3D da peça.",
@@ -11836,7 +11836,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso anjo",
     category: "incenso",
     art: "box",
-    price: 31.9,
+    price: 38.9,
     short: "Um anjo guardando a casa.",
     description:
       "Suporte de incenso com um anjinho de asas abertas e auréola, com as dobras do vestido em relevo dourado. A base apara a cinza e tem um furo pra vareta ficar em pé ao lado da figura. Fotos do projeto 3D da peça.",
@@ -11860,7 +11860,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso canoa coração com cruz",
     category: "incenso",
     art: "box",
-    price: 26.9,
+    price: 32.9,
     short: "Coração com cruz.",
     description:
       "Suporte de incenso em forma de canoa com um coração na ponta e uma cruz dentro dele em relevo branco. A bandeja de 22 cm apara a cinza da vareta inteira, e o furo inclinado deixa o incenso deitado sobre ela. Fotos do projeto 3D da peça.",
@@ -11884,7 +11884,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso canoa \"Gratidão\"",
     category: "incenso",
     art: "box",
-    price: 26.9,
+    price: 33.9,
     short: "Gratidão todo dia.",
     description:
       "Suporte de incenso em forma de canoa com um coração na ponta e \"Gratidão\" em letra cursiva em relevo branco no fundo. A bandeja de 22 cm apara a cinza da vareta inteira, e o furo inclinado deixa o incenso deitado sobre ela. Fotos do projeto 3D da peça.",
@@ -11896,7 +11896,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso \"Deus é fiel\"",
     category: "incenso",
     art: "box",
-    price: 31.9,
+    price: 35.9,
     short: "Deus é fiel.",
     description:
       "Suporte de incenso com \"Deus é fiel\" em letra cursiva em pé sobre a base. A base apara a cinza e tem um furo pra vareta ficar em pé ao lado da figura. Fotos do projeto 3D da peça.",
@@ -11920,7 +11920,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso canoa terço",
     category: "incenso",
     art: "box",
-    price: 26.9,
+    price: 30.9,
     short: "O terço na ponta.",
     description:
       "Suporte de incenso em forma de canoa com um terço na ponta e as contas em relevo branco. A bandeja de 22 cm apara a cinza da vareta inteira, e o furo inclinado deixa o incenso deitado sobre ela. Fotos do projeto 3D da peça.",
@@ -11932,7 +11932,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso canoa peixe cristão",
     category: "incenso",
     art: "box",
-    price: 26.9,
+    price: 31.9,
     short: "O peixe cristão.",
     description:
       "Suporte de incenso em forma de canoa com o peixe cristão (ichthys) na ponta e o contorno em relevo branco. A bandeja de 22 cm apara a cinza da vareta inteira, e o furo inclinado deixa o incenso deitado sobre ela. Fotos do projeto 3D da peça.",
@@ -11994,7 +11994,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso presépio",
     category: "incenso",
     art: "box",
-    price: 31.9,
+    price: 40.9,
     short: "O presépio na mesa de Natal.",
     description:
       "Suporte de incenso com o presépio em silhueta: a estrebaria, Maria, José com o cajado, o Menino Jesus na manjedoura e a estrela no telhado. A base apara a cinza e tem um furo pra vareta ficar em pé ao lado da figura. Fotos do projeto 3D da peça.",
@@ -12018,7 +12018,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso rena",
     category: "incenso",
     art: "box",
-    price: 31.9,
+    price: 37.9,
     short: "A rena do Papai Noel.",
     description:
       "Suporte de incenso com a cabeça de uma rena de chifres galhados, com olhos e focinho em relevo vermelho. A base apara a cinza e tem um furo pra vareta ficar em pé ao lado da figura. Fotos do projeto 3D da peça.",
@@ -12030,7 +12030,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso canoa sino de Natal",
     category: "incenso",
     art: "box",
-    price: 26.9,
+    price: 31.9,
     short: "O sino do Natal.",
     description:
       "Suporte de incenso em forma de canoa com um sino de Natal na ponta e as faixas em relevo vermelho. A bandeja de 22 cm apara a cinza da vareta inteira, e o furo inclinado deixa o incenso deitado sobre ela. Fotos do projeto 3D da peça.",
@@ -12066,7 +12066,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso canoa \"Feliz Natal\"",
     category: "incenso",
     art: "box",
-    price: 26.9,
+    price: 30.9,
     short: "Feliz Natal com perfume.",
     description:
       "Suporte de incenso em forma de canoa com uma árvore de Natal na ponta e \"Feliz Natal\" em letra cursiva em relevo branco no fundo. A bandeja de 22 cm apara a cinza da vareta inteira, e o furo inclinado deixa o incenso deitado sobre ela. Fotos do projeto 3D da peça.",
@@ -12090,7 +12090,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso casinha de Natal",
     category: "incenso",
     art: "box",
-    price: 31.9,
+    price: 42.9,
     short: "A fumaça sai pela chaminé.",
     description:
       "Suporte de incenso com uma casinha de chaminé, porta e janelas em relevo branco. A vareta fica atrás da chaminé, e a fumaça sobe como se saísse dela. A base apara a cinza e tem um furo pra vareta ficar em pé ao lado da figura. Fotos do projeto 3D da peça.",
@@ -12102,7 +12102,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 porta-incensos canoa de Natal",
     category: "incenso",
     art: "box",
-    price: 44.9,
+    price: 51.9,
     short: "Árvore e estrela.",
     description:
       "2 suportes de incenso em forma de canoa: um verde com a árvore de Natal e um vermelho com a estrela de Belém na ponta. As bandejas de 22 cm aparam a cinza da vareta inteira. Fotos do projeto 3D da peça.",
@@ -12126,7 +12126,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso canoa sombrinha de frevo",
     category: "incenso",
     art: "box",
-    price: 26.9,
+    price: 30.9,
     short: "O frevo na sala.",
     description:
       "Suporte de incenso em forma de canoa com uma sombrinha de frevo na ponta e os gomos em relevo amarelo. A bandeja de 22 cm apara a cinza da vareta inteira, e o furo inclinado deixa o incenso deitado sobre ela. Fotos do projeto 3D da peça.",
@@ -12174,7 +12174,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso canoa \"Folia\"",
     category: "incenso",
     art: "box",
-    price: 26.9,
+    price: 31.9,
     short: "Folia com perfume.",
     description:
       "Suporte de incenso em forma de canoa com uma máscara na ponta e \"Folia\" em letra cursiva com confetes em relevo amarelo no fundo. A bandeja de 22 cm apara a cinza da vareta inteira, e o furo inclinado deixa o incenso deitado sobre ela. Fotos do projeto 3D da peça.",
@@ -12186,7 +12186,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso leque",
     category: "incenso",
     art: "box",
-    price: 31.9,
+    price: 36.9,
     short: "O leque do baile.",
     description:
       "Suporte de incenso com um leque aberto em pé sobre a base e as varetas em relevo branco. A base apara a cinza e tem um furo pra vareta ficar em pé ao lado da figura. Fotos do projeto 3D da peça.",
@@ -12210,7 +12210,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso canoa folha de costela-de-adão",
     category: "incenso",
     art: "box",
-    price: 26.9,
+    price: 31.9,
     short: "Uma folha tropical.",
     description:
       "Suporte de incenso em forma de canoa com uma folha de costela-de-adão recortada na ponta e a nervura em relevo branco. A bandeja de 22 cm apara a cinza da vareta inteira, e o furo inclinado deixa o incenso deitado sobre ela. Fotos do projeto 3D da peça.",
@@ -12234,7 +12234,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso montanha",
     category: "incenso",
     art: "box",
-    price: 31.9,
+    price: 34.9,
     short: "Neblina na montanha.",
     description:
       "Suporte de incenso com duas montanhas de picos nevados em relevo branco. A vareta fica atrás e a fumaça passa por cima como neblina. A base apara a cinza e tem um furo pra vareta ficar em pé ao lado da figura. Fotos do projeto 3D da peça.",
@@ -12246,7 +12246,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso canoa gato dormindo",
     category: "incenso",
     art: "box",
-    price: 26.9,
+    price: 32.9,
     short: "O gato dormindo no cheirinho.",
     description:
       "Suporte de incenso em forma de canoa com um gatinho enrolado dormindo na ponta e os olhos fechados em relevo branco. A bandeja de 22 cm apara a cinza da vareta inteira, e o furo inclinado deixa o incenso deitado sobre ela. Fotos do projeto 3D da peça.",
@@ -12258,7 +12258,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-incenso canoa barquinho",
     category: "incenso",
     art: "box",
-    price: 26.9,
+    price: 31.9,
     short: "Um barquinho navegando na fumaça.",
     description:
       "Suporte de incenso em forma de canoa com um barquinho a vela na ponta e a faixa e as janelinhas em relevo branco. A bandeja de 22 cm apara a cinza da vareta inteira, e o furo inclinado deixa o incenso deitado sobre ela. Fotos do projeto 3D da peça.",
@@ -12455,7 +12455,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 6 porta-copos de Réveillon",
     category: "anonovo",
     art: "box",
-    price: 61.9,
+    price: 120.9,
     short: "A mesa da virada.",
     description:
       "6 porta-copos redondos de 9,6 cm em 6 cores com taças, relógio, garrafa, fogos, taça e \"2027\" em relevo branco. Fotos do projeto 3D da peça.",
@@ -12491,7 +12491,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta \"Feliz 2027!\"",
     category: "anonovo",
     art: "box",
-    price: 44.9,
+    price: 52.9,
     short: "O Ano Novo já na porta.",
     description:
       "Placa de 19 cm com \"Feliz 2027!\", fogos e estrelas em relevo dourado. Dois furos pra pendurar com fita. Fotos do projeto 3D da peça.",
@@ -12503,7 +12503,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Adeus 2026, olá 2027!\"",
     category: "anonovo",
     art: "box",
-    price: 44.9,
+    price: 54.9,
     short: "A placa da foto da virada.",
     description:
       "Placa de 20 cm com \"Adeus 2026, olá 2027!\" em letra cursiva e taças brindando em relevo dourado. Dois furos pra pendurar com fita. Boa pra foto da virada. Fotos do projeto 3D da peça.",
@@ -12527,7 +12527,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-retrato \"Réveillon 2027\" 10x15",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 93.9,
     short: "A foto da virada na estante.",
     description:
       "Porta-retrato pra foto 10x15 deitada, com \"Réveillon 2027\" e estrelas em relevo dourado. A foto fica entre a frente e o fundo, presos por pinos, e o conjunto encaixa em pé na base. Fotos do projeto 3D da peça.",
@@ -12539,7 +12539,7 @@ export const PRODUCTS: Product[] = [
     name: "Cofrinho \"Meta 2027\"",
     category: "anonovo",
     art: "box",
-    price: 31.9,
+    price: 74.9,
     short: "A meta de 2027 guardada.",
     description:
       "Cofrinho quadrado de 7,2 x 9,4 cm com \"Meta 2027\" e estrelas em relevo dourado e tampa de encaixe com fenda pra nota e moeda. A tampa sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -12551,7 +12551,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 3 potinhos da sorte com tampa",
     category: "anonovo",
     art: "box",
-    price: 39.9,
+    price: 65.9,
     short: "A sorte de 2027 guardada.",
     description:
       "3 potinhos de 5,2 cm com tampa pra tradição da virada: lentilha, sementes de romã e uvas. Cada tampa tem o nome e o desenho em relevo branco. Fotos do projeto 3D da peça.",
@@ -12651,7 +12651,7 @@ export const PRODUCTS: Product[] = [
     name: "Plaquinha \"Aberto / Fechado\" dupla face",
     category: "comercio",
     art: "box",
-    price: 26.9,
+    price: 42.9,
     short: "Vira e avisa.",
     description:
       "Placa de 20 cm com \"ABERTO\" em relevo branco na frente e \"FECHADO\" gravado no verso. Dois furos pra pendurar com cordão na porta e virar quando abrir ou fechar. Fotos do projeto 3D da peça.",
@@ -12663,7 +12663,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa \"Sorria, você está sendo filmado\"",
     category: "comercio",
     art: "box",
-    price: 31.9,
+    price: 61.9,
     short: "Aviso de câmera.",
     description:
       "Placa de 20 x 11 cm com uma câmera, \"Sorria!\", \"Você está sendo filmado\" e \"Ambiente monitorado\" em relevo grafite. Dois furos pra parafusar ou colar com fita dupla-face. Fotos do projeto 3D da peça.",
@@ -12675,7 +12675,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 plaquinhas \"Reservado\" de mesa",
     category: "comercio",
     art: "box",
-    price: 36.9,
+    price: 90.9,
     short: "Mesa reservada.",
     description:
       "4 plaquinhas de 11 x 4,2 cm com \"Reservado\" em letra cursiva em relevo dourado. Cada placa encaixa em pé na sua base. Pra restaurante, buffet, igreja e Réveillon. Fotos do projeto 3D da peça.",
@@ -12687,7 +12687,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit numeração de mesa de 1 a 12",
     category: "comercio",
     art: "box",
-    price: 61.9,
+    price: 162.9,
     short: "Mesas numeradas.",
     description:
       "12 plaquinhas redondas de 6 cm com os números de 1 a 12 em relevo, cada uma encaixada em pé na sua base. Pra restaurante, casamento, festa e Réveillon. Fotos do projeto 3D da peça.",
@@ -12699,7 +12699,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-cardápio de mesa",
     category: "comercio",
     art: "box",
-    price: 31.9,
+    price: 44.9,
     short: "O cardápio em pé.",
     description:
       "Base de 17 cm com fenda pra deixar o cardápio em pé na mesa, com \"Cardápio\" em relevo dourado na frente. Cabe folha A5 de papel grosso ou cartão. Fotos do projeto 3D da peça.",
@@ -12711,7 +12711,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 porta-preço de vitrine",
     category: "comercio",
     art: "box",
-    price: 44.9,
+    price: 69.9,
     short: "Preço em pé na vitrine.",
     description:
       "10 suportes de 4,6 cm com fenda pra deixar a etiqueta de preço em pé na vitrine, na prateleira e no balcão. Fotos do projeto 3D da peça.",
@@ -12723,7 +12723,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa \"Proibido fumar\"",
     category: "comercio",
     art: "box",
-    price: 26.9,
+    price: 54.9,
     short: "Aviso de proibido fumar.",
     description:
       "Placa de 12 x 16 cm com o cigarro cortado e \"Proibido fumar\" em relevo vermelho. Dois furos pra parafusar ou colar com fita dupla-face. Fotos do projeto 3D da peça.",
@@ -12735,7 +12735,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 placas de banheiro masculino e feminino",
     category: "comercio",
     art: "box",
-    price: 39.9,
+    price: 88.9,
     short: "Banheiros sinalizados.",
     description:
       "2 placas de 11 x 14 cm com o boneco e \"MASCULINO\" (azul) e \"FEMININO\" (rosa) em relevo branco. Dois furos em cada pra parafusar ou colar com fita dupla-face. Fotos do projeto 3D da peça.",
@@ -12747,7 +12747,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de horário de funcionamento",
     category: "comercio",
     art: "box",
-    price: 44.9,
+    price: 77.9,
     short: "Os horários na porta.",
     description:
       "Placa de 20 x 15 cm com \"Horário de funcionamento\" e os horários da sua loja em relevo branco. Dois furos pra pendurar ou parafusar. Fotos do projeto 3D da peça.",
@@ -12761,7 +12761,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa \"Seja bem-vindo!\"",
     category: "comercio",
     art: "box",
-    price: 39.9,
+    price: 53.9,
     short: "Boas-vindas na porta.",
     description:
       "Placa de 20 cm com \"Seja bem-vindo!\" em letra cursiva e estrelas em relevo branco. Dois furos pra pendurar com fita na porta da loja ou de casa. Fotos do projeto 3D da peça.",
@@ -12978,7 +12978,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 plaquinhas \"Time Menino\" e \"Time Menina\"",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 56.9,
     short: "De que time você é?",
     description:
       "2 plaquinhas de mão de 19 cm com cabo: \"Time MENINO\" com a gravatinha (azul) e \"Time MENINA\" com o laço (rosa). Pra votação e foto do chá revelação. Fotos do projeto 3D da peça.",
@@ -13004,7 +13004,7 @@ export const PRODUCTS: Product[] = [
     name: "Prateleira de temperos para porta de armário",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 111.9,
     short: "Os temperos na porta.",
     description:
       "Prateleira de 20 cm com grade na frente pra parede ou pro lado de dentro da porta do armário. Cabem 4 potes de tempero de até 5 cm de diâmetro. Fotos do projeto 3D da peça.",
@@ -13028,7 +13028,7 @@ export const PRODUCTS: Product[] = [
     name: "Par de suportes para rolos de papel-alumínio e filme",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 40.9,
     short: "Os rolos fora da gaveta.",
     description:
       "Par de suportes de 17 cm pra parafusar dentro da porta do armário ou na parede. Cada um tem 2 apoios: os rolos de papel-alumínio, filme e papel-manteiga ficam deitados, à mão. Fotos do projeto 3D da peça.",
@@ -13040,7 +13040,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-bisnagas de molho (3)",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 103.9,
     short: "Molho sempre no bico.",
     description:
       "Suporte pra 3 bisnagas de molho de ponta-cabeça: o molho fica sempre no bico, sem chacoalhar. Copos de 6 cm com furo pra tampa de até 2 cm. Fotos do projeto 3D da peça.",
@@ -13052,7 +13052,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 suportes para encher saquinhos",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 104.9,
     short: "O saquinho fica aberto sozinho.",
     description:
       "Dois suportes (11 e 15 cm) que deixam o saquinho aberto em pé, com a boca dobrada nas hastes. Pra encher de feijão, caldo, grãos e comida pro freezer sem derramar. Fotos do projeto 3D da peça.",
@@ -13064,7 +13064,7 @@ export const PRODUCTS: Product[] = [
     name: "Separador de gema de ovo",
     category: "setup",
     art: "box",
-    price: 16.9,
+    price: 23.9,
     short: "Gema de um lado, clara do outro.",
     description:
       "Quebre o ovo no meio: a gema fica no centro e a clara escorre pelas fendas. Tem cabo e um apoio que encaixa na borda da tigela. Fotos do projeto 3D da peça.",
@@ -13088,7 +13088,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 raspadores de massa",
     category: "setup",
     art: "box",
-    price: 16.9,
+    price: 48.9,
     short: "Divide, raspa e limpa.",
     description:
       "Dois raspadores de 12 cm com furo pra pegar: um reto, pra dividir massa e limpar a bancada, e um curvo, pra raspar a tigela. Borda afinada. Fotos do projeto 3D da peça.",
@@ -13100,7 +13100,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 calços para empilhar garrafas na geladeira",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 56.9,
     short: "Garrafas empilhadas sem rolar.",
     description:
       "4 calços que seguram as garrafas deitadas lado a lado: dá pra empilhar uma terceira por cima sem rolar. Servem pra garrafas de 8 a 10 cm de diâmetro (refrigerante de 2 L, água, suco). Fotos do projeto 3D da peça.",
@@ -13112,7 +13112,7 @@ export const PRODUCTS: Product[] = [
     name: "Dispenser de copinhos de café",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 103.9,
     short: "O copinho do café sempre à mão.",
     description:
       "Tubo de 21 cm pra parede (2 furos pra parafuso) que guarda os copinhos descartáveis de café empilhados: você puxa um de cada vez por baixo. Pra copinhos de 50 a 80 ml, com boca de até 5,4 cm. Fotos do projeto 3D da peça.",
@@ -13124,7 +13124,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 12 enroladores de cabo e fone",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 68.9,
     short: "Fone sem nó.",
     description:
       "12 enroladores de 6,2 cm em 10 cores: enrola o fone ou o cabo do carregador e prende as pontas nas fendas. Acaba o nó na bolsa e na gaveta. Fotos do projeto 3D da peça.",
@@ -13136,7 +13136,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 enroladores grandes para carregador de notebook",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 70.9,
     short: "O cabo do notebook enrolado.",
     description:
       "4 enroladores de 11 cm pra cabo grosso: carregador de notebook, extensão e cabo de console. Prende as pontas nas fendas e vai pra mochila sem embolar. Fotos do projeto 3D da peça.",
@@ -13184,7 +13184,7 @@ export const PRODUCTS: Product[] = [
     name: "Organizador de cabos de mesa com 5 canais",
     category: "setup",
     art: "box",
-    price: 21.9,
+    price: 41.9,
     short: "O cabo não cai mais da mesa.",
     description:
       "Bloco de 11 cm com 5 canais que seguram a ponta dos cabos de carregador na mesa: o cabo não cai pra trás quando você desconecta o celular. Fotos do projeto 3D da peça.",
@@ -13281,7 +13281,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-guardanapos com nome",
     category: "cozinha",
     art: "box",
-    price: 36.9,
+    price: 113.9,
     short: "O nome da casa na mesa.",
     description:
       "Porta-guardanapos com um nome em letra cursiva na frente: o da casa, o do casal ou de quem vai ganhar o presente. Duas placas em arco encaixadas numa base firme, com o texto em relevo de outra cor. Cabe guardanapo de lanchonete e de mesa dobrado (até 15 cm de largura). Fotos do projeto 3D da peça.",
@@ -13295,7 +13295,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-guardanapos com o sobrenome da família",
     category: "cozinha",
     art: "box",
-    price: 36.9,
+    price: 114.9,
     short: "Família Souza, Silva, a sua.",
     description:
       "Porta-guardanapos com \"Família\" em cursiva e o sobrenome em letras grandes. Presente de casa nova e de casamento. Duas placas em arco encaixadas numa base firme, com o texto em relevo de outra cor. Cabe guardanapo de lanchonete e de mesa dobrado (até 15 cm de largura). Fotos do projeto 3D da peça.",
@@ -13309,7 +13309,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-guardanapos com inicial",
     category: "cozinha",
     art: "box",
-    price: 31.9,
+    price: 114.9,
     short: "Uma letra só, bem grande.",
     description:
       "Porta-guardanapos com uma letra grande em estilo clássico: a inicial do sobrenome da família. Duas placas em arco encaixadas numa base firme, com o texto em relevo de outra cor. Cabe guardanapo de lanchonete e de mesa dobrado (até 15 cm de largura). Fotos do projeto 3D da peça.",
@@ -13323,7 +13323,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-guardanapos \"Churrasco do [nome]\"",
     category: "cozinha",
     art: "box",
-    price: 36.9,
+    price: 114.9,
     short: "O churrasco tem dono.",
     description:
       "Porta-guardanapos com \"Churrasco do\" e o nome do churrasqueiro. Presente de Dia dos Pais e de aniversário. Peça pra organizar e servir: fica na mesa, no balcão ou na parede, longe do fogo e da grelha. Duas placas em arco encaixadas numa base firme, com o texto em relevo de outra cor. Cabe guardanapo de lanchonete e de mesa dobrado (até 15 cm de largura). Fotos do projeto 3D da peça.",
@@ -13337,7 +13337,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-guardanapos com o nome do estabelecimento",
     category: "cozinha",
     art: "box",
-    price: 39.9,
+    price: 114.9,
     short: "O seu nome em cada mesa.",
     description:
       "Porta-guardanapos pra mesa de lanchonete, bar, pizzaria e restaurante com o nome do seu negócio. Em PETG, que aguenta o dia a dia do balcão. Duas placas em arco encaixadas numa base firme, com o texto em relevo de outra cor. Cabe guardanapo de lanchonete e de mesa dobrado (até 15 cm de largura). Fotos do projeto 3D da peça.",
@@ -13351,7 +13351,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 porta-guardanapos com o nome do estabelecimento",
     category: "cozinha",
     art: "box",
-    price: 121.9,
+    price: 279.9,
     short: "Quatro mesas com o seu nome.",
     description:
       "Quatro porta-guardanapos iguais, um pra cada mesa, com o nome do seu negócio. Tamanho de mesa de lanchonete. Duas placas em arco encaixadas numa base firme, com o texto em relevo de outra cor. Cabe guardanapo de lanchonete e de mesa dobrado (até 15 cm de largura). Fotos do projeto 3D da peça.",
@@ -13365,7 +13365,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-guardanapos com peso para área externa",
     category: "cozinha",
     art: "box",
-    price: 36.9,
+    price: 179.9,
     short: "O vento não leva o guardanapo.",
     description:
       "Bandeja com um pino no centro e uma placa que desce pelo pino e pesa em cima dos guardanapos: na varanda, na beira da piscina e na área do churrasco, o vento não leva nenhum. Fotos do projeto 3D da peça.",
@@ -13377,7 +13377,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-guardanapos com paliteiro acoplado",
     category: "cozinha",
     art: "box",
-    price: 39.9,
+    price: 122.9,
     short: "Guardanapo e palito juntos.",
     description:
       "Porta-guardanapos com um paliteiro na ponta da base: as duas coisas da mesa numa peça só. Cabe guardanapo de lanchonete e de mesa dobrado (até 15 cm de largura). Fotos do projeto 3D da peça.",
@@ -13389,7 +13389,7 @@ export const PRODUCTS: Product[] = [
     name: "Paliteiro com nome",
     category: "cozinha",
     art: "box",
-    price: 21.9,
+    price: 28.9,
     short: "Até o palito tem nome.",
     description:
       "Paliteiro de mesa com uma plaquinha na frente e o nome em cursiva, em relevo de outra cor. Fotos do projeto 3D da peça.",
@@ -13403,7 +13403,7 @@ export const PRODUCTS: Product[] = [
     name: "Paliteiro porquinho",
     category: "cozinha",
     art: "box",
-    price: 26.9,
+    price: 73.9,
     short: "O porquinho espeta-palitos.",
     description:
       "Paliteiro em formato de um porquinho com focinho e orelhas. Os palitos entram nos furos das costas e ficam em pé, como espinhos. Diverte a mesa e as crianças. Fotos do projeto 3D da peça.",
@@ -13415,7 +13415,7 @@ export const PRODUCTS: Product[] = [
     name: "Paliteiro ouriço",
     category: "cozinha",
     art: "box",
-    price: 26.9,
+    price: 74.9,
     short: "Os palitos viram espinhos.",
     description:
       "Paliteiro em formato de um ouriço com o focinho comprido. Os palitos entram nos furos das costas e ficam em pé, como espinhos. Diverte a mesa e as crianças. Fotos do projeto 3D da peça.",
@@ -13427,7 +13427,7 @@ export const PRODUCTS: Product[] = [
     name: "Paliteiro boi",
     category: "cozinha",
     art: "box",
-    price: 26.9,
+    price: 77.9,
     short: "Combina com a mesa do churrasco.",
     description:
       "Paliteiro em formato de um boi com chifres de outra cor. Os palitos entram nos furos das costas e ficam em pé, como espinhos. Diverte a mesa e as crianças. Fotos do projeto 3D da peça.",
@@ -13439,7 +13439,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 paliteiros de mesa com tampa",
     category: "cozinha",
     art: "box",
-    price: 54.9,
+    price: 88.9,
     short: "Palito protegido, um por vez.",
     description:
       "Quatro paliteiros sextavados com tampa: o palito fica protegido da poeira e sai por um furo de cada vez. Pra mesa de restaurante, bar e lanchonete. Fotos do projeto 3D da peça.",
@@ -13451,7 +13451,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 paliteiros com o nome do estabelecimento",
     category: "cozinha",
     art: "box",
-    price: 71.9,
+    price: 96.9,
     short: "O seu nome em cada mesa.",
     description:
       "Quatro paliteiros com o nome do seu restaurante, bar ou lanchonete na plaquinha da frente. Fotos do projeto 3D da peça.",
@@ -13465,7 +13465,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de parede para 8 espetos",
     category: "cozinha",
     art: "box",
-    price: 44.9,
+    price: 58.9,
     short: "Espetos em ordem na parede.",
     description:
       "Barra de 25 cm pra parafusar na parede da área do churrasco, com 8 encaixes onde o espeto desce pela fenda e fica pendurado pelo cabo. Peça pra organizar e servir: fica na mesa, no balcão ou na parede, longe do fogo e da grelha. Fotos do projeto 3D da peça.",
@@ -13477,7 +13477,7 @@ export const PRODUCTS: Product[] = [
     name: "Par de descansos de espeto",
     category: "cozinha",
     art: "box",
-    price: 31.9,
+    price: 44.9,
     short: "O espeto descansa sem sujar a mesa.",
     description:
       "Dois apoios com 3 encaixes cada: o espeto que saiu da churrasqueira descansa sobre a tábua sem sujar a mesa. Peça pra organizar e servir: fica na mesa, no balcão ou na parede, longe do fogo e da grelha. Fotos do projeto 3D da peça.",
@@ -13489,7 +13489,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 marcadores de ponto da carne",
     category: "cozinha",
     art: "box",
-    price: 21.9,
+    price: 34.9,
     short: "Cada um acha o seu ponto.",
     description:
       "Bandeirinhas pra espetar na carne já fatiada: mal passada, ao ponto e bem passada. Cada convidado acha o seu pedaço de primeira. Fotos do projeto 3D da peça.",
@@ -13501,7 +13501,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa \"Mestre Churrasqueiro\" com nome",
     category: "cozinha",
     art: "box",
-    price: 36.9,
+    price: 68.9,
     short: "Presente pro dono da churrasqueira.",
     description:
       "Placa de 22 cm com faca e garfo cruzados, \"Mestre Churrasqueiro\" e o nome em cursiva, tudo em relevo de outra cor. Presente de Dia dos Pais. Fotos do projeto 3D da peça.",
@@ -13515,7 +13515,7 @@ export const PRODUCTS: Product[] = [
     name: "Farofeira com tampa e pazinha",
     category: "cozinha",
     art: "box",
-    price: 36.9,
+    price: 97.9,
     short: "A farofa servida sem bagunça.",
     description:
       "Pote de 10 cm com tampa escrita \"FAROFA\" e uma pazinha que passa pelo recorte da tampa: serve sem abrir tudo. Fotos do projeto 3D da peça.",
@@ -13527,7 +13527,7 @@ export const PRODUCTS: Product[] = [
     name: "Pote de sal grosso com pazinha",
     category: "cozinha",
     art: "box",
-    price: 31.9,
+    price: 104.9,
     short: "Sal grosso na mão certa.",
     description:
       "Pote quadrado com tampa escrita \"SAL\" e uma pazinha pra pegar o sal grosso sem pôr a mão. Peça pra organizar e servir: fica na mesa, no balcão ou na parede, longe do fogo e da grelha. Fotos do projeto 3D da peça.",
@@ -13551,7 +13551,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 6 porta-copos de churrasco",
     category: "cozinha",
     art: "box",
-    price: 31.9,
+    price: 112.9,
     short: "Cada convidado com o seu corte.",
     description:
       "Seis porta-copos de 9,6 cm com os cortes do churrasco em relevo: picanha, maminha, fraldinha, costela, cupim e linguiça. Pretos e brancos alternados. Fotos do projeto 3D da peça.",
@@ -13563,7 +13563,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de parede para faca e garfo de churrasco",
     category: "cozinha",
     art: "box",
-    price: 36.9,
+    price: 53.9,
     short: "Faca e garfo guardados com segurança.",
     description:
       "Suporte de parede com uma fenda pra faca e outra pro garfo trinchante: a lâmina fica protegida e longe das crianças. Peça pra organizar e servir: fica na mesa, no balcão ou na parede, longe do fogo e da grelha. Fotos do projeto 3D da peça.",
@@ -13575,7 +13575,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-temperos de churrasco com 3 potes",
     category: "cozinha",
     art: "box",
-    price: 44.9,
+    price: 174.9,
     short: "Os 3 temperos sempre juntos.",
     description:
       "Bandeja com 3 potes transparentes e tampas escritas SAL, CHIMICHURRI e PIMENTA. Dá pra ver quanto ainda tem de cada um. Fotos do projeto 3D da peça.",
@@ -13587,7 +13587,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 trilhos porta-comandas (40 cm)",
     category: "cozinha",
     art: "box",
-    price: 36.9,
+    price: 93.9,
     short: "Pedido na ordem certa.",
     description:
       "Dois trilhos de 20 cm pra parede ou prateleira da cozinha: a comanda entra por baixo e fica presa por uma lingueta, na ordem em que chegou. Juntos dão 40 cm. Fotos do projeto 3D da peça.",
@@ -13599,7 +13599,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 20 fichas numeradas de pedido",
     category: "cozinha",
     art: "box",
-    price: 36.9,
+    price: 73.9,
     short: "Chama pelo número.",
     description:
       "Fichas de 1 a 20 com número grande em relevo e furo pra argola: entregue a ficha no caixa e chame pelo número quando o pedido sair. Fotos do projeto 3D da peça.",
@@ -13611,7 +13611,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 placas \"Peça aqui\" e \"Retire aqui\"",
     category: "cozinha",
     art: "box",
-    price: 82.9,
+    price: 114.9,
     short: "A fila sabe pra onde ir.",
     description:
       "Duas placas de balcão em pé, com base: uma mostra onde fazer o pedido e a outra onde retirar. A fila anda sozinha. Fotos do projeto 3D da peça.",
@@ -13623,7 +13623,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa Pix de balcão com a sua chave",
     category: "cozinha",
     art: "box",
-    price: 36.9,
+    price: 64.9,
     short: "Pagou, leu, pronto.",
     description:
       "Placa em pé pro balcão com \"PIX\", a sua chave escrita e o QR code da sua chave em relevo, que a câmera do celular lê. As fotos mostram um modelo; a sua sai com a chave que você mandar. Fotos do projeto 3D da peça.",
@@ -13637,7 +13637,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte para 6 cones de batata frita",
     category: "cozinha",
     art: "box",
-    price: 44.9,
+    price: 213.9,
     short: "Seis porções em pé.",
     description:
       "Suporte de balcão com 6 encaixes em cone: a porção de batata, churros ou pastel em cone fica em pé enquanto você monta o pedido. Fotos do projeto 3D da peça.",
@@ -13649,7 +13649,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 suportes de hambúrguer para servir",
     category: "cozinha",
     art: "box",
-    price: 44.9,
+    price: 146.9,
     short: "O lanche servido em pé.",
     description:
       "Anel de 11 cm com abertura na frente: o hambúrguer fica em pé, alto e bonito na foto, sem desmontar no prato. Fotos do projeto 3D da peça.",
@@ -13661,7 +13661,7 @@ export const PRODUCTS: Product[] = [
     name: "Dispenser de canudos com tampa",
     category: "cozinha",
     art: "box",
-    price: 36.9,
+    price: 130.9,
     short: "Canudo protegido no balcão.",
     description:
       "Porta-canudos de 22 cm transparente com tampa: os canudos ficam protegidos e dá pra ver quando estão acabando. Fotos do projeto 3D da peça.",
@@ -13673,7 +13673,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-sachês de molho com 3 divisórias",
     category: "cozinha",
     art: "box",
-    price: 36.9,
+    price: 136.9,
     short: "Cada molho no seu lugar.",
     description:
       "Caixa de balcão com 3 divisórias gravadas KETCHUP, MOSTARDA e MAIONESE e recortes na frente pra pegar o sachê com os dedos. Fotos do projeto 3D da peça.",
@@ -13711,7 +13711,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 fecha-sacos com bico dosador",
     category: "cozinha",
     art: "box",
-    price: 26.9,
+    price: 72.9,
     short: "O saco vira um pote.",
     description:
       "Passe a boca do saco de arroz, açúcar ou ração pelo bico, dobre pra fora e rosqueie a tampa: o saco fecha e vira um dosador. Fotos do projeto 3D da peça.",
@@ -13723,7 +13723,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 3 funis P, M e G",
     category: "cozinha",
     art: "box",
-    price: 26.9,
+    price: 63.9,
     short: "Um funil pra cada boca.",
     description:
       "Três funis de 6, 9 e 12 cm de boca, com aba e furo pra pendurar: pra garrafa, pote de tempero e pote de mantimento. Fotos do projeto 3D da peça.",
@@ -13735,7 +13735,7 @@ export const PRODUCTS: Product[] = [
     name: "Abridor de potes multitamanho",
     category: "cozinha",
     art: "box",
-    price: 26.9,
+    price: 32.9,
     short: "Tampa emperrada nunca mais.",
     description:
       "Placa com 4 encaixes em degrau, do pote de palmito à garrafa: encaixe a tampa e gire o pote. Ajuda quem tem pouca força nas mãos. Fotos do projeto 3D da peça.",
@@ -13747,7 +13747,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 colheres dosadoras de café (7 g e 10 g)",
     category: "cozinha",
     art: "box",
-    price: 16.9,
+    price: 30.9,
     short: "O café sempre na mesma medida.",
     description:
       "Duas colheres medidoras pra café moído: 7 g (uma xícara de espresso) e 10 g (uma xícara de coado). A medida vem gravada no cabo. Fotos do projeto 3D da peça.",
@@ -13759,7 +13759,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 tampas para lata de refrigerante",
     category: "cozinha",
     art: "box",
-    price: 21.9,
+    price: 52.9,
     short: "A lata aberta não perde o gás.",
     description:
       "Tampa que encaixa na boca da lata de 350 ml, com tampinha presa por uma alça: o refrigerante não perde o gás na geladeira e nenhum inseto entra na lata. Fotos do projeto 3D da peça.",
@@ -13771,7 +13771,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-alho com tampa ventilada",
     category: "cozinha",
     art: "box",
-    price: 31.9,
+    price: 113.9,
     short: "Alho arejado dura mais.",
     description:
       "Pote de 12 cm com aberturas na lateral e na tampa: o alho fica arejado e dura mais, sem brotar nem mofar. Tampa com \"ALHO\" em relevo. Fotos do projeto 3D da peça.",
@@ -14184,7 +14184,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Advocacia com nome e OAB",
     category: "personalizados",
     art: "box",
-    price: 39.9,
+    price: 52.9,
     short: "Seu nome e OAB na mesa.",
     description:
       "Prisma de mesa de 20 cm com a balança da justiça, o nome em letra cursiva e a especialidade com o número do OAB, tudo em relevo de outra cor na face inclinada. Pra consultório, escritório e recepção. Fotos do projeto 3D da peça.",
@@ -14198,7 +14198,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Medicina com nome e CRM",
     category: "personalizados",
     art: "box",
-    price: 39.9,
+    price: 52.9,
     short: "Seu nome e CRM na mesa.",
     description:
       "Prisma de mesa de 20 cm com um estetoscópio, o nome em letra cursiva e a especialidade com o número do CRM, tudo em relevo de outra cor na face inclinada. Pra consultório, escritório e recepção. Fotos do projeto 3D da peça.",
@@ -14212,7 +14212,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Odontologia com nome e CRO",
     category: "personalizados",
     art: "box",
-    price: 39.9,
+    price: 52.9,
     short: "Seu nome e CRO na mesa.",
     description:
       "Prisma de mesa de 20 cm com um dente, o nome em letra cursiva e a especialidade com o número do CRO, tudo em relevo de outra cor na face inclinada. Pra consultório, escritório e recepção. Fotos do projeto 3D da peça.",
@@ -14226,7 +14226,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Psicologia com nome e CRP",
     category: "personalizados",
     art: "box",
-    price: 39.9,
+    price: 52.9,
     short: "Seu nome e CRP na mesa.",
     description:
       "Prisma de mesa de 20 cm com a letra psi, o nome em letra cursiva e a especialidade com o número do CRP, tudo em relevo de outra cor na face inclinada. Pra consultório, escritório e recepção. Fotos do projeto 3D da peça.",
@@ -14240,7 +14240,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Enfermagem com nome e COREN",
     category: "personalizados",
     art: "box",
-    price: 39.9,
+    price: 52.9,
     short: "Seu nome e COREN na mesa.",
     description:
       "Prisma de mesa de 20 cm com a cruz da enfermagem, o nome em letra cursiva e a especialidade com o número do COREN, tudo em relevo de outra cor na face inclinada. Pra consultório, escritório e recepção. Fotos do projeto 3D da peça.",
@@ -14254,7 +14254,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa \"Aqui mora um cão feliz\" com o nome do pet",
     category: "personalizados",
     art: "box",
-    price: 31.9,
+    price: 61.9,
     short: "O nome do seu cão na porta.",
     description:
       "Placa de 18 cm com \"Aqui mora um cão feliz\", o nome do pet, patinhas e um osso em relevo branco. Dois furos pra pendurar no portão, na porta ou na casinha. Fotos do projeto 3D da peça.",
@@ -14268,7 +14268,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa \"Aqui mora um gato folgado\" com o nome do pet",
     category: "personalizados",
     art: "box",
-    price: 31.9,
+    price: 61.9,
     short: "O nome do seu gato na porta.",
     description:
       "Placa de 18 cm com \"Aqui mora um gato folgado\", o nome do pet, patinhas e um peixinho em relevo branco. Dois furos pra pendurar na porta ou na parede. Fotos do projeto 3D da peça.",
@@ -14655,7 +14655,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Contabilidade com nome e CRC",
     category: "personalizados",
     art: "box",
-    price: 39.9,
+    price: 52.9,
     short: "Seu nome e CRC na mesa.",
     description:
       "Prisma de mesa de 20 cm com uma calculadora, o nome em letra cursiva e a profissão com o número do CRC, tudo em relevo de outra cor na face inclinada. Pra escritório, consultório e recepção. Fotos do projeto 3D da peça.",
@@ -14669,7 +14669,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Engenharia com nome e CREA",
     category: "personalizados",
     art: "box",
-    price: 39.9,
+    price: 52.9,
     short: "Seu nome e CREA na mesa.",
     description:
       "Prisma de mesa de 20 cm com uma engrenagem, o nome em letra cursiva e a profissão com o número do CREA, tudo em relevo de outra cor na face inclinada. Pra escritório, consultório e recepção. Fotos do projeto 3D da peça.",
@@ -14683,7 +14683,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Arquitetura com nome e CAU",
     category: "personalizados",
     art: "box",
-    price: 39.9,
+    price: 52.9,
     short: "Seu nome e CAU na mesa.",
     description:
       "Prisma de mesa de 20 cm com um compasso, o nome em letra cursiva e a profissão com o número do CAU, tudo em relevo de outra cor na face inclinada. Pra escritório, consultório e recepção. Fotos do projeto 3D da peça.",
@@ -14697,7 +14697,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Nutrição com nome e CRN",
     category: "personalizados",
     art: "box",
-    price: 39.9,
+    price: 52.9,
     short: "Seu nome e CRN na mesa.",
     description:
       "Prisma de mesa de 20 cm com uma maçã, o nome em letra cursiva e a profissão com o número do CRN, tudo em relevo de outra cor na face inclinada. Pra escritório, consultório e recepção. Fotos do projeto 3D da peça.",
@@ -14711,7 +14711,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Fisioterapia com nome e CREFITO",
     category: "personalizados",
     art: "box",
-    price: 39.9,
+    price: 52.9,
     short: "Seu nome e CREFITO na mesa.",
     description:
       "Prisma de mesa de 20 cm com uma figura em movimento, o nome em letra cursiva e a profissão com o número do CREFITO, tudo em relevo de outra cor na face inclinada. Pra escritório, consultório e recepção. Fotos do projeto 3D da peça.",
@@ -14725,7 +14725,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Corretor de Imóveis com nome e CRECI",
     category: "personalizados",
     art: "box",
-    price: 39.9,
+    price: 52.9,
     short: "Seu nome e CRECI na mesa.",
     description:
       "Prisma de mesa de 20 cm com uma casinha, o nome em letra cursiva e a profissão com o número do CRECI, tudo em relevo de outra cor na face inclinada. Pra escritório, consultório e recepção. Fotos do projeto 3D da peça.",
@@ -14739,7 +14739,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta \"Quarto do\" bebê com nome",
     category: "personalizados",
     art: "box",
-    price: 31.9,
+    price: 61.9,
     short: "O nome do bebê na porta do quarto.",
     description:
       "Placa de 18 cm com \"Quarto do\" (ou \"Quarto da\"), o nome do bebê em letra cursiva, nuvens e estrelas em relevo branco. Dois furos pra pendurar com cordão ou prender com parafuso. Fotos do projeto 3D da peça.",
@@ -14753,7 +14753,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta \"Consultório\" com o nome do profissional",
     category: "personalizados",
     art: "box",
-    price: 31.9,
+    price: 60.9,
     short: "Seu nome na porta do consultório.",
     description:
       "Placa de 18 cm com \"Consultório\", o nome do profissional em letra cursiva e a especialidade em relevo branco. Dois furos pra pendurar com cordão ou prender com parafuso. Fotos do projeto 3D da peça.",
@@ -14767,7 +14767,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta \"Bem-vindos\" com o sobrenome da família",
     category: "personalizados",
     art: "box",
-    price: 31.9,
+    price: 60.9,
     short: "A sua família na porta de casa.",
     description:
       "Placa de 18 cm com \"Bem-vindos\", \"Família\" e o sobrenome entre dois corações, em relevo branco. Dois furos pra pendurar com cordão ou prender com parafuso. Fotos do projeto 3D da peça.",
@@ -14781,7 +14781,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta \"Escritório\" com nome",
     category: "personalizados",
     art: "box",
-    price: 31.9,
+    price: 60.9,
     short: "O nome do seu escritório na porta.",
     description:
       "Placa de 18 cm com \"Escritório\", o nome do escritório ou do profissional em letra cursiva e a área de atuação, em relevo de outra cor. Dois furos pra pendurar com cordão ou prender com parafuso. Fotos do projeto 3D da peça.",
@@ -14795,7 +14795,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta \"Sala de atendimento, favor bater\"",
     category: "personalizados",
     art: "box",
-    price: 31.9,
+    price: 61.9,
     short: "Avisa antes de entrar.",
     description:
       "Placa de 18 cm com \"Sala de atendimento\" e \"Favor bater\" em relevo branco. Pra consultório, clínica, escola e escritório. Dois furos pra pendurar com cordão ou prender com parafuso. Fotos do projeto 3D da peça.",
@@ -14807,7 +14807,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta \"Em atendimento / Livre\" frente e verso",
     category: "personalizados",
     art: "box",
-    price: 31.9,
+    price: 123.9,
     short: "Vira a placa e avisa se pode entrar.",
     description:
       "Placa de porta de 18 cm com dois lados: \"Em atendimento, aguarde por favor\" em vermelho e \"Livre, pode entrar\" em verde, com letras em relevo branco. É só virar a placa. As duas faces vêm coladas costas com costas e têm dois furos pra passar o cordão. Fotos do projeto 3D da peça.",
@@ -15348,7 +15348,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-chaves de parede com sobrenome",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 54.9,
     short: "As chaves da família no lugar.",
     description:
       "Porta-chaves de 20 cm com \"Família\" e o sobrenome em letra cursiva grande. Os ganchos são pinos com cabeça, que seguram a argola sem deixar a chave cair. Fixa com 2 parafusos ou fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -15362,7 +15362,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-chaves de parede \"Lar doce lar\"",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 53.9,
     short: "Lar doce lar, chave no lugar.",
     description:
       "Porta-chaves de 20 cm com uma casinha e \"Lar doce lar\" em letra cursiva. Os ganchos são pinos com cabeça, que seguram a argola sem deixar a chave cair. Fixa com 2 parafusos ou fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -15374,7 +15374,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-chaves de parede \"Não esqueça as chaves\"",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 54.9,
     short: "O aviso que salva a saída.",
     description:
       "Porta-chaves de 20 cm com uma chave e o aviso \"Não esqueça as chaves\". Os ganchos são pinos com cabeça, que seguram a argola sem deixar a chave cair. Fixa com 2 parafusos ou fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -15386,7 +15386,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-chaves de parede montanhas com sobrenome",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 50.9,
     short: "A serra na entrada de casa.",
     description:
       "Porta-chaves de 20 cm com o contorno de uma serra com picos nevados e \"Família\" com o sobrenome em letra cursiva. Os ganchos são pinos com cabeça, que seguram a argola sem deixar a chave cair. Fixa com 2 parafusos ou fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -15400,7 +15400,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-chaves de parede \"Deus abençoe este lar\"",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 54.9,
     short: "Uma bênção na entrada.",
     description:
       "Porta-chaves de 20 cm com uma cruz e \"Deus abençoe este lar\". Os ganchos são pinos com cabeça, que seguram a argola sem deixar a chave cair. Fixa com 2 parafusos ou fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -15412,7 +15412,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-guia de parede osso com o nome do pet",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 46.9,
     short: "A guia do passeio sempre no lugar.",
     description:
       "Suporte de 20 cm em formato de osso com \"Passeio do\" (ou \"da\"), o nome do pet e duas patinhas. O pino do meio é maior, pra guia e a coleira; os dois dos lados seguram chave e saquinho. Os ganchos são pinos com cabeça, que seguram a argola sem deixar a chave cair. Fixa com 2 parafusos ou fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -15835,7 +15835,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-garfinhos Ouriço com 12 garfinhos de petisco",
     category: "kits",
     art: "box",
-    price: 49.9,
+    price: 62.9,
     short: "Os garfinhos viram os espinhos do ouriço.",
     description:
       "Um ouriço de mesa com 12 fendas nas costas: os garfinhos entram em pé e viram os espinhos. Vem com 12 garfinhos de bichos da floresta (raposa, urso, coruja, cervo, coelho e sapo, dois de cada). Fica na mesa de petiscos e guarda os garfinhos depois. Lave à mão antes de usar. Tem ponta: criança só usa com um adulto por perto. Não é brinquedo. Fotos do projeto 3D da peça.",
@@ -16344,7 +16344,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-garfinhos Arca de Noé com 12 garfinhos de petisco",
     category: "kits",
     art: "box",
-    price: 54.9,
+    price: 77.9,
     short: "Os bichos entram na arca, dois de cada.",
     description:
       "Uma Arca de Noé de mesa com 12 fendas no convés: os garfinhos entram em pé e os bichos ficam olhando pra fora da arca. Vem com 12 garfinhos (girafa, leão, elefante, zebra, macaco e pomba com ramo, dois de cada). Pra festa Arca de Noé, batizado e escola bíblica. Guarda os garfinhos depois da festa. Lave à mão antes de usar. Tem ponta: criança só usa com um adulto por perto. Não é brinquedo. Fotos do projeto 3D da peça.",
@@ -16356,7 +16356,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-garfinhos Tartaruga com 12 garfinhos de petisco",
     category: "kits",
     art: "box",
-    price: 49.9,
+    price: 62.9,
     short: "Os garfinhos ficam em pé no casco.",
     description:
       "Uma tartaruga de mesa com 12 fendas no casco: os garfinhos entram em pé. Vem com 12 garfinhos do mar (peixe, baleia, polvo, caranguejo, tubarão e golfinho, dois de cada). Fica na mesa de petiscos da festa fundo do mar e guarda os garfinhos depois. Lave à mão antes de usar. Tem ponta: criança só usa com um adulto por perto. Não é brinquedo. Fotos do projeto 3D da peça.",
@@ -16405,7 +16405,7 @@ export const PRODUCTS: Product[] = [
     name: "Oratório capelinha de mesa Nossa Senhora Aparecida",
     category: "catolico",
     art: "box",
-    price: 71.9,
+    price: 77.9,
     short: "A padroeira na sua capelinha.",
     description:
       "Oratório em formato de capelinha com arco em ogiva e uma cruz vazada no fundo, por onde passa a luz. Dentro vai a imagem de Nossa Senhora Aparecida de 10,8 cm, em azul com detalhes dourados, que encaixa no piso. Pra mesa de cabeceira, estante e cantinho de oração. Fotos do projeto 3D da peça.",
@@ -16417,7 +16417,7 @@ export const PRODUCTS: Product[] = [
     name: "Oratório de parede Sagrada Família com sobrenome",
     category: "catolico",
     art: "box",
-    price: 81.9,
+    price: 101.9,
     short: "A Sagrada Família com o nome da sua.",
     description:
       "Oratório em formato de capelinha pra pendurar na parede, com a imagem da Sagrada Família de 10,4 cm e uma plaquinha na frente com o sobrenome da sua família em letra cursiva. Tem dois furos no fundo pra parafuso e também fica em pé na estante. Fotos do projeto 3D da peça.",
@@ -16455,7 +16455,7 @@ export const PRODUCTS: Product[] = [
     name: "Nossa Senhora das Graças de mesa",
     category: "catolico",
     art: "box",
-    price: 36.9,
+    price: 52.9,
     short: "De braços abertos, com os raios das graças.",
     description:
       "Nossa Senhora das Graças de braços abertos sobre o globo, com os raios saindo das mãos, como na Medalha Milagrosa. A imagem tem 12.5 cm de altura, em duas cores, e encaixa numa base escura com o nome de Nossa Senhora em relevo. É uma silhueta em camadas, de linhas simples, não uma estátua esculpida: fica bonita na estante, na mesa de cabeceira e no cantinho de oração. Fotos do projeto 3D da peça.",
@@ -16479,7 +16479,7 @@ export const PRODUCTS: Product[] = [
     name: "Nossa Senhora de Guadalupe de mesa",
     category: "catolico",
     art: "box",
-    price: 36.9,
+    price: 44.9,
     short: "A aura dourada e o manto de estrelas.",
     description:
       "Nossa Senhora de Guadalupe com a aura de raios em dourado, o manto verde-azulado cheio de estrelas e a lua aos pés. A imagem tem 13.5 cm de altura, em duas cores, e encaixa numa base escura com o nome de Nossa Senhora em relevo. É uma silhueta em camadas, de linhas simples, não uma estátua esculpida: fica bonita na estante, na mesa de cabeceira e no cantinho de oração. Fotos do projeto 3D da peça.",
@@ -16491,7 +16491,7 @@ export const PRODUCTS: Product[] = [
     name: "Sagrada Família de mesa",
     category: "catolico",
     art: "box",
-    price: 39.9,
+    price: 44.9,
     short: "José, Maria e o Menino.",
     description:
       "São José em pé com o cajado, Maria com o Menino Jesus no colo e as três auréolas em dourado. Presente de casamento, de casa nova e de Natal. A imagem tem 12.5 cm de altura, em duas cores, e encaixa numa base escura com o nome da Sagrada Família em relevo. É uma silhueta em camadas, de linhas simples, não uma estátua esculpida: fica bonita na estante, na mesa de cabeceira e no cantinho de oração. Fotos do projeto 3D da peça.",
@@ -16503,7 +16503,7 @@ export const PRODUCTS: Product[] = [
     name: "São Miguel Arcanjo de mesa",
     category: "catolico",
     art: "box",
-    price: 39.9,
+    price: 51.9,
     short: "O defensor, de espada erguida.",
     description:
       "São Miguel Arcanjo de asas abertas, com a espada erguida e o escudo com a cruz, em azul com detalhes dourados. A imagem tem 15 cm de altura, em duas cores, e encaixa numa base escura com o nome do Arcanjo em relevo. É uma silhueta em camadas, de linhas simples, não uma estátua esculpida: fica bonita na estante, na mesa de cabeceira e no cantinho de oração. Fotos do projeto 3D da peça.",
@@ -16515,7 +16515,7 @@ export const PRODUCTS: Product[] = [
     name: "São Francisco de Assis de mesa",
     category: "catolico",
     art: "box",
-    price: 36.9,
+    price: 42.9,
     short: "O santo dos animais, com os passarinhos.",
     description:
       "São Francisco de Assis com o hábito marrom, o cordão de três nós, um passarinho pousado na mão e outro aos pés. Pra quem é devoto e pra quem ama os animais. A imagem tem 12.5 cm de altura, em duas cores, e encaixa numa base escura com o nome do santo em relevo. É uma silhueta em camadas, de linhas simples, não uma estátua esculpida: fica bonita na estante, na mesa de cabeceira e no cantinho de oração. Fotos do projeto 3D da peça.",
@@ -16527,7 +16527,7 @@ export const PRODUCTS: Product[] = [
     name: "Presépio de mesa em camadas",
     category: "natal",
     art: "box",
-    price: 44.9,
+    price: 76.9,
     short: "O presépio em três planos.",
     description:
       "Presépio de 20 cm montado em três planos, que dão profundidade: no fundo o estábulo com a estrela, no meio São José e Maria, na frente o Menino Jesus na manjedoura com as ovelhas. As três chapas encaixam numa base escura com \"Glória a Deus nas alturas\" em dourado. Fotos do projeto 3D da peça.",
@@ -16539,7 +16539,7 @@ export const PRODUCTS: Product[] = [
     name: "Presépio de mesa em camadas com sobrenome",
     category: "natal",
     art: "box",
-    price: 54.9,
+    price: 76.9,
     short: "O presépio com o nome da família.",
     description:
       "Presépio de 20 cm montado em três planos (estábulo com a estrela, São José e Maria, o Menino na manjedoura com as ovelhas) com o sobrenome da sua família em letra cursiva dourada na base. Fotos do projeto 3D da peça.",
@@ -16553,7 +16553,7 @@ export const PRODUCTS: Product[] = [
     name: "Divino Espírito Santo de parede",
     category: "catolico",
     art: "box",
-    price: 36.9,
+    price: 43.9,
     short: "A pomba do Divino sobre o resplendor.",
     description:
       "Divino Espírito Santo de 15 cm: a pomba branca de asas abertas sobre o resplendor de raios vermelhos. Pra porta de entrada, sala e cantinho de oração. Pendura num prego ou parafuso pelo furo de cima, ou cola com fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -16615,7 +16615,7 @@ export const PRODUCTS: Product[] = [
     name: "Medalha de São Bento de porta (15 cm)",
     category: "catolico",
     art: "box",
-    price: 36.9,
+    price: 54.9,
     short: "A proteção de São Bento na porta.",
     description:
       "Medalha de São Bento grande, de 15 cm, pra porta de entrada: a cruz com as iniciais da oração (C S S M L, N D S M D), as letras C S P B nos cantos, \"PAX\" no alto e a oração de proteção em volta, em dourado metalizado sobre fundo escuro. Pendura num prego ou parafuso pelo furo de cima, ou cola com fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -16627,7 +16627,7 @@ export const PRODUCTS: Product[] = [
     name: "Anjo da guarda de porta com nome",
     category: "catolico",
     art: "box",
-    price: 31.9,
+    price: 60.9,
     short: "O anjinho com o nome da criança.",
     description:
       "Placa de 19,6 cm pra porta do quarto com um anjinho de mãos postas, o nome da criança em letra cursiva e o começo da oração: \"Santo Anjo do Senhor, meu zeloso guardador\". Presente de batizado, de maternidade e de aniversário. Pendura num prego ou parafuso pelo furo de cima, ou cola com fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -16641,7 +16641,7 @@ export const PRODUCTS: Product[] = [
     name: "Pia de água benta de parede com cruz",
     category: "catolico",
     art: "box",
-    price: 31.9,
+    price: 44.9,
     short: "A água benta na entrada de casa.",
     description:
       "Pia de água benta de 15 cm pra parede da entrada de casa: placa em arco com uma cruz em relevo e uma cuba branca que encaixa por um trilho e sai pra lavar e encher. Feita em PETG, que não absorve água. Fotos do projeto 3D da peça.",
@@ -16653,7 +16653,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta \"Aqui mora uma família católica\"",
     category: "catolico",
     art: "box",
-    price: 31.9,
+    price: 51.9,
     short: "A fé da família na porta.",
     description:
       "Placa pra porta de entrada com uma cruz, \"Aqui mora uma família católica\" e, embaixo, \"Deus seja louvado nesta casa\". Placa de 20 x 8,8 cm com letras em relevo de outra cor. Fixa com 2 parafusos ou fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -16665,7 +16665,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Jesus, eu confio em Vós\"",
     category: "catolico",
     art: "box",
-    price: 26.9,
+    price: 50.9,
     short: "A oração da Divina Misericórdia.",
     description:
       "Placa com o Sagrado Coração e a jaculatória da Divina Misericórdia, \"Jesus, eu confio em Vós\", em letra cursiva. Placa de 20 x 8,8 cm com letras em relevo de outra cor. Fixa com 2 parafusos ou fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -16677,7 +16677,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Maria, passa na frente\"",
     category: "catolico",
     art: "box",
-    price: 26.9,
+    price: 51.9,
     short: "Maria, passa na frente.",
     description:
       "Placa com a silhueta de Nossa Senhora Aparecida e a oração \"Maria, passa na frente\" em letra cursiva. Placa de 20 x 8,8 cm com letras em relevo de outra cor. Fixa com 2 parafusos ou fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -16689,7 +16689,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-terço de parede \"Ave Maria\"",
     category: "catolico",
     art: "box",
-    price: 31.9,
+    price: 52.9,
     short: "O terço de cada um no seu gancho.",
     description:
       "Suporte de parede de 20 cm pra deixar os terços da família sempre à mão, com uma cruz e \"Ave Maria\" em letra cursiva. Os três ganchos são pinos com cabeça, que não deixam o terço escorregar. Fixa com 2 parafusos ou fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -16701,7 +16701,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-terço de parede com sobrenome",
     category: "catolico",
     art: "box",
-    price: 36.9,
+    price: 52.9,
     short: "A família que reza unida.",
     description:
       "Suporte de parede de 20 cm pros terços da família, com \"Família\" e o sobrenome em letra cursiva grande e a frase \"Que reza unida permanece unida\". Os três ganchos são pinos com cabeça. Fixa com 2 parafusos ou fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -16715,7 +16715,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de mesa para terço (cruz)",
     category: "catolico",
     art: "box",
-    price: 26.9,
+    price: 38.9,
     short: "O terço à mão na cabeceira.",
     description:
       "Cruz de 15 cm em cor de madeira, com um gancho em cada ponta do braço pra pendurar dois terços. Encaixa numa base escura com \"Ave Maria\" em relevo. Pra mesa de cabeceira e cantinho de oração. Fotos do projeto 3D da peça.",
@@ -16727,7 +16727,7 @@ export const PRODUCTS: Product[] = [
     name: "Caixinha porta-terço com cruz",
     category: "catolico",
     art: "box",
-    price: 26.9,
+    price: 32.9,
     short: "O terço protegido na bolsa.",
     description:
       "Caixinha redonda de 6,2 cm com tampa de rosca pra guardar o terço na bolsa sem embolar. Na tampa, uma cruz com raios em branco, embutida e lisa ao toque. Fotos do projeto 3D da peça.",
@@ -16753,7 +16753,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 caixinhas porta-terço lembrancinha",
     category: "catolico",
     art: "box",
-    price: 111.9,
+    price: 256.9,
     short: "A lembrancinha que guarda o terço.",
     description:
       "Dez caixinhas redondas de 6,2 cm com tampa de rosca, cada uma com um nome na tampa, uma cruz e a ocasião. Lembrancinha de batizado, primeira comunhão e crisma que o convidado guarda e usa. Fotos do projeto 3D da peça.",
@@ -16779,7 +16779,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de Bíblia de mesa com cruz",
     category: "catolico",
     art: "box",
-    price: 54.9,
+    price: 106.9,
     short: "A Bíblia aberta e à vista.",
     description:
       "Atril de mesa pra deixar a Bíblia aberta: encosto de 17,6 cm de largura com uma cruz vazada e dois pés que encaixam sem cola. Segura Bíblia de até 3,5 cm de espessura. Desmonta e guarda plano. Fotos do projeto 3D da peça.",
@@ -16791,7 +16791,7 @@ export const PRODUCTS: Product[] = [
     name: "Caixa de intenções de oração",
     category: "catolico",
     art: "box",
-    price: 36.9,
+    price: 73.9,
     short: "Os pedidos de oração num lugar só.",
     description:
       "Caixa de 9 cm pra guardar os pedidos e agradecimentos escritos em papel: tem fenda na tampa, uma cruz e \"Intenções\" em dourado, e uma janela em arco com cruz em cada lado. Pra família, grupo de oração, catequese e sala de aula. Fotos do projeto 3D da peça.",
@@ -16803,7 +16803,7 @@ export const PRODUCTS: Product[] = [
     name: "Prateleira-altar de parede para imagem",
     category: "catolico",
     art: "box",
-    price: 54.9,
+    price: 72.9,
     short: "Um altar pequeno na parede.",
     description:
       "Mini altar de parede: prateleira de 13 x 9 cm com fundo em arco e uma cruz com raios em relevo, pra apoiar a imagem do santo de devoção, uma vela de LED e o terço. Peça única, com duas mãos-francesas embaixo. Fotos do projeto 3D da peça.",
@@ -16815,7 +16815,7 @@ export const PRODUCTS: Product[] = [
     name: "Capelinha luminária Nossa Senhora para vela de LED",
     category: "catolico",
     art: "box",
-    price: 39.9,
+    price: 56.9,
     short: "A luz saindo pela capelinha.",
     description:
       "Capelinha de 10 cm que vai por cima de uma vela de LED: a luz sai pelo arco da frente, onde fica a silhueta de Nossa Senhora Aparecida, pelas janelas dos lados e pela cruz vazada atrás. Pro cantinho de oração e pra mesa de cabeceira. Fotos do projeto 3D da peça.",
@@ -16851,7 +16851,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 chaveiros Nossa Senhora Aparecida",
     category: "catolico",
     art: "box",
-    price: 31.9,
+    price: 41.9,
     short: "A Padroeira no chaveiro.",
     description:
       "Dez chaveiros de 6,7 cm com a silhueta de Nossa Senhora Aparecida e os detalhes em dourado. Lembrancinha de romaria, de 12 de outubro, de novena e de batizado. Fotos do projeto 3D da peça.",
@@ -16863,7 +16863,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 chaveiros Divino Espírito Santo",
     category: "catolico",
     art: "box",
-    price: 31.9,
+    price: 41.9,
     short: "A lembrancinha da Crisma.",
     description:
       "Dez chaveiros de 5,3 cm com a pomba branca do Divino sobre o resplendor de raios. Lembrancinha de Crisma, de Pentecostes e da Festa do Divino. Fotos do projeto 3D da peça.",
@@ -16875,7 +16875,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 chaveiros medalha de São Bento",
     category: "catolico",
     art: "box",
-    price: 36.9,
+    price: 43.9,
     short: "A cruz de São Bento nas chaves.",
     description:
       "Dez chaveiros de 4 cm com a cruz da medalha de São Bento e as letras C S P B (Crux Sancti Patris Benedicti) em dourado metalizado. Lembrancinha de retiro, de grupo de oração e presente de proteção. Fotos do projeto 3D da peça.",
@@ -16887,7 +16887,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 5 marcadores de página católicos",
     category: "catolico",
     art: "box",
-    price: 26.9,
+    price: 36.9,
     short: "Cinco marcadores pra Bíblia.",
     description:
       "Cinco marcadores de 15 cm pra Bíblia, missal e livro de catequese, cada um com um desenho e uma frase em relevo: Nossa Senhora Aparecida (\"Ave Maria\"), o Divino (\"Vinde, Espírito Santo\"), o cálice (\"Eu sou o Pão da Vida\"), o terço (\"Rezai o terço\") e o Sagrado Coração (\"Jesus, eu confio em Vós\"). Finos e flexíveis, não marcam a página. Fotos do projeto 3D da peça.",
@@ -16952,7 +16952,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 20 tags de lembrancinha capacete com nome",
     category: "personalizados",
     art: "box",
-    price: 26.9,
+    price: 69.9,
     short: "O nome do piloto em cada lembrancinha.",
     description:
       "20 tags em formato de capacete de piloto com o nome do aniversariante em relevo e furo pra fita ou cordão. Pra amarrar na lembrancinha, na sacolinha e no tubete. Pra festa de aniversário com tema de corrida. Fotos do projeto 3D da peça.",
@@ -16966,7 +16966,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 tags de garrafinha carro de corrida com nome",
     category: "personalizados",
     art: "box",
-    price: 21.9,
+    price: 53.9,
     short: "A garrafinha de cada convidado com o nome.",
     description:
       "10 tags de pendurar no gargalo da garrafinha, com um carro de corrida e o nome em relevo. A argola passa em gargalo de até 2,8 cm. Pra festa de aniversário com tema de corrida. Fotos do projeto 3D da peça.",
@@ -16980,7 +16980,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 garfinhos de petisco Corrida",
     category: "cozinha",
     art: "box",
-    price: 16.9,
+    price: 24.9,
     short: "Os petiscos da festa na largada.",
     description:
       "10 garfinhos de petisco com 5 desenhos de corrida, 2 de cada: carro, capacete, troféu, bandeira quadriculada e pneu. Pra festa de aniversário com tema de corrida. Fotos do projeto 3D da peça.",
@@ -16992,7 +16992,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 20 garfinhos de petisco Corrida",
     category: "cozinha",
     art: "box",
-    price: 31.9,
+    price: 39.9,
     short: "Kit grande pra mesa da festa.",
     description:
       "20 garfinhos de petisco de corrida: carro, capacete, troféu, bandeira quadriculada e pneu, cada desenho em duas combinações de cor. Pra festa de aniversário com tema de corrida. Fotos do projeto 3D da peça.",
@@ -17004,7 +17004,7 @@ export const PRODUCTS: Product[] = [
     name: "Letreiro de mesa \"Piloto\" com nome",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 51.9,
     short: "O nome do piloto na mesa do bolo.",
     description:
       "Letreiro de mesa com o nome em letra cursiva grande e um carro de corrida em cima, encaixado numa base escura com \"Piloto\" em relevo. Pra mesa do bolo e depois pro quarto. Fotos do projeto 3D da peça.",
@@ -17018,7 +17018,7 @@ export const PRODUCTS: Product[] = [
     name: "Número de aniversário quadriculado de mesa",
     category: "personalizados",
     art: "box",
-    price: 21.9,
+    price: 48.9,
     short: "A idade com estampa de bandeirada.",
     description:
       "Número de 11 cm com estampa quadriculada de bandeira de chegada em relevo, encaixado numa base com \"Anos\". Escolha o número de 0 a 9. Pra festa de aniversário com tema de corrida. Fotos do projeto 3D da peça.",
@@ -17206,7 +17206,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 20 chaveiros carro de corrida com nome",
     category: "chaveiros",
     art: "box",
-    price: 54.9,
+    price: 60.9,
     short: "A lembrancinha da festa de corrida.",
     description:
       "20 chaveiros com um carro de corrida e o nome em letra cursiva embaixo. Lembrancinha de aniversário, brinde de kartódromo e de escola de pilotagem. Fotos do projeto 3D da peça.",
@@ -17220,7 +17220,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta \"Box do\" com nome",
     category: "personalizados",
     art: "box",
-    price: 31.9,
+    price: 57.9,
     short: "O quarto vira o box do piloto.",
     description:
       "Placa de 21 cm pra porta do quarto com \"Box do\" (ou \"Box da\"), o nome em letra cursiva grande, um carro de corrida e uma faixa quadriculada. Fixa com 2 parafusos ou fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -17234,7 +17234,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa \"Pit Stop do Café\"",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 58.9,
     short: "A parada obrigatória do café.",
     description:
       "Placa de mesa de 15 cm com \"Pit Stop do café\", uma xícara e faixa quadriculada em relevo branco, encaixada numa base escura com \"Recarregue aqui\". Pro cantinho do café de casa, do escritório e da oficina. Fotos do projeto 3D da peça.",
@@ -17246,7 +17246,7 @@ export const PRODUCTS: Product[] = [
     name: "Quadro traçado de pista com nome do piloto",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 77.9,
     short: "A pista com o nome do piloto.",
     description:
       "Quadro de 17 cm com o traçado de uma pista de corrida em relevo, a linha de largada quadriculada, o nome em letra cursiva e \"Piloto nº\" com o número. O traçado é um desenho nosso, não representa um circuito real. Fixa com 2 parafusos ou fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -17260,7 +17260,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-chaves de parede quadriculado com sobrenome",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 56.9,
     short: "A chave do carro sempre no grid.",
     description:
       "Porta-chaves de 20 cm com uma faixa quadriculada de bandeira de chegada, \"Família\" e o sobrenome em letra cursiva. Os ganchos são pinos com cabeça, que seguram a argola sem deixar a chave cair. Fixa com 2 parafusos ou fita dupla face forte. Fotos do projeto 3D da peça.",
@@ -17274,7 +17274,7 @@ export const PRODUCTS: Product[] = [
     name: "Semáforo de largada decorativo de mesa",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 58.9,
     short: "As cinco luzes vermelhas na sua mesa.",
     description:
       "Enfeite de mesa de 12 cm em formato de semáforo de largada, com as cinco colunas de luzes em relevo vermelho, encaixado numa base com \"Largada\". Não acende: é decoração pra estante, setup e simulador de corrida. Fotos do projeto 3D da peça.",
@@ -17310,7 +17310,7 @@ export const PRODUCTS: Product[] = [
     name: "Pódio de mesa 1-2-3 para miniaturas",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 44.9,
     short: "O pódio da sua coleção.",
     description:
       "Pódio de mesa de 23 cm com três degraus e os números 1, 2 e 3 em relevo amarelo na frente. Cada degrau tem 7,6 x 4,2 cm, pra expor miniaturas de carro, bonecos e troféus pequenos. Fotos do projeto 3D da peça.",
@@ -17322,7 +17322,7 @@ export const PRODUCTS: Product[] = [
     name: "Rampa expositora para 5 miniaturas",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 62.9,
     short: "Cinco carrinhos em exposição.",
     description:
       "Expositor em escada com 5 degraus pra miniaturas de carro na escala 1:64 (carrinhos de até 7,8 cm). Cada degrau tem um batente na frente que não deixa o carrinho rolar. Fotos do projeto 3D da peça.",
@@ -17334,7 +17334,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de celular carro de corrida",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 48.9,
     short: "O celular no box, pronto pra largar.",
     description:
       "Suporte de celular de mesa com um carro de corrida de 11 cm encaixado atrás. O celular fica inclinado no rasgo da base, em pé ou deitado, com ou sem capinha de até 1,2 cm. Fotos do projeto 3D da peça.",
@@ -17346,7 +17346,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-canetas pilha de pneus de corrida",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 73.9,
     short: "Três pneus guardando as canetas.",
     description:
       "Porta-canetas de 9 cm em formato de três pneus de corrida empilhados, com sulcos na banda e uma faixa colorida em cada pneu. Escolha a cor da faixa: vermelha, amarela ou branca. Fotos do projeto 3D da peça.",
@@ -17358,7 +17358,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 porta-copos pneu com suporte",
     category: "cozinha",
     art: "box",
-    price: 36.9,
+    price: 112.9,
     short: "Cada copo no seu pneu.",
     description:
       "Quatro porta-copos de 9,6 cm em formato de pneu de corrida, cada um com a faixa e a roda numa cor (vermelha, amarela, branca e azul), e um suporte pra guardar os quatro empilhados. Fotos do projeto 3D da peça.",
@@ -17370,7 +17370,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 6 ímãs de geladeira Corrida",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 34.9,
     short: "A corrida inteira na porta da geladeira.",
     description:
       "Seis ímãs de geladeira de corrida: carro, capacete, troféu, bandeira quadriculada, pneu e semáforo de largada, com o desenho em relevo de outra cor. Cada um vem com ímã de neodímio já colado atrás. Fotos do projeto 3D da peça.",
@@ -17473,7 +17473,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 20 cartelas para linha de bordado",
     category: "kits",
     art: "box",
-    price: 16.9,
+    price: 29.9,
     short: "Cada meada no seu lugar.",
     description:
       "Vinte cartelas pra enrolar as meadas de linha de bordado e ponto cruz. Têm cintura pra linha não escorregar, dois cortes pra prender a ponta e furo pra juntar todas numa argola ou guardar em caixa organizadora. Fotos do projeto 3D da peça.",
@@ -17485,7 +17485,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 medidores de agulha de tricô e crochê",
     category: "kits",
     art: "box",
-    price: 16.9,
+    price: 37.9,
     short: "Descubra o número da agulha.",
     description:
       "Duas réguas com 14 furos de 2 a 10 mm pra descobrir o número da agulha de tricô ou de crochê que perdeu a marcação: a medida é a do menor furo em que a agulha passa. Os números ficam em relevo de outra cor. Fotos do projeto 3D da peça.",
@@ -17509,7 +17509,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 gabaritos de bainha para costura",
     category: "kits",
     art: "box",
-    price: 16.9,
+    price: 21.9,
     short: "Bainha e margem certas sem fita métrica.",
     description:
       "Dois gabaritos pra costura: uma régua de 15 cm com escala em relevo e fenda pra riscar, pra dobrar e marcar a bainha, e um gabarito de degraus com as margens de 0,5 a 2,5 cm pra conferir a margem de costura sem pegar a fita métrica. Fotos do projeto 3D da peça.",
@@ -17521,7 +17521,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 30 botões decorativos sortidos",
     category: "kits",
     art: "box",
-    price: 16.9,
+    price: 21.9,
     short: "Botões coloridos pra costura e artesanato.",
     description:
       "Trinta botões em 5 formatos (redondo de 4 furos, redondo de 2 furos, flor, coração e estrela) e 10 cores, pra roupa de criança, artesanato, scrapbook, laço e amigurumi. Fotos do projeto 3D da peça.",
@@ -17557,7 +17557,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 abridores de tampa de garrafa PET",
     category: "cozinha",
     art: "box",
-    price: 16.9,
+    price: 28.9,
     short: "Abre a tampa de rosca sem força.",
     description:
       "Duas chaves com dentes por dentro e cabo comprido pra abrir tampa de rosca sem esforço: uma pra tampa comum de refrigerante e água (30 mm) e outra pra tampa larga de suco e isotônico (38 mm). Ajuda quem tem pouca força nas mãos. Fotos do projeto 3D da peça.",
@@ -17569,7 +17569,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 6 prendedores de toalha de mesa",
     category: "cozinha",
     art: "box",
-    price: 21.9,
+    price: 45.9,
     short: "A toalha não voa mais.",
     description:
       "Seis presilhas de pressão que seguram a toalha na beirada da mesa: boas pra varanda, quintal, festa e piquenique, quando o vento levanta a toalha. Fotos do projeto 3D da peça.",
@@ -17581,7 +17581,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 funis de cozinha (pequeno e médio)",
     category: "cozinha",
     art: "box",
-    price: 16.9,
+    price: 25.9,
     short: "Nada de derramar na hora de encher.",
     description:
       "Dois funis pra passar grãos, açúcar, temperos, sabão líquido e óleo frio pra garrafas e potes de boca estreita. O bico do pequeno tem 8 mm e o do médio 12 mm; a aba com furo serve pra pendurar. Fotos do projeto 3D da peça.",
@@ -17605,7 +17605,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 calços niveladores para mesa bamba",
     category: "setup",
     art: "box",
-    price: 16.9,
+    price: 27.9,
     short: "Fim da mesa bamba.",
     description:
       "Quatro cunhas com degraus pra acabar com mesa, cadeira, estante e máquina de lavar que balançam. Empurre até firmar: a altura vai de 1 a 9 mm e os degraus não deixam o pé escorregar. Fotos do projeto 3D da peça.",
@@ -17665,7 +17665,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 6 ponteiras decorativas para lápis",
     category: "escola",
     art: "box",
-    price: 16.9,
+    price: 28.9,
     short: "O lápis com a cara da criança.",
     description:
       "Seis enfeites pra encaixar na ponta de trás do lápis: coração, estrela, flor, gatinho, lua e coroa. Entram por pressão em lápis comum (redondo ou sextavado). Bom pra lembrancinha de volta às aulas. Fotos do projeto 3D da peça.",
@@ -17677,7 +17677,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 réguas-gabarito de formas geométricas",
     category: "escola",
     art: "box",
-    price: 16.9,
+    price: 27.9,
     short: "Formas perfeitas no caderno e no planner.",
     description:
       "Duas réguas vazadas de 17 cm pra desenhar com lápis ou caneta: uma com círculos, quadrados, triângulos, hexágono, estrela, coração, oval e seta; outra só com círculos de 4 a 30 mm. A borda tem escala de 16 cm em relevo. Fotos do projeto 3D da peça.",
@@ -17689,7 +17689,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 3 estênceis de letras e números",
     category: "escola",
     art: "box",
-    price: 16.9,
+    price: 47.9,
     short: "Cartaz com letra bonita.",
     description:
       "Três réguas vazadas com o alfabeto inteiro e os números de 0 a 9 em letra de forma de 2 cm, pra cartaz, capa de trabalho, plaquinha e artesanato. As letras fechadas (A, B, O...) têm ponte pra o miolo não cair. Fotos do projeto 3D da peça.",
@@ -17701,7 +17701,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 5 piões",
     category: "kits",
     art: "box",
-    price: 16.9,
+    price: 35.9,
     short: "Quem gira por mais tempo?",
     description:
       "Cinco piões de girar com os dedos, cada um com um formato de disco e uma cor. Giram em mesa lisa e servem pra brincar de quem gira mais tempo. Bom pra lembrancinha de aniversário. Fotos do projeto 3D da peça.",
@@ -17713,7 +17713,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 apitos",
     category: "kits",
     art: "box",
-    price: 16.9,
+    price: 26.9,
     short: "Apito de bolso pra festa e esporte.",
     description:
       "Quatro apitos de câmara redonda, sem bolinha, com argola pra cordão. Pra festa, torcida, brincadeira, treino e pra levar na trilha. Fotos do projeto 3D da peça.",
@@ -17725,7 +17725,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 6 dados grandes",
     category: "kits",
     art: "box",
-    price: 16.9,
+    price: 29.9,
     short: "Dados grandes, fáceis de ler.",
     description:
       "Seis dados de 22 mm, um de cada cor, com os pontos em baixo-relevo e cantos arredondados. Pra jogo de tabuleiro, general, aula de matemática e sorteio. Fotos do projeto 3D da peça.",
@@ -17737,7 +17737,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 8 peões para jogo de tabuleiro",
     category: "kits",
     art: "box",
-    price: 16.9,
+    price: 20.9,
     short: "Reponha os peões que sumiram.",
     description:
       "Oito peões em 8 cores diferentes pra repor os que sumiram do jogo de tabuleiro ou pra criar o seu próprio jogo. Fotos do projeto 3D da peça.",
@@ -17763,7 +17763,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 pazinhas medidoras de ração",
     category: "setup",
     art: "box",
-    price: 21.9,
+    price: 58.9,
     short: "A porção certa de ração todo dia.",
     description:
       "Duas pás-copo pra servir sempre a mesma porção de ração: uma de 240 ml (1 xícara) e uma de 120 ml (meia xícara), com a medida em relevo no cabo. Servem também pra areia, grãos e sabão em pó. Fotos do projeto 3D da peça.",
@@ -17775,7 +17775,7 @@ export const PRODUCTS: Product[] = [
     name: "Pazinha de ração com clipe fecha-saco",
     category: "setup",
     art: "box",
-    price: 16.9,
+    price: 32.9,
     short: "Fecha o saco e mede a ração.",
     description:
       "Pazinha de 60 ml (1/4 de xícara) com cabo comprido em forma de pinça: dobre a boca do saco de ração e deslize o cabo por cima pra fechar. A pá fica presa no próprio saco, sempre à mão. Fotos do projeto 3D da peça.",
@@ -17787,7 +17787,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 clipes de óculos para quebra-sol",
     category: "setup",
     art: "box",
-    price: 16.9,
+    price: 24.9,
     short: "Óculos de sol sempre à mão no carro.",
     description:
       "Dois clipes que prendem no quebra-sol do carro e seguram os óculos pela haste, na argola da frente. Os óculos de sol ficam à mão e fora do console, sem riscar a lente. Fotos do projeto 3D da peça.",
@@ -17825,7 +17825,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 8 clipes porta-etiqueta para cesto organizador",
     category: "setup",
     art: "box",
-    price: 19.9,
+    price: 52.9,
     short: "Saiba o que tem em cada cesto.",
     description:
       "Oito plaquinhas que penduram na borda do cesto, da caixa organizadora ou da prateleira de arame. Cole a sua etiqueta ou escreva com caneta permanente pra saber o que tem em cada cesto. Fotos do projeto 3D da peça.",
@@ -17837,7 +17837,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 clipes prende-saco de lixo",
     category: "setup",
     art: "box",
-    price: 16.9,
+    price: 23.9,
     short: "O saco de lixo não escorrega mais.",
     description:
       "Quatro presilhas que prendem o saco na borda da lixeira ou do cesto, pra ele não escorregar pra dentro quando enche. Encaixe por cima do saco dobrado. Fotos do projeto 3D da peça.",
@@ -17873,7 +17873,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 moedas de decisão",
     category: "kits",
     art: "box",
-    price: 16.9,
+    price: 19.9,
     short: "Na dúvida, deixe a moeda decidir.",
     description:
       "Quatro moedas de 3,8 cm pra decidir na sorte: SIM ou NÃO, CARA ou COROA, HOJE ou AMANHÃ e EU ou VOCÊ. Um lado vem em relevo de outra cor e o outro em baixo-relevo. Presente divertido pra casal e pra mesa do escritório. Fotos do projeto 3D da peça.",
@@ -17885,7 +17885,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 porta-recados de mesa",
     category: "setup",
     art: "box",
-    price: 16.9,
+    price: 30.9,
     short: "Foto e recado em pé na mesa.",
     description:
       "Quatro bases com fenda pra deixar em pé foto, cartão de visita, recado, cardápio pequeno, plaquinha de preço ou marcador de lugar. Uma redonda, uma coração, uma estrela e uma hexagonal. Fotos do projeto 3D da peça.",
@@ -17898,7 +17898,7 @@ export const PRODUCTS: Product[] = [
     name: "Organizador de temperos para gaveta compacto (6 potes)",
     category: "cozinha",
     art: "box",
-    price: 31.9,
+    price: 125.9,
     short: "Seis potes à vista, numa gaveta estreita.",
     description:
       "Organizador de temperos para gaveta com 2 fileiras em degrau: os potes ficam deitados e inclinados, com o rótulo virado pra cima, e o batente da frente segura cada pote no lugar. Versão compacta pra gaveta estreita, com 15 cm de largura. Fotos do projeto 3D da peça.",
@@ -17910,7 +17910,7 @@ export const PRODUCTS: Product[] = [
     name: "Organizador de temperos para gaveta 3 fileiras em escada",
     category: "cozinha",
     art: "box",
-    price: 54.9,
+    price: 316.9,
     short: "Quinze potes à vista, em escada.",
     description:
       "Organizador de temperos para gaveta com 3 fileiras em escada, 24 cm de largura. Os potes ficam deitados e inclinados, com o rótulo pra cima, e cada fileira de trás é mais alta que a da frente, então dá pra ler todos sem tirar nenhum. Fotos do projeto 3D da peça.",
@@ -17922,7 +17922,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 módulos de temperos para gaveta com encaixe",
     category: "cozinha",
     art: "box",
-    price: 44.9,
+    price: 192.9,
     short: "Monte do tamanho da sua gaveta.",
     description:
       "Dois módulos de organizador de temperos para gaveta, de 11,8 cm de largura cada, que se encaixam pela lateral (encaixe rabo de andorinha). Use juntos numa gaveta larga ou separados em duas gavetas. Pode comprar mais de um kit e emendar quantos módulos quiser. Fotos do projeto 3D da peça.",
@@ -17934,7 +17934,7 @@ export const PRODUCTS: Product[] = [
     name: "Organizador de temperos para gaveta para potes quadrados",
     category: "cozinha",
     art: "box",
-    price: 39.9,
+    price: 268.9,
     short: "Feito pros potes quadrados.",
     description:
       "Organizador de temperos para gaveta com 3 fileiras em escada, pensado pra potes quadrados: o fundo reto de cada degrau apoia o pote sem ele girar. 20 cm de largura. Fotos do projeto 3D da peça.",
@@ -17946,7 +17946,7 @@ export const PRODUCTS: Product[] = [
     name: "Organizador de sachês de tempero para gaveta",
     category: "cozinha",
     art: "box",
-    price: 31.9,
+    price: 135.9,
     short: "Os sachês em pé, separados por tipo.",
     description:
       "Caixa baixa de 21 x 11 cm com 4 divisões pra guardar sachês de tempero, caldos e molhos em pé, na gaveta ou no armário. Cada divisão é um tipo, e dá pra ver todos de cima. Fotos do projeto 3D da peça.",
@@ -17958,7 +17958,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-temperos de bancada 2 andares",
     category: "cozinha",
     art: "box",
-    price: 39.9,
+    price: 221.9,
     short: "Dois andares de temperos na bancada.",
     description:
       "Prateleira de bancada com 2 andares para potes de tempero em pé, com borda na frente de cada andar. Tem 23 cm de largura e 8 cm de fundo, cabe no canto da pia ou dentro do armário. Fotos do projeto 3D da peça.",
@@ -17970,7 +17970,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 divisórias ajustáveis para gaveta",
     category: "cozinha",
     art: "box",
-    price: 26.9,
+    price: 122.9,
     short: "A grade da gaveta do seu jeito.",
     description:
       "Quatro divisórias de 25 cm com rasgos a cada 5 cm, que se encaixam em cruz. Monte a grade do jeito que sua gaveta precisa: 2 x 2, 3 x 3, um corredor largo e outro estreito. Serve pra talheres, utensílios, meias e material de escritório. Fotos do projeto 3D da peça.",
@@ -17982,7 +17982,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 24 etiquetas de tampa para potes de tempero",
     category: "cozinha",
     art: "box",
-    price: 21.9,
+    price: 59.9,
     short: "O nome do tempero na tampa.",
     description:
       "Vinte e quatro etiquetas redondas de 4 cm com o nome do tempero em relevo branco, pra colar na tampa do pote e achar o tempero olhando a gaveta de cima. Vem com: sal, pimenta, orégano, páprica, cominho, canela, cúrcuma, alecrim, tomilho, louro, curry, açafrão, noz-moscada, cravo, gengibre, salsa, cebolinha, manjericão, chimichurri, lemon pepper, alho, cebola, coentro e ervas finas. Fotos do projeto 3D da peça.",
@@ -17994,7 +17994,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 placas de horta com nome personalizado",
     category: "personalizados",
     art: "box",
-    price: 31.9,
+    price: 53.9,
     short: "Os nomes que a sua horta tem.",
     description:
       "Dez placas de horta com uma folhinha e o nome que você escolher em relevo branco. Estaca de 12 cm com ponta pra espetar no vaso, na jardineira ou no canteiro. Fotos do projeto 3D da peça.",
@@ -18008,7 +18008,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 placas de horta ervas e chás",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 55.9,
     short: "A horta de chás identificada.",
     description:
       "Dez placas de horta em arco para ervas de chá: camomila, erva-cidreira, capim-santo, boldo, melissa, lavanda, sálvia, erva-doce, hortelã e gengibre, com o nome em relevo branco. Fotos do projeto 3D da peça.",
@@ -18020,7 +18020,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 placas de horta hortaliças",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 52.9,
     short: "O canteiro de hortaliças identificado.",
     description:
       "Dez placas de horta para hortaliças: alface, couve, rúcula, tomate, cenoura, beterraba, pimentão, espinafre, agrião e abobrinha, com o nome em relevo branco. Fotos do projeto 3D da peça.",
@@ -18032,7 +18032,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 placas de jardim flores",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 53.9,
     short: "O nome de cada flor do jardim.",
     description:
       "Dez placas de jardim com uma florzinha e o nome em relevo branco: rosa, margarida, girassol, orquídea, violeta, begônia, azaleia, hortênsia, tulipa e gérbera. Fotos do projeto 3D da peça.",
@@ -18044,7 +18044,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 20 placas de horta temperos e hortaliças",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 104.9,
     short: "A horta inteira identificada.",
     description:
       "Vinte placas de horta em duas cores: 10 verdes para temperos (manjericão, alecrim, hortelã, salsinha, cebolinha, coentro, tomilho, orégano, pimenta e louro) e 10 terracota para hortaliças (alface, couve, rúcula, tomate, cenoura, beterraba, pimentão, espinafre, agrião e abobrinha). Fotos do projeto 3D da peça.",
@@ -18056,7 +18056,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 placas de canteiro \"Horta da família\" com sobrenome",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 121.9,
     short: "A horta da família com o nome dela.",
     description:
       "Quatro placas grandes de 15 cm com duas estacas cada, pra canteiro e horta de quintal: uma com \"Horta da família\" e o sobrenome em letra cursiva, e três de seção, \"Temperos\", \"Hortaliças\" e \"Ervas\". Fotos do projeto 3D da peça.",
@@ -18082,7 +18082,7 @@ export const PRODUCTS: Product[] = [
     name: "Escultura nó de cinco voltas",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 47.9,
     short: "Um nó sem fim, em cinco voltas.",
     description:
       "Escultura de mesa de 11 cm em forma de nó tórico de cinco voltas: um tubo só, sem começo nem fim, que se entrelaça cinco vezes. Fica bonita na estante, na mesa do escritório e no rack. Fotos do projeto 3D da peça.",
@@ -18094,7 +18094,7 @@ export const PRODUCTS: Product[] = [
     name: "Escultura nó figura-oito",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 51.9,
     short: "O nó figura-oito em cima da mesa.",
     description:
       "Escultura de mesa de 11,7 cm em forma de nó figura-oito, o segundo nó mais simples da matemática depois do trifólio. Um tubo só, sem começo nem fim. Fotos do projeto 3D da peça.",
@@ -18106,7 +18106,7 @@ export const PRODUCTS: Product[] = [
     name: "Escultura nó trifólio grande 15 cm",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 73.9,
     short: "O nó trifólio, agora grande.",
     description:
       "A nossa escultura nó trifólio em tamanho grande, com 15 cm e tubo mais grosso. O trifólio é o nó mais simples da matemática: um tubo só, sem começo nem fim, que se entrelaça três vezes. Fotos do projeto 3D da peça.",
@@ -18118,7 +18118,7 @@ export const PRODUCTS: Product[] = [
     name: "Escultura nó celta de mesa",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 49.9,
     short: "O nó celta em pé na estante.",
     description:
       "Escultura de 13 cm em forma de nó entrelaçado de quatro laços, no estilo dos nós celtas, em pé numa base oval escura com encaixe. Fotos do projeto 3D da peça.",
@@ -18130,7 +18130,7 @@ export const PRODUCTS: Product[] = [
     name: "Escultura espiral de Fibonacci",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 72.9,
     short: "A proporção áurea em cima da mesa.",
     description:
       "Escultura de mesa de 15,5 cm com o retângulo áureo dividido nos quadrados da sequência de Fibonacci em relevo e a espiral áurea alta por cima, em outra cor. Presente pra quem gosta de matemática, arquitetura e design. Fotos do projeto 3D da peça.",
@@ -18154,7 +18154,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 6 enroladores de cabo com ícone",
     category: "setup",
     art: "box",
-    price: 21.9,
+    price: 38.9,
     short: "Cada cabo com o seu ícone.",
     description:
       "Seis enroladores de cabo e fone, cada um numa cor e com um ícone em relevo branco pra saber qual cabo está ali: raio (carregador), fone, notebook, celular, tomada e USB. Fotos do projeto 3D da peça.",
@@ -18180,7 +18180,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 enroladores para extensão elétrica",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 68.9,
     short: "A extensão enrolada e pendurada.",
     description:
       "Dois enroladores grandes em H de 16 cm pra extensão elétrica, mangueira fina e cabo de ferramenta. Tem furo nas pontas pra pendurar no prego ou no gancho da garagem. Fotos do projeto 3D da peça.",
@@ -18192,7 +18192,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 6 presilhas de cabo para borda da mesa",
     category: "setup",
     art: "box",
-    price: 19.9,
+    price: 37.9,
     short: "O cabo não cai mais atrás da mesa.",
     description:
       "Seis presilhas que encaixam na borda da mesa sem furar nem colar, com um gancho atrás pra prender o cabo do carregador e do fone. Servem em tampo de 15 a 18 mm de espessura. Fotos do projeto 3D da peça.",
@@ -18204,7 +18204,7 @@ export const PRODUCTS: Product[] = [
     name: "Organizador de carregador para cabeceira",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 59.9,
     short: "Celular, cabo e miudezas num lugar só.",
     description:
       "Base de 15 x 8 cm pra mesa de cabeceira: o celular fica em pé, encostado, carregando, com passagem pro cabo por baixo, e ao lado tem uma bandejinha pra chave, relógio, anel e óculos. Fotos do projeto 3D da peça.",
@@ -18216,7 +18216,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Ateliê\"",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 52.9,
     short: "O cantinho da criação.",
     description:
       "Placa decorativa de 22 cm com \"Ateliê\" em letra cursiva em relevo e moldura, em duas cores. Pra porta ou parede do ateliê de costura, artesanato e pintura, com uma tesoura em relevo. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -18228,7 +18228,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Cantinho Gamer\"",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 51.9,
     short: "O canto dos jogos com placa.",
     description:
       "Placa decorativa de 22 cm com \"Cantinho Gamer\" em letra cursiva em relevo e moldura, em duas cores. Pro quarto, o setup e a porta do cantinho dos jogos, com um controle em relevo. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -18240,7 +18240,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Closet\"",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 52.9,
     short: "A porta do closet sinalizada.",
     description:
       "Placa decorativa de 22 cm com \"Closet\" em letra cursiva em relevo e moldura, em duas cores. Pra porta do closet e do quarto de vestir, com um cabide em relevo. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -18252,7 +18252,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Brinquedoteca\"",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 52.9,
     short: "O cantinho de brincar sinalizado.",
     description:
       "Placa decorativa de 22 cm com \"Brinquedoteca\" em letra cursiva em relevo e moldura, em duas cores. Pra brinquedoteca de casa, de escola e de consultório, com três bloquinhos ABC em relevo. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -18264,7 +18264,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Sala de Estudos\"",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 51.9,
     short: "O lugar de estudar sinalizado.",
     description:
       "Placa decorativa de 22 cm com \"Sala de Estudos\" em letra cursiva em relevo e moldura, em duas cores. Pra porta do quarto de estudo, da biblioteca de casa e da sala de reforço, com um livro aberto em relevo. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -18276,7 +18276,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Cantinho do Pet\"",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 52.9,
     short: "O cantinho do pet sinalizado.",
     description:
       "Placa decorativa de 22 cm com \"Cantinho do Pet\" em letra cursiva em relevo e moldura, em duas cores. Pra parede da caminha, dos potes e das coisas do cachorro ou do gato, com uma patinha em relevo. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -18288,7 +18288,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Horta\"",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 52.9,
     short: "A horta de casa sinalizada.",
     description:
       "Placa decorativa de 22 cm com \"Horta\" em letra cursiva em relevo e moldura, em duas cores. Pro muro, a cerca ou a parede da horta de casa, com um regador em relevo. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -18300,7 +18300,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 cortadores floco de neve em tamanhos",
     category: "natal",
     art: "box",
-    price: 36.9,
+    price: 102.9,
     short: "A árvore de Natal de biscoito em flocos.",
     description:
       "Dez cortadores de floco de neve em tamanhos de 4 a 13 cm, de 1 em 1 cm. Corte um biscoito de cada e empilhe do maior pro menor, girando um pouco cada um, pra montar a árvore de Natal de biscoito. Também serve pra pasta americana. Fotos do projeto 3D da peça.",
@@ -18312,7 +18312,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 cortadores coração em tamanhos",
     category: "confeitaria",
     art: "box",
-    price: 36.9,
+    price: 52.9,
     short: "Dez corações, do mini ao grande.",
     description:
       "Dez cortadores de coração em tamanhos de 4 a 13 cm, de 1 em 1 cm. Pra torre de biscoito de Dia dos Namorados, aniversário e casamento, e pra cortar pasta americana em várias medidas. Fotos do projeto 3D da peça.",
@@ -18365,7 +18365,7 @@ export const PRODUCTS: Product[] = [
     name: "Escultura toro torcido",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 65.9,
     short: "Um anel que parece girar.",
     description:
       "Escultura de mesa de 13,4 cm em forma de anel com perfil de três lóbulos que gira ao longo da volta, criando um efeito de torção contínua. Fotos do projeto 3D da peça.",
@@ -19821,7 +19821,7 @@ export const PRODUCTS: Product[] = [
     name: "Organizador de temperos para gaveta (12 potes)",
     category: "cozinha",
     art: "box",
-    price: 44.9,
+    price: 256.9,
     short: "Doze potes à vista numa gaveta média.",
     description:
       "Organizador de temperos para gaveta com 3 fileiras em escada e 19 cm de largura. Os potes ficam deitados e inclinados, com o rótulo pra cima, e o batente da frente segura cada um no lugar. Fotos do projeto 3D da peça.",
@@ -19833,7 +19833,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 2 organizadores de temperos para gaveta (30 potes)",
     category: "cozinha",
     art: "box",
-    price: 111.9,
+    price: 615.9,
     short: "Trinta potes organizados em dois módulos.",
     description:
       "Dois organizadores de temperos de 3 fileiras em escada, 24 cm de largura cada, lado a lado na gaveta: cabem 30 potes deitados com o rótulo pra cima. Pra quem tem coleção grande de temperos. Fotos do projeto 3D da peça.",
@@ -19845,7 +19845,7 @@ export const PRODUCTS: Product[] = [
     name: "Organizador de temperos para gaveta para potes grandes",
     category: "cozinha",
     art: "box",
-    price: 44.9,
+    price: 205.9,
     short: "Pros potes de tempero grandes.",
     description:
       "Organizador de temperos para gaveta com 2 fileiras em degrau, feito pros potes redondos maiores, de até 6 cm de diâmetro, como os de vidro de 250 ml. Os potes ficam deitados e inclinados, com o rótulo pra cima. Fotos do projeto 3D da peça.",
@@ -19857,7 +19857,7 @@ export const PRODUCTS: Product[] = [
     name: "Prateleira de temperos de parede 3 andares",
     category: "cozinha",
     art: "box",
-    price: 54.9,
+    price: 292.9,
     short: "Três andares de temperos na parede.",
     description:
       "Prateleira de parede com 3 andares para potes de tempero em pé, com grade na frente de cada andar pra nenhum pote cair. 20 cm de largura e 24 cm de altura, com 2 furos atrás pra parafusar na parede ou dentro da porta do armário. Fotos do projeto 3D da peça.",
@@ -19869,7 +19869,7 @@ export const PRODUCTS: Product[] = [
     name: "Organizador de temperos para gaveta para potes altos",
     category: "cozinha",
     art: "box",
-    price: 39.9,
+    price: 203.9,
     short: "Pros potes de tempero compridos.",
     description:
       "Organizador de temperos para gaveta com 2 fileiras em degrau, feito pros potes compridos e finos (de até 10 cm de comprimento). Os potes ficam deitados e inclinados, com o rótulo pra cima. 20 cm de largura. Fotos do projeto 3D da peça.",
@@ -19881,7 +19881,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Aqui mora uma família feliz\"",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 52.9,
     short: "A família feliz na porta de casa.",
     description:
       "Placa de 22 cm com \"Aqui mora uma família feliz\" em letra cursiva e uma casinha em relevo. Pra porta de entrada, a sala e o corredor. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -19893,7 +19893,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa \"Aqui mora o amor\" com sobrenome",
     category: "personalizados",
     art: "box",
-    price: 31.9,
+    price: 53.9,
     short: "O amor da casa, com o nome da família.",
     description:
       "A nossa placa \"Aqui mora o amor\" com o sobrenome da família embaixo e um coração em relevo. Presente de casa nova e de casamento. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -19907,7 +19907,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Deus é bom o tempo todo\"",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 52.9,
     short: "Deus é bom, o tempo todo.",
     description:
       "Placa de 22 cm com \"Deus é bom o tempo todo\" em letra cursiva e um raio de sol em relevo. Pra sala, o quarto e a igreja. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -19919,7 +19919,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Foi Deus\"",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 52.9,
     short: "Foi Deus, na parede.",
     description:
       "Placa de 22 cm com \"Foi Deus\" em letra cursiva e uma pomba em relevo. Pra lembrar de cada vitória: na sala, no escritório e na loja. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -19931,7 +19931,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Ebenézer\"",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 52.9,
     short: "Até aqui nos ajudou o Senhor.",
     description:
       "Placa de 22 cm com \"Ebenézer\" em letra cursiva e \"Até aqui nos ajudou o Senhor\" (1 Samuel 7:12) embaixo, com uma cruz em relevo. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -19943,7 +19943,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Eu e minha casa serviremos ao Senhor\"",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 52.9,
     short: "O versículo da família na porta.",
     description:
       "Placa de 22 cm com o versículo de Josué 24:15, \"Eu e minha casa serviremos ao Senhor\", em letra cursiva e uma casinha em relevo. Pra porta de entrada. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -19955,7 +19955,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Tudo posso naquele que me fortalece\"",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 52.9,
     short: "O versículo da força, na parede.",
     description:
       "Placa de 22 cm com Filipenses 4:13, \"Tudo posso naquele que me fortalece\", em letra cursiva e uma cruz em relevo. Pra quarto, escritório e academia. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -19967,7 +19967,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Seja luz\"",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 52.9,
     short: "Um lembrete de luz.",
     description:
       "Placa de 22 cm com \"Seja luz\" em letra cursiva e um sol em relevo. Pra quarto, sala e consultório. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -19979,7 +19979,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Deus no comando\"",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 53.9,
     short: "Quem está no leme.",
     description:
       "Placa de 22 cm com \"Deus no comando\" em letra cursiva e um leme de barco em relevo. Pra sala, escritório e loja. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -19991,7 +19991,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Casa cheia, coração feliz\"",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 52.9,
     short: "Pra casa que vive cheia.",
     description:
       "Placa de 22 cm com \"Casa cheia, coração feliz\" em letra cursiva e um coração em relevo. Pra cozinha, sala de jantar e área gourmet. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -20003,7 +20003,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Aqui é lugar de paz\"",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 52.9,
     short: "Paz logo na porta.",
     description:
       "Placa de 22 cm com \"Aqui é lugar de paz\" em letra cursiva e uma pomba em relevo. Pra porta de casa, quarto e consultório. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -20015,7 +20015,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa \"Bem-vindo ao nosso cantinho\"",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 52.9,
     short: "A recepção da casa.",
     description:
       "Placa de 22 cm com \"Bem-vindo ao nosso cantinho\" em letra cursiva e uma casinha em relevo. Pra porta de entrada de casa e de apartamento. Dois furos escareados pra parafusar ou pendurar com cordão. Fotos do projeto 3D da peça.",
@@ -20135,7 +20135,7 @@ export const PRODUCTS: Product[] = [
     name: "Estrela de Belém com nome da família",
     category: "natal",
     art: "box",
-    price: 49.9,
+    price: 61.9,
     short: "A estrela de Natal da família.",
     description:
       "Estrela de Belém de 18 cm em pé numa base com \"Família\" e o sobrenome em letra cursiva na frente. Presente de Natal pra família, pros pais e pros avós. Fotos do projeto 3D da peça.",
@@ -20149,7 +20149,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta de quarto dinossauro com nome",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 62.9,
     short: "O quarto do pequeno paleontólogo.",
     description:
       "Placa de 18 cm pra porta do quarto da criança, com o nome em letra cursiva e um dinossauro e pegadas em relevo. Dois furos pra pendurar com cordão ou prender com parafuso. Fotos do projeto 3D da peça.",
@@ -20163,7 +20163,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta de quarto astronauta com nome",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 60.9,
     short: "O quarto do pequeno astronauta.",
     description:
       "Placa de 18 cm pra porta do quarto da criança, com o nome em letra cursiva e um foguete, um planeta e estrelas em relevo. Dois furos pra pendurar com cordão ou prender com parafuso. Fotos do projeto 3D da peça.",
@@ -20177,7 +20177,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta de quarto unicórnio com nome",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 60.9,
     short: "O quarto do unicórnio.",
     description:
       "Placa de 18 cm pra porta do quarto da criança, com o nome em letra cursiva e um unicórnio e estrelinhas em relevo. Dois furos pra pendurar com cordão ou prender com parafuso. Fotos do projeto 3D da peça.",
@@ -20191,7 +20191,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta de quarto bailarina com nome",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 60.9,
     short: "O quarto da pequena bailarina.",
     description:
       "Placa de 18 cm pra porta do quarto da criança, com o nome em letra cursiva e uma bailarina e estrelinhas em relevo. Dois furos pra pendurar com cordão ou prender com parafuso. Fotos do projeto 3D da peça.",
@@ -20205,7 +20205,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta de quarto fundo do mar com nome",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 61.9,
     short: "O quarto do fundo do mar.",
     description:
       "Placa de 18 cm pra porta do quarto da criança, com o nome em letra cursiva e uma baleia, um peixinho e bolhas em relevo. Dois furos pra pendurar com cordão ou prender com parafuso. Fotos do projeto 3D da peça.",
@@ -20219,7 +20219,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 placas de horta temperos de cozinha",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 53.9,
     short: "Os temperos da cozinha identificados.",
     description:
       "Dez placas de horta com o nome em relevo branco: manjericão, alecrim, hortelã, salsinha, cebolinha, coentro, tomilho, orégano, louro e sálvia, cada uma com uma folhinha. Estaca de 12 cm com ponta pra espetar no vaso, na jardineira ou no canteiro. Fotos do projeto 3D da peça.",
@@ -20231,7 +20231,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 placas de pomar frutíferas",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 53.9,
     short: "O pomar de casa identificado.",
     description:
       "Dez placas de horta com o nome em relevo branco: limão, laranja, morango, maracujá, acerola, goiaba, pitanga, amora, jabuticaba e mexerica. Estaca de 12 cm com ponta pra espetar no vaso, na jardineira ou no canteiro. Fotos do projeto 3D da peça.",
@@ -20243,7 +20243,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 placas de horta pimentas",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 53.9,
     short: "Cada pimenta no seu vaso.",
     description:
       "Dez placas de horta com o nome em relevo branco: malagueta, dedo-de-moça, biquinho, cumari, jalapeño, habanero, cambuci, bode, calabresa e de-cheiro, cada uma com uma pimentinha. Estaca de 12 cm com ponta pra espetar no vaso, na jardineira ou no canteiro. Fotos do projeto 3D da peça.",
@@ -20318,7 +20318,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Miguel\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 48.9,
     short: "A placa do quarto do(a) Miguel.",
     description:
       "Placa com o nome \"Miguel\" em letra cursiva, uma estrela de cada lado, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20330,7 +20330,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Ravi\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 42.9,
     short: "A placa do quarto do(a) Ravi.",
     description:
       "Placa com o nome \"Ravi\" em letra cursiva, um foguete de um lado e uma estrela do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20342,7 +20342,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Gael\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 42.9,
     short: "A placa do quarto do(a) Gael.",
     description:
       "Placa com o nome \"Gael\" em letra cursiva, uma nuvem de um lado e uma estrela do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20354,7 +20354,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Theo\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 42.9,
     short: "A placa do quarto do(a) Theo.",
     description:
       "Placa com o nome \"Theo\" em letra cursiva, uma coroa de um lado e uma estrela do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20366,7 +20366,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Heitor\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 45.9,
     short: "A placa do quarto do(a) Heitor.",
     description:
       "Placa com o nome \"Heitor\" em letra cursiva, uma estrela de cada lado, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20378,7 +20378,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Arthur\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 48.9,
     short: "A placa do quarto do(a) Arthur.",
     description:
       "Placa com o nome \"Arthur\" em letra cursiva, um foguete de um lado e uma estrela do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20390,7 +20390,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Noah\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 43.9,
     short: "A placa do quarto do(a) Noah.",
     description:
       "Placa com o nome \"Noah\" em letra cursiva, uma nuvem de um lado e uma estrela do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20402,7 +20402,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Davi\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 42.9,
     short: "A placa do quarto do(a) Davi.",
     description:
       "Placa com o nome \"Davi\" em letra cursiva, uma coroa de um lado e uma estrela do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20414,7 +20414,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Bernardo\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 50.9,
     short: "A placa do quarto do(a) Bernardo.",
     description:
       "Placa com o nome \"Bernardo\" em letra cursiva, uma estrela de cada lado, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20426,7 +20426,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Samuel\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 50.9,
     short: "A placa do quarto do(a) Samuel.",
     description:
       "Placa com o nome \"Samuel\" em letra cursiva, um foguete de um lado e uma estrela do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20438,7 +20438,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Gabriel\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 50.9,
     short: "A placa do quarto do(a) Gabriel.",
     description:
       "Placa com o nome \"Gabriel\" em letra cursiva, uma nuvem de um lado e uma estrela do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20450,7 +20450,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Enzo\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 42.9,
     short: "A placa do quarto do(a) Enzo.",
     description:
       "Placa com o nome \"Enzo\" em letra cursiva, uma coroa de um lado e uma estrela do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20462,7 +20462,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Helena\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 49.9,
     short: "A placa do quarto do(a) Helena.",
     description:
       "Placa com o nome \"Helena\" em letra cursiva, um coração de cada lado, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20474,7 +20474,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Cecília\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 49.9,
     short: "A placa do quarto do(a) Cecília.",
     description:
       "Placa com o nome \"Cecília\" em letra cursiva, um laço de um lado e um coração do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20486,7 +20486,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Maitê\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 45.9,
     short: "A placa do quarto do(a) Maitê.",
     description:
       "Placa com o nome \"Maitê\" em letra cursiva, uma estrela de um lado e um coração do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20498,7 +20498,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Alice\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 43.9,
     short: "A placa do quarto do(a) Alice.",
     description:
       "Placa com o nome \"Alice\" em letra cursiva, uma coroa de um lado e um coração do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20510,7 +20510,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Laura\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 46.9,
     short: "A placa do quarto do(a) Laura.",
     description:
       "Placa com o nome \"Laura\" em letra cursiva, um coração de cada lado, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20522,7 +20522,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Liz\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 42.9,
     short: "A placa do quarto do(a) Liz.",
     description:
       "Placa com o nome \"Liz\" em letra cursiva, um laço de um lado e um coração do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20534,7 +20534,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Maria Alice\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 51.9,
     short: "A placa do quarto do(a) Maria Alice.",
     description:
       "Placa com o nome \"Maria Alice\" em letra cursiva, uma estrela de um lado e um coração do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20546,7 +20546,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Valentina\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 50.9,
     short: "A placa do quarto do(a) Valentina.",
     description:
       "Placa com o nome \"Valentina\" em letra cursiva, uma coroa de um lado e um coração do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20558,7 +20558,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Aurora\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 50.9,
     short: "A placa do quarto do(a) Aurora.",
     description:
       "Placa com o nome \"Aurora\" em letra cursiva, um coração de cada lado, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20570,7 +20570,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Antonella\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 50.9,
     short: "A placa do quarto do(a) Antonella.",
     description:
       "Placa com o nome \"Antonella\" em letra cursiva, um laço de um lado e um coração do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20582,7 +20582,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Maria Clara\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 51.9,
     short: "A placa do quarto do(a) Maria Clara.",
     description:
       "Placa com o nome \"Maria Clara\" em letra cursiva, uma estrela de um lado e um coração do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20594,7 +20594,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa decorativa com nome \"Bia\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 42.9,
     short: "A placa do quarto do(a) Bia.",
     description:
       "Placa com o nome \"Bia\" em letra cursiva, uma coroa de um lado e um coração do outro, tudo em relevo branco com moldura. Pra porta do quarto, cima do berço, parede do cantinho da criança e presente de chá de bebê. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20606,7 +20606,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do cachorro \"Belinha\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 50.9,
     short: "O cantinho do(a) Belinha.",
     description:
       "Placa com o nome \"Belinha\" em letra cursiva dourada, uma patinha e um ossinho nas pontas e moldura em relevo, sobre fundo grafite. Pra casinha, canil, portão ou cantinho do cachorro. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20618,7 +20618,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do cachorro \"Mel\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 42.9,
     short: "O cantinho do(a) Mel.",
     description:
       "Placa com o nome \"Mel\" em letra cursiva dourada, uma patinha e um ossinho nas pontas e moldura em relevo, sobre fundo grafite. Pra casinha, canil, portão ou cantinho do cachorro. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20630,7 +20630,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do cachorro \"Luna\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 43.9,
     short: "O cantinho do(a) Luna.",
     description:
       "Placa com o nome \"Luna\" em letra cursiva dourada, uma patinha e um ossinho nas pontas e moldura em relevo, sobre fundo grafite. Pra casinha, canil, portão ou cantinho do cachorro. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20642,7 +20642,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do cachorro \"Bob\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 42.9,
     short: "O cantinho do(a) Bob.",
     description:
       "Placa com o nome \"Bob\" em letra cursiva dourada, uma patinha e um ossinho nas pontas e moldura em relevo, sobre fundo grafite. Pra casinha, canil, portão ou cantinho do cachorro. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20654,7 +20654,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do cachorro \"Nina\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 42.9,
     short: "O cantinho do(a) Nina.",
     description:
       "Placa com o nome \"Nina\" em letra cursiva dourada, uma patinha e um ossinho nas pontas e moldura em relevo, sobre fundo grafite. Pra casinha, canil, portão ou cantinho do cachorro. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20666,7 +20666,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do cachorro \"Fred\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 42.9,
     short: "O cantinho do(a) Fred.",
     description:
       "Placa com o nome \"Fred\" em letra cursiva dourada, uma patinha e um ossinho nas pontas e moldura em relevo, sobre fundo grafite. Pra casinha, canil, portão ou cantinho do cachorro. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20678,7 +20678,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do cachorro \"Pipoca\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 48.9,
     short: "O cantinho do(a) Pipoca.",
     description:
       "Placa com o nome \"Pipoca\" em letra cursiva dourada, uma patinha e um ossinho nas pontas e moldura em relevo, sobre fundo grafite. Pra casinha, canil, portão ou cantinho do cachorro. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20690,7 +20690,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do cachorro \"Max\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 42.9,
     short: "O cantinho do(a) Max.",
     description:
       "Placa com o nome \"Max\" em letra cursiva dourada, uma patinha e um ossinho nas pontas e moldura em relevo, sobre fundo grafite. Pra casinha, canil, portão ou cantinho do cachorro. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20702,7 +20702,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do cachorro \"Amora\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 48.9,
     short: "O cantinho do(a) Amora.",
     description:
       "Placa com o nome \"Amora\" em letra cursiva dourada, uma patinha e um ossinho nas pontas e moldura em relevo, sobre fundo grafite. Pra casinha, canil, portão ou cantinho do cachorro. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20714,7 +20714,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do cachorro \"Paçoca\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 48.9,
     short: "O cantinho do(a) Paçoca.",
     description:
       "Placa com o nome \"Paçoca\" em letra cursiva dourada, uma patinha e um ossinho nas pontas e moldura em relevo, sobre fundo grafite. Pra casinha, canil, portão ou cantinho do cachorro. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20726,7 +20726,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do gato \"Mia\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 42.9,
     short: "O cantinho do(a) Mia.",
     description:
       "Placa com o nome \"Mia\" em letra cursiva dourada, uma patinha e uma carinha de gato nas pontas e moldura em relevo, sobre fundo grafite. Pro cantinho do gato, perto da caminha ou do arranhador. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20738,7 +20738,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do gato \"Pretinha\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 50.9,
     short: "O cantinho do(a) Pretinha.",
     description:
       "Placa com o nome \"Pretinha\" em letra cursiva dourada, uma patinha e uma carinha de gato nas pontas e moldura em relevo, sobre fundo grafite. Pro cantinho do gato, perto da caminha ou do arranhador. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20750,7 +20750,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do gato \"Cookie\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 48.9,
     short: "O cantinho do(a) Cookie.",
     description:
       "Placa com o nome \"Cookie\" em letra cursiva dourada, uma patinha e uma carinha de gato nas pontas e moldura em relevo, sobre fundo grafite. Pro cantinho do gato, perto da caminha ou do arranhador. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20762,7 +20762,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do gato \"Chico\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 45.9,
     short: "O cantinho do(a) Chico.",
     description:
       "Placa com o nome \"Chico\" em letra cursiva dourada, uma patinha e uma carinha de gato nas pontas e moldura em relevo, sobre fundo grafite. Pro cantinho do gato, perto da caminha ou do arranhador. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20774,7 +20774,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do gato \"Lili\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 42.9,
     short: "O cantinho do(a) Lili.",
     description:
       "Placa com o nome \"Lili\" em letra cursiva dourada, uma patinha e uma carinha de gato nas pontas e moldura em relevo, sobre fundo grafite. Pro cantinho do gato, perto da caminha ou do arranhador. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20786,7 +20786,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa com nome do gato \"Bolinha\"",
     category: "personalizados",
     art: "box",
-    price: 33.9,
+    price: 50.9,
     short: "O cantinho do(a) Bolinha.",
     description:
       "Placa com o nome \"Bolinha\" em letra cursiva dourada, uma patinha e uma carinha de gato nas pontas e moldura em relevo, sobre fundo grafite. Pro cantinho do gato, perto da caminha ou do arranhador. Dois furos escareados pra parafusar ou pendurar com cordão. Quer com outro nome? Depois da compra, mande pelo chat o nome que quiser (até 10 letras) e fazemos a placa com ele, no mesmo preço. Fotos do projeto 3D da peça.",
@@ -20871,7 +20871,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-controle remoto canelado 2 divisórias",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 59.9,
     short: "Os controles sempre no lugar, em 2 divisórias.",
     description:
       "Organizador canelado de mesa com 2 divisórias pra deixar os controles da TV, do ar e do som sempre no mesmo lugar, em pé e à mão. O canelado por fora dá o acabamento de loja de decoração e combina com rack, mesa de cabeceira e aparador. Fotos do projeto 3D da peça.",
@@ -20883,7 +20883,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-controle remoto canelado 3 divisórias",
     category: "setup",
     art: "box",
-    price: 56.9,
+    price: 89.9,
     short: "Os controles sempre no lugar, em 3 divisórias.",
     description:
       "Organizador canelado de mesa com 3 divisórias pra deixar os controles da TV, do ar e do som sempre no mesmo lugar, em pé e à mão. O canelado por fora dá o acabamento de loja de decoração e combina com rack, mesa de cabeceira e aparador. Fotos do projeto 3D da peça.",
@@ -20895,7 +20895,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-controle remoto canelado 4 divisórias",
     category: "setup",
     art: "box",
-    price: 71.9,
+    price: 110.9,
     short: "Os controles sempre no lugar, em 4 divisórias.",
     description:
       "Organizador canelado de mesa com 4 divisórias pra deixar os controles da TV, do ar e do som sempre no mesmo lugar, em pé e à mão. O canelado por fora dá o acabamento de loja de decoração e combina com rack, mesa de cabeceira e aparador. Fotos do projeto 3D da peça.",
@@ -20907,7 +20907,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-controle canelado com apoio de celular",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 116.9,
     short: "Controles e celular no mesmo lugar.",
     description:
       "Organizador canelado com 3 divisórias pros controles e uma fenda pro celular ficar em pé ao lado, carregando ou de tela pra você. Fica no rack, na cabeceira ou no braço do sofá e acaba com a caça ao controle. Fotos do projeto 3D da peça.",
@@ -20919,7 +20919,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de parede para 6 alicates",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 55.9,
     short: "6 alicates pendurados e à vista.",
     description:
       "Prateleira de parede com 6 fendas em U: o alicate encaixa com o cabo pra baixo e a cabeça apoiada em cima, sempre à vista e fácil de pegar. Pra oficina, garagem, bancada de eletricista ou armário de ferramentas. Fotos do projeto 3D da peça.",
@@ -20931,7 +20931,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de alicates de bancada",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 101.9,
     short: "6 alicates em pé na bancada.",
     description:
       "Base de bancada com 2 pentes de 6 fendas: o alicate fica em pé, de cabo pra baixo e cabeça pra cima, organizado do menor pro maior. Não precisa furar parede. Fotos do projeto 3D da peça.",
@@ -20943,7 +20943,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit suporte de alicates + 8 chaves de fenda",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 99.9,
     short: "Alicates e chaves de fenda organizados na parede.",
     description:
       "Duas prateleiras de parede que organizam a oficina inteira: uma com 6 fendas pra alicates e outra com 8 furos pra chaves de fenda e Phillips (a haste passa pela fenda da frente e o cabo fica apoiado em cima). Fotos do projeto 3D da peça.",
@@ -20955,7 +20955,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de parede para martelo e trena",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 53.9,
     short: "Martelo e trena sempre no lugar.",
     description:
       "Suporte de parede com garfo pro martelo (o cabo passa pelo vão e a cabeça fica apoiada) e bandeja com aba pra trena. As duas ferramentas que mais somem da oficina, no mesmo lugar. Fotos do projeto 3D da peça.",
@@ -20967,7 +20967,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-fita isolante de parede (3 rolos)",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 47.9,
     short: "3 rolos de fita isolante sempre à mão.",
     description:
       "Placa de parede com 3 pinos de 2,7 cm e batente na ponta: cada rolo de fita isolante (ou fita crepe pequena) fica no seu pino, à mão e sem rolar pela bancada. Pra eletricista, oficina e garagem. Fotos do projeto 3D da peça.",
@@ -20979,7 +20979,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 3 vasos espiral P, M e G",
     category: "setup",
     art: "box",
-    price: 81.9,
+    price: 126.9,
     short: "P, M e G em espiral, pra estante ou janela.",
     description:
       "Três vasos de lóbulos que giram em espiral enquanto sobem, nos tamanhos P (7 cm), M (10 cm) e G (13 cm). Pra suculenta, cacto, planta pequena ou flor artificial, em estante, mesa ou janela. Com furo de drenagem no fundo. Escolha as cores pelo chat (pode ser tudo igual). Fotos do projeto 3D da peça.",
@@ -20991,7 +20991,7 @@ export const PRODUCTS: Product[] = [
     name: "Vaso espiral grande 25 cm",
     category: "setup",
     art: "box",
-    price: 101.9,
+    price: 168.9,
     short: "25 cm de espiral pra sala.",
     description:
       "Vaso de 25 cm de altura com lóbulos que giram em espiral do pé à boca. Pra espada-de-são-jorge, zamioculca, costela-de-adão jovem, arranjo seco ou só de escultura no aparador. Com furo de drenagem. Fotos do projeto 3D da peça.",
@@ -21003,7 +21003,7 @@ export const PRODUCTS: Product[] = [
     name: "Vaso espiral com pratinho",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 78.9,
     short: "Espiral com pratinho, pra planta de verdade.",
     description:
       "Vaso espiral de 12 cm com pratinho no mesmo desenho, pra planta natural sem molhar o móvel. Furo de drenagem no fundo e o pratinho segura a água. Fotos do projeto 3D da peça.",
@@ -21015,7 +21015,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 4 mini vasinhos 6 cm",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 65.9,
     short: "Quatro texturas pra suas mudinhas.",
     description:
       "Quatro vasinhos de 6 cm, cada um com uma textura (espiral, canelado, hexagonal e ondulado). Pra mudinha de suculenta e cacto, lembrancinha de chá ou mesa de escritório. Com furo de drenagem. Fotos do projeto 3D da peça.",
@@ -21027,7 +21027,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 5 vasos 10 cm",
     category: "setup",
     art: "box",
-    price: 91.9,
+    price: 192.9,
     short: "Cinco desenhos pra uma prateleira de suculentas.",
     description:
       "Cinco vasos de 10 cm com desenhos diferentes (espiral, canelado, facetado, ondulado e listrado). Monta uma prateleira inteira de suculentas e cactos, ou divide entre presentes. Com furo de drenagem. Escolha as cores pelo chat. Fotos do projeto 3D da peça.",
@@ -21282,7 +21282,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa \"Cuidado com o cão\" com o nome do pet",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 53.9,
     short: "O aviso, com o nome dele.",
     description:
       "Placa de 22 cm com \"Cuidado com o cão\", o nome do seu cachorro em letra cursiva e um cachorrinho em relevo preto. Dois furos escareados pra parafusar no portão ou no muro. Fotos do projeto 3D da peça.",
@@ -21296,7 +21296,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa \"Cuidado com o gato\" com o nome do pet",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 54.9,
     short: "Quem manda aqui é ele.",
     description:
       "Placa de 22 cm com \"Cuidado com o gato\", o nome do seu gato em letra cursiva e um gatinho em relevo. Pra porta de casa, a área de serviço ou o quarto do bichano. Fotos do projeto 3D da peça.",
@@ -21324,7 +21324,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa \"Lavanderia\" com varal decorativo",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 52.9,
     short: "A área de serviço com charme.",
     description:
       "Placa de 22 cm com \"Lavanderia\" em letra cursiva e um varalzinho em relevo com camiseta, meia e vestido presos por prendedores, mais as bolhas de sabão. Pra porta da área de serviço. Fotos do projeto 3D da peça.",
@@ -21336,7 +21336,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de porta \"Silêncio, bebê dormindo\"",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 60.9,
     short: "Pra visita não acordar o bebê.",
     description:
       "Placa de 18 cm pra porta do quarto do bebê com \"Silêncio\" em letra cursiva, \"bebê dormindo\", lua e estrelinhas em relevo branco. Dois furos pra pendurar com fita ou cordão na maçaneta ou no prego. Fotos do projeto 3D da peça.",
@@ -21348,7 +21348,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de maçaneta \"Em reunião / Pode entrar\"",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 74.9,
     short: "Home office com aviso na porta.",
     description:
       "Placa de pendurar na maçaneta com duas faces: \"Em reunião\" de um lado e \"Pode entrar\" do outro. Vira conforme a sua agenda e a família sabe a hora de não bater na porta. 22 cm de altura, furo pra maçanetas de até 3,8 cm. Fotos do projeto 3D da peça.",
@@ -21360,7 +21360,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-detergente, esponja e escova de pia",
     category: "cozinha",
     art: "box",
-    price: 44.9,
+    price: 71.9,
     short: "A pia organizada em três lugares.",
     description:
       "Organizador de pia de 19,6 cm com três lugares: o detergente (frasco de até 7 cm de diâmetro), a esponja numa grade que deixa a água escorrer e a escova de lavar louça em pé. Bandeja com ranhuras de dreno. Fotos do projeto 3D da peça.",
@@ -21372,7 +21372,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-papel toalha de mesa",
     category: "cozinha",
     art: "box",
-    price: 54.9,
+    price: 98.9,
     short: "O rolo em pé na bancada.",
     description:
       "Suporte de papel toalha de bancada com base de 15 cm e haste de 22 cm que encaixa na base. Serve nos rolos comuns de cozinha; o pegador no alto ajuda a levar o rolo pra mesa. Fotos do projeto 3D da peça.",
@@ -21398,7 +21398,7 @@ export const PRODUCTS: Product[] = [
     name: "Expositor de pulseiras",
     category: "setup",
     art: "box",
-    price: 49.9,
+    price: 61.9,
     short: "As pulseiras à vista.",
     description:
       "Expositor de pulseiras em T, com barra de 21 cm a 17 cm de altura. Pra organizar as pulseiras e relógios na penteadeira ou expor bijuterias na loja e na feira. Fotos do projeto 3D da peça.",
@@ -21410,7 +21410,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-cartões de memória SD e microSD (24)",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 54.9,
     short: "Nenhum cartão perdido.",
     description:
       "Bloco organizador com 12 fendas pra cartão SD e 12 pra microSD, com os nomes em relevo. Pra fotógrafo, videomaker e quem mexe com câmera, drone e impressora 3D. Fotos do projeto 3D da peça.",
@@ -21422,7 +21422,7 @@ export const PRODUCTS: Product[] = [
     name: "Organizador de chinelos de parede (4 pares)",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 98.9,
     short: "Os chinelos fora do chão.",
     description:
       "Quatro suportes de parede pra chinelos e sandálias: cada um segura um par em pé, apoiado numa prateleira inclinada com aba. Atrás da porta, na lavanderia ou na entrada da casa. Fotos do projeto 3D da peça.",
@@ -21434,7 +21434,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de tablet para receitas",
     category: "cozinha",
     art: "box",
-    price: 49.9,
+    price: 76.9,
     short: "A receita na altura do olho.",
     description:
       "Suporte de bancada que deixa o tablet ou o livro de receitas inclinado e de pé enquanto você cozinha. Aba frontal de 17 cm com batente, pra tablets e livros de até 2 cm de espessura. Fotos do projeto 3D da peça.",
@@ -21458,7 +21458,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 marcadores de sementeira com data",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 49.9,
     short: "Saiba quando plantou cada muda.",
     description:
       "Dez marcadores pra sementeira e muda com o nome da hortaliça e um espaço \"Plantio ___/___\" pra anotar a data com caneta permanente: tomate, alface, cenoura, rúcula, pimentão, abobrinha, couve, beterraba, salsinha e cebolinha. Fotos do projeto 3D da peça.",
@@ -21765,7 +21765,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Veterinária com nome e CRMV",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 52.9,
     short: "Seu nome e CRMV na mesa.",
     description:
       "Prisma de mesa de 20 cm com uma patinha, o nome em letra cursiva e a especialidade com o número do CRMV, tudo em relevo de outra cor na face inclinada. Pra consultório, escritório e recepção. Fotos do projeto 3D da peça.",
@@ -21779,7 +21779,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Farmácia com nome e CRF",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 52.9,
     short: "Seu nome e CRF na mesa.",
     description:
       "Prisma de mesa de 20 cm com uma cápsula, o nome em letra cursiva e a especialidade com o número do CRF, tudo em relevo de outra cor na face inclinada. Pra consultório, escritório e recepção. Fotos do projeto 3D da peça.",
@@ -21793,7 +21793,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Educação Física com nome e CREF",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 52.9,
     short: "Seu nome e CREF na mesa.",
     description:
       "Prisma de mesa de 20 cm com um cronômetro, o nome em letra cursiva e a especialidade com o número do CREF, tudo em relevo de outra cor na face inclinada. Pra consultório, escritório e recepção. Fotos do projeto 3D da peça.",
@@ -21807,7 +21807,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Fonoaudiologia com nome e CRFa",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 52.9,
     short: "Seu nome e CRFa na mesa.",
     description:
       "Prisma de mesa de 20 cm com um balão de fala com ondas de som, o nome em letra cursiva e a especialidade com o número do CRFa, tudo em relevo de outra cor na face inclinada. Pra consultório, escritório e recepção. Fotos do projeto 3D da peça.",
@@ -21821,7 +21821,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Biomedicina com nome e CRBM",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 52.9,
     short: "Seu nome e CRBM na mesa.",
     description:
       "Prisma de mesa de 20 cm com um frasco de laboratório, o nome em letra cursiva e a especialidade com o número do CRBM, tudo em relevo de outra cor na face inclinada. Pra consultório, escritório e recepção. Fotos do projeto 3D da peça.",
@@ -21835,7 +21835,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Serviço Social com nome e CRESS",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 52.9,
     short: "Seu nome e CRESS na mesa.",
     description:
       "Prisma de mesa de 20 cm com duas pessoas e um coração, o nome em letra cursiva e a especialidade com o número do CRESS, tudo em relevo de outra cor na face inclinada. Pra consultório, escritório e recepção. Fotos do projeto 3D da peça.",
@@ -21849,7 +21849,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Administração com nome e CRA",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 52.9,
     short: "Seu nome e CRA na mesa.",
     description:
       "Prisma de mesa de 20 cm com um gráfico em alta, o nome em letra cursiva e a especialidade com o número do CRA, tudo em relevo de outra cor na face inclinada. Pra consultório, escritório e recepção. Fotos do projeto 3D da peça.",
@@ -21863,7 +21863,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de mesa de Professora com nome",
     category: "personalizados",
     art: "box",
-    price: 36.9,
+    price: 52.9,
     short: "O nome da professora na mesa.",
     description:
       "Prisma de mesa de 20 cm com um livro aberto, o nome em letra cursiva e a profissão, tudo em relevo de outra cor na face inclinada. Pra a mesa da sala de aula, a secretaria e a coordenação. Fotos do projeto 3D da peça.",
@@ -21989,7 +21989,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa \"Avalie a gente\" com QR code",
     category: "comercio",
     art: "box",
-    price: 44.9,
+    price: 50.9,
     short: "Mais avaliações, sem pedir duas vezes.",
     description:
       "Placa de balcão de 15 cm com \"Avalie a gente\", cinco estrelas e o QR code que leva o cliente direto pra página de avaliação do seu negócio (Google, Mercado Livre, iFood ou outra). O QR é feito com o link que você mandar, em relevo de outra cor, e a placa fica em pé num pezinho inclinado. Fotos do projeto 3D da peça.",
@@ -22003,7 +22003,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa \"Siga a gente nas redes\" com QR code",
     category: "comercio",
     art: "box",
-    price: 44.9,
+    price: 50.9,
     short: "Cliente no balcão, seguidor no perfil.",
     description:
       "Placa de balcão de 15 cm com \"Siga a gente nas redes\" e o QR code que abre o perfil da sua loja. O QR é feito com o link que você mandar, em relevo de outra cor, e a placa fica em pé num pezinho inclinado. Sem logo de rede social: serve pra qualquer uma. Fotos do projeto 3D da peça.",
@@ -22059,7 +22059,7 @@ export const PRODUCTS: Product[] = [
     name: "Régua-tabuada de 15 cm com nome",
     category: "escola",
     art: "box",
-    price: 26.9,
+    price: 31.9,
     short: "A tabuada sempre no estojo.",
     description:
       "Régua de 15 cm com a escala em milímetros em cima, o nome da criança em letra cursiva e a tabuada de 1 a 10 inteira embaixo, tudo em relevo de outra cor. Mede e ajuda a decorar a tabuada. Fotos do projeto 3D da peça.",
@@ -22102,7 +22102,7 @@ export const PRODUCTS: Product[] = [
     name: "Vaso bud de gargalo fino 15 cm",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 47.9,
     short: "Um galho seco e a estante muda.",
     description:
       "Vaso pequeno de 15 cm com corpo arredondado e gargalo fino, do jeito dos vasos de cerâmica escandinavos. Feito pra um galho, um ramo de flor seca ou três plumas: decora estante, aparador e mesa de cabeceira sem ocupar espaço. Fotos do projeto 3D da peça.",
@@ -22114,7 +22114,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 3 vasos bud geométricos (cilindro, cone e esfera)",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 75.9,
     short: "Composição pronta pra estante.",
     description:
       "Três vasinhos de gargalo fino em formas geométricas: cilindro (12 cm), cone (10,6 cm) e esfera (8 cm). Juntos formam uma composição pronta pra prateleira, aparador ou mesa posta. Vêm em três cores combinadas (preto, branco e dourado) ou todos numa cor só. Fotos do projeto 3D da peça.",
@@ -22126,7 +22126,7 @@ export const PRODUCTS: Product[] = [
     name: "Vaso ânfora com alças 20 cm",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 136.9,
     short: "A ânfora grega, em versão moderna.",
     description:
       "Vaso de 20 cm no formato de ânfora grega, com corpo largo, gargalo com borda e duas alças planas com furo em gota. Fica bonito sozinho no aparador ou com galhos secos e capim dos pampas. Fotos do projeto 3D da peça.",
@@ -22138,7 +22138,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 3 vasos cilíndricos lisos (10, 14 e 18 cm)",
     category: "setup",
     art: "box",
-    price: 81.9,
+    price: 177.9,
     short: "Três alturas, uma composição.",
     description:
       "Três vasos cilíndricos lisos de 6,4 cm de diâmetro em três alturas (10, 14 e 18 cm), que formam uma escadinha. Combinação clássica de decoração minimalista: preto, branco e dourado, ou os três na mesma cor. Fotos do projeto 3D da peça.",
@@ -22150,7 +22150,7 @@ export const PRODUCTS: Product[] = [
     name: "Vaso bolha 12 cm",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 64.9,
     short: "Redondo, baixo e fácil de combinar.",
     description:
       "Vaso redondo e baixo de 12 cm de diâmetro, com gargalo curto: o formato \"bolha\" das lojas de decoração. Pra flores secas, alguns galhos ou sozinho, como peça de decoração. Fotos do projeto 3D da peça.",
@@ -22162,7 +22162,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de mesa para planta aérea",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 41.9,
     short: "Uma planta que não precisa de vaso.",
     description:
       "Anel de 11 cm em pé sobre uma base reta, feito pra apoiar uma planta aérea (tillandsia) no centro. A planta não precisa de terra: fica no anel, ganha luz e é só borrifar água. Fotos do projeto 3D da peça.",
@@ -22174,7 +22174,7 @@ export const PRODUCTS: Product[] = [
     name: "Pedestal canelado para vaso de mesa",
     category: "setup",
     art: "box",
-    price: 54.9,
+    price: 121.9,
     short: "O vaso no lugar de destaque.",
     description:
       "Pedestal canelado de 14 cm de diâmetro e 8 cm de altura que levanta o vaso da mesa: o vaso ganha destaque e o móvel fica protegido da água do pratinho. Aguenta vasos de até 3 kg. Fotos do projeto 3D da peça.",
@@ -22186,7 +22186,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 3 pedestais expositores (4, 7 e 10 cm)",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 171.9,
     short: "Degraus pra vitrine e pra foto.",
     description:
       "Três cubos expositores de 8 x 8 cm em alturas diferentes (4, 7 e 10 cm) pra montar degraus na vitrine, na estante ou na foto de produto. Bom pra perfumes, velas, joias, colecionáveis e mini plantas. Fotos do projeto 3D da peça.",
@@ -22198,7 +22198,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 3 arcos nórdicos de mesa",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 72.9,
     short: "O arco-íris em cor neutra.",
     description:
       "Três arcos de três faixas em tamanhos diferentes (12,4, 9,6 e 6,8 cm de largura) que ficam em pé sozinhos. É o \"arco-íris nórdico\" das prateleiras de quarto de bebê e dos home offices, em cores neutras. Fotos do projeto 3D da peça.",
@@ -22246,7 +22246,7 @@ export const PRODUCTS: Product[] = [
     name: "Escultura eclipse",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 51.9,
     short: "A lua dentro do anel.",
     description:
       "Um anel com uma lua crescente dentro, em pé numa base reta: 13,4 cm de altura. Peça de decoração geométrica que fica bem em dourado na estante ou na penteadeira. Fotos do projeto 3D da peça.",
@@ -22270,7 +22270,7 @@ export const PRODUCTS: Product[] = [
     name: "Escultura arco com esfera",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 51.9,
     short: "Linha e bola, em equilíbrio.",
     description:
       "Um arco de 14 cm com uma esfera solta embaixo, em duas cores: o contraste entre a linha e a bola dá o equilíbrio da peça. Arco e esfera são separados, você posiciona como quiser. Fotos do projeto 3D da peça.",
@@ -22282,7 +22282,7 @@ export const PRODUCTS: Product[] = [
     name: "Escultura gota d'água",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 72.9,
     short: "A gota que pega a luz.",
     description:
       "Uma gota de 14 cm em pé, maciça, em PETG transparente que pega a luz da janela, ou em azul e dourado. Peça simples de decoração e presente pra quem gosta de objetos minimalistas. Fotos do projeto 3D da peça.",
@@ -22294,7 +22294,7 @@ export const PRODUCTS: Product[] = [
     name: "Escultura 2 anéis entrelaçados",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 46.9,
     short: "Dois anéis, uma história.",
     description:
       "Dois anéis entrelaçados em pé numa base, com 11,6 cm de altura: símbolo de união pra presente de casamento, bodas e noivado, ou decoração do quarto do casal. Fotos do projeto 3D da peça.",
@@ -22306,7 +22306,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 3 esferas decorativas ranhuradas",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 113.9,
     short: "Três bolas e a bandeja está pronta.",
     description:
       "Três esferas com ranhuras horizontais em três tamanhos (8,4, 6,6 e 5 cm), com a base reta pra não rolar. Enfeite de bandeja, centro de mesa e prateleira. Fotos do projeto 3D da peça.",
@@ -22318,7 +22318,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 3 cones decorativos nórdicos",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 93.9,
     short: "Pinheirinhos para o ano inteiro.",
     description:
       "Três cones escalonados em três alturas (15, 11,5 e 8,4 cm), como pinheirinhos minimalistas. Ficam bonitos no Natal e o ano inteiro na estante. Fotos do projeto 3D da peça.",
@@ -22330,7 +22330,7 @@ export const PRODUCTS: Product[] = [
     name: "Peso de papel prisma facetado",
     category: "setup",
     art: "box",
-    price: 21.9,
+    price: 32.9,
     short: "Uma pedra lapidada na mesa.",
     description:
       "Prisma facetado de 7,6 cm, como uma pedra lapidada, que segura papéis na mesa e decora o escritório. Em PETG transparente ele brilha com a luz. Fotos do projeto 3D da peça.",
@@ -22342,7 +22342,7 @@ export const PRODUCTS: Product[] = [
     name: "Sol boho de parede 23 cm",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 55.9,
     short: "Um sol em cima da cama.",
     description:
       "Sol de parede de 23 cm com 24 raios alternados, o enfeite boho que vai em cima da cama, do sofá ou do aparador. Leve: tem um furo de fechadura atrás pra pendurar num prego. Fotos do projeto 3D da peça.",
@@ -22366,7 +22366,7 @@ export const PRODUCTS: Product[] = [
     name: "Par de castiçais para vela palito",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 53.9,
     short: "O jantar a dois começa aqui.",
     description:
       "Dois castiçais de 11 cm com base redonda e haste fina, pra vela palito. Mesa posta, jantar a dois e aparador de entrada. Fotos do projeto 3D da peça.",
@@ -22378,7 +22378,7 @@ export const PRODUCTS: Product[] = [
     name: "Castiçal triplo escalonado para velas palito",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 57.9,
     short: "Três velas, um centro de mesa.",
     description:
       "Três hastes em alturas diferentes (7, 10,5 e 14 cm) numa base de 19,6 cm: centro de mesa pronto pra três velas palito. Fotos do projeto 3D da peça.",
@@ -22390,7 +22390,7 @@ export const PRODUCTS: Product[] = [
     name: "Luminária cúpula plissada para vela de LED",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 94.9,
     short: "O abajur plissado, sem tomada.",
     description:
       "Cúpula plissada de 12 cm de altura que vai por cima de uma vela de LED (tealight): a luz passa pelas pregas e vira um abajur de mesa sem fio, sem tomada e sem calor. Fotos do projeto 3D da peça.",
@@ -22402,7 +22402,7 @@ export const PRODUCTS: Product[] = [
     name: "Luminária cilíndrica ripada para vela de LED",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 61.9,
     short: "Listras de luz na parede.",
     description:
       "Cilindro de 12,4 cm com 18 frestas verticais: por cima de uma vela de LED, desenha listras de luz na parede e na mesa. Fotos do projeto 3D da peça.",
@@ -22414,7 +22414,7 @@ export const PRODUCTS: Product[] = [
     name: "Cabideiro régua com 5 pinos estilo shaker",
     category: "setup",
     art: "box",
-    price: 44.9,
+    price: 68.9,
     short: "A entrada da casa organizada.",
     description:
       "Régua de 25 cm com cinco pinos redondos, no estilo shaker: bolsa, chapéu, chave, coleira e ecobag na parede da entrada. Os pinos têm cabeça larga pra nada escorregar. Fotos do projeto 3D da peça.",
@@ -22426,7 +22426,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 6 ganchos de pino redondos",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 43.9,
     short: "Seis pinos, parede organizada.",
     description:
       "Seis ganchos de pino com base redonda de 3,6 cm e cabeça larga: pendure toalha, chapéu, bolsa ou chave em fileira ou espalhados pela parede. Fotos do projeto 3D da peça.",
@@ -22438,7 +22438,7 @@ export const PRODUCTS: Product[] = [
     name: "Prateleira mini de parede em arco",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 74.9,
     short: "Um nicho bonito na parede.",
     description:
       "Moldura em arco de 20 cm de altura com uma prateleira de 16 x 7,5 cm embaixo: um nicho pra uma planta pequena, um perfume ou uma vela no banheiro, no quarto ou na entrada. Fotos do projeto 3D da peça.",
@@ -22462,7 +22462,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 3 bandejas quadradas que se encaixam",
     category: "setup",
     art: "box",
-    price: 71.9,
+    price: 133.9,
     short: "Três bandejas, espaço de uma.",
     description:
       "Três bandejas quadradas (16, 13 e 10 cm) que entram uma dentro da outra quando não estão em uso. Espalhadas, organizam chave, óculos, carteira, joias e clipes. Fotos do projeto 3D da peça.",
@@ -22474,7 +22474,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-joias redondo com 3 compartimentos",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 49.9,
     short: "Cada joia no seu canto.",
     description:
       "Bandejinha redonda de 12 cm dividida em três: anéis num canto, brincos no outro, pulseira no terceiro. Pra penteadeira, mesa de cabeceira e pia do banheiro. Fotos do projeto 3D da peça.",
@@ -22498,7 +22498,7 @@ export const PRODUCTS: Product[] = [
     name: "Caixa organizadora com tampa canelada",
     category: "setup",
     art: "box",
-    price: 81.9,
+    price: 142.9,
     short: "A bagunça some com a tampa.",
     description:
       "Caixa de 17 x 11 x 7,4 cm com as laterais e a tampa caneladas. Guarda cabos, remédios, maquiagem, controle remoto e cartões sem parecer bagunça. Fotos do projeto 3D da peça.",
@@ -22522,7 +22522,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de parede para violão",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 53.9,
     short: "O violão na parede, à mão.",
     description:
       "Suporte de parede em PETG para violão, guitarra e ukulele: o braço do instrumento encaixa no garfo de 3,4 cm e a cabeça fica apoiada. Peça de 9,6 cm de profundidade, sem molas e sem metal pra riscar. Fotos do projeto 3D da peça.",
@@ -22534,7 +22534,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-canetas cilindro inclinado",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 57.9,
     short: "A caneta já virada pra você.",
     description:
       "Porta-canetas cilíndrico de 7,2 cm, levemente inclinado: as canetas ficam viradas pra você, fáceis de pegar. Peça simples pro home office e pra recepção. Fotos do projeto 3D da peça.",
@@ -22546,7 +22546,7 @@ export const PRODUCTS: Product[] = [
     name: "Organizador de mesa em arco",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 162.9,
     short: "A mesa inteira numa peça.",
     description:
       "Organizador de 20 cm com o topo em arco e 7 furos pra canetas, e uma bandeja na frente pra clipes, post-it e borracha. Uma peça só arruma a mesa inteira. Fotos do projeto 3D da peça.",
@@ -22558,7 +22558,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-clipes com ímã",
     category: "setup",
     art: "box",
-    price: 21.9,
+    price: 26.9,
     short: "Clipe no lugar, mesmo se virar.",
     description:
       "Potinho de 7,6 cm com um ímã de neodímio escondido no fundo: os clipes ficam grudados em pé e não espalham quando o pote vira. Fotos do projeto 3D da peça.",
@@ -22570,7 +22570,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de mesa para leitor digital",
     category: "setup",
     art: "box",
-    price: 26.9,
+    price: 98.9,
     short: "Ler sem segurar.",
     description:
       "Suporte de 11 cm de largura que deixa o leitor de livro digital (e-reader) ou o celular em pé, inclinado pra leitura na mesa, na cabeceira ou na cozinha. Fotos do projeto 3D da peça.",
@@ -22583,7 +22583,7 @@ export const PRODUCTS: Product[] = [
     name: "Quadro de metas 2027 com 12 fichas",
     category: "anonovo",
     art: "box",
-    price: 71.9,
+    price: 113.9,
     short: "Uma ficha virada por meta cumprida.",
     description:
       "Quadro de parede de 15 x 20,6 cm com 12 casas, uma por mês, e 12 fichas com o nome do mês. Cumpriu a meta do mês? Vire a ficha: atrás dela tem um ✓ gravado. É um jeito visual de acompanhar o ano. Fotos do projeto 3D da peça.",
@@ -22609,7 +22609,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 6 argolas de guardanapo estrela",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 48.9,
     short: "Mesa posta de Réveillon.",
     description:
       "Seis argolas de guardanapo com uma estrela dourada saltada: a mesa da ceia de Réveillon fica arrumada sem esforço. Servem também para o Natal e para qualquer jantar especial. Fotos do projeto 3D da peça.",
@@ -22621,7 +22621,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa da música do casal",
     category: "personalizados",
     art: "box",
-    price: 61.9,
+    price: 74.9,
     short: "A música de vocês, em pé na estante.",
     description:
       "Placa no estilo tela de player de música, com o nome da música do casal, o cantor, a barra de tempo e os botões, mais os nomes de vocês. Vem com base para ficar em pé na estante ou na mesa de cabeceira. Fotos do projeto 3D da peça.",
@@ -22649,7 +22649,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa \"Nosso primeiro ano\" com nomes e data",
     category: "personalizados",
     art: "box",
-    price: 44.9,
+    price: 60.9,
     short: "1 ano, numa placa.",
     description:
       "Placa de mesa \"Nosso primeiro ano\" com os nomes do casal, um coração e a data do começo. Presente de 1 ano de namoro ou de casamento, em pé numa base. Fotos do projeto 3D da peça.",
@@ -22663,7 +22663,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-retrato de casal com nomes e data",
     category: "personalizados",
     art: "box",
-    price: 49.9,
+    price: 94.9,
     short: "A foto de vocês com nome e data.",
     description:
       "Porta-retrato para foto 10 x 15 com os nomes do casal e a data embutidos na moldura, em outra cor. A tampa de trás encaixa por pressão e tem um pé para ficar em pé na mesa. Fotos do projeto 3D da peça.",
@@ -22677,7 +22677,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de coordenadas \"onde tudo começou\"",
     category: "personalizados",
     art: "box",
-    price: 44.9,
+    price: 60.9,
     short: "O lugar de vocês, em números.",
     description:
       "Placa \"Onde tudo começou\" com as coordenadas (latitude e longitude) do lugar em que vocês se conheceram ou se casaram, mais a data. Presente discreto que só o casal entende. Fotos do projeto 3D da peça.",
@@ -22691,7 +22691,7 @@ export const PRODUCTS: Product[] = [
     name: "Porta-joias duplo \"dele e dela\"",
     category: "personalizados",
     art: "box",
-    price: 44.9,
+    price: 65.9,
     short: "Cada um no seu lado.",
     description:
       "Bandeja de 17 x 9,6 cm com duas divisões, \"Dele\" e \"Dela\", para relógio, aliança, anéis e brincos do casal na mesa de cabeceira ou na penteadeira. Fotos do projeto 3D da peça.",
@@ -22717,7 +22717,7 @@ export const PRODUCTS: Product[] = [
     name: "Litofania curva com foto e nome",
     category: "personalizados",
     art: "box",
-    price: 61.9,
+    price: 72.9,
     short: "Uma foto que acende.",
     description:
       "Litofania curva de 16,7 cm em pé numa base com o nome em relevo na frente. Com uma luz atrás, a foto aparece em tons de cinza. Presente de namoro, casamento, bebê ou de lembrança de alguém querido. Fotos do projeto 3D da peça.",
@@ -22745,7 +22745,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa de bodas personalizada",
     category: "personalizados",
     art: "box",
-    price: 44.9,
+    price: 61.9,
     short: "Para a festa dos pais.",
     description:
       "Placa de mesa com o número de anos de casamento, o nome da bodas, os nomes do casal e a data do casamento. Presente de filhos para os pais e decoração da festa. Fotos do projeto 3D da peça.",
@@ -22771,7 +22771,7 @@ export const PRODUCTS: Product[] = [
     name: "Fidget giroscópio de anéis",
     category: "fidget",
     art: "box",
-    price: 26.9,
+    price: 30.9,
     short: "Gira em todas as direções.",
     description:
       "Três anéis, um dentro do outro, em volta de um miolo: cada anel gira num eixo diferente, como um giroscópio. Sai da impressora já montado, sem cola e sem peça de metal. Fotos do projeto 3D da peça.",
@@ -22857,7 +22857,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de headset de mesa com nome",
     category: "setup",
     art: "box",
-    price: 71.9,
+    price: 95.9,
     short: "O headset com dono.",
     description:
       "Suporte de headset de 25,6 cm de altura com o nome do dono em relevo na haste. O apoio é curvo e largo para não marcar o arco do fone. A haste encaixa na base sem cola. Fotos do projeto 3D da peça.",
@@ -22871,7 +22871,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de 2 controles com nome",
     category: "setup",
     art: "box",
-    price: 71.9,
+    price: 72.9,
     short: "Cada controle no seu lugar.",
     description:
       "Base de 22 cm com dois pares de pinos que seguram dois controles de videogame em pé, e o nome de cada jogador embaixo do seu lugar. Acaba a briga de quem é o controle de quem. Fotos do projeto 3D da peça.",
@@ -22885,7 +22885,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de headset com porta-controle",
     category: "setup",
     art: "box",
-    price: 91.9,
+    price: 124.9,
     short: "Fone e controle num lugar só.",
     description:
       "Uma peça só para o headset e o controle: a haste segura o fone no alto e os dois pinos da frente seguram o controle em pé. Libera espaço na mesa do setup. Fotos do projeto 3D da peça.",
@@ -22897,7 +22897,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte duplo para 2 headsets",
     category: "setup",
     art: "box",
-    price: 91.9,
+    price: 119.9,
     short: "Dois fones, uma base.",
     description:
       "Suporte em T de 23,4 cm com dois braços: um headset de cada lado. Para quem joga em dupla, para o setup de streaming ou para guardar o fone de jogo e o de trabalho. Fotos do projeto 3D da peça.",
@@ -22937,7 +22937,7 @@ export const PRODUCTS: Product[] = [
     name: "Plaquinha de porta \"Gamer em ação\" com nome",
     category: "setup",
     art: "box",
-    price: 39.9,
+    price: 48.9,
     short: "Não entre: partida em andamento.",
     description:
       "Placa de porta de 19 cm com um controle, \"Gamer em ação\" e o nome do jogador: aviso para não entrar no meio da partida. Presente para o quarto do filho ou do sobrinho. Fotos do projeto 3D da peça.",
@@ -22951,7 +22951,7 @@ export const PRODUCTS: Product[] = [
     name: "Suporte de celular de mesa com nome",
     category: "setup",
     art: "box",
-    price: 31.9,
+    price: 50.9,
     short: "O celular em pé, com nome.",
     description:
       "Suporte de 7,6 cm de largura que deixa o celular inclinado na mesa, em pé ou deitado, com o nome em relevo na frente. Dá para carregar o celular no suporte. Fotos do projeto 3D da peça.",
@@ -22979,7 +22979,7 @@ export const PRODUCTS: Product[] = [
     name: "Número residencial vertical com folhagem",
     category: "personalizados",
     art: "box",
-    price: 54.9,
+    price: 60.9,
     short: "O número com uma folhagem.",
     description:
       "Placa vertical de 23,6 cm com os números da casa um embaixo do outro e um ramo de folhas subindo ao lado. Combina com fachada moderna, com muro de cor clara e com porta de madeira. Fotos do projeto 3D da peça.",
@@ -22993,7 +22993,7 @@ export const PRODUCTS: Product[] = [
     name: "Cachepô com pés palito 15 cm",
     category: "setup",
     art: "box",
-    price: 61.9,
+    price: 105.9,
     short: "A planta de pé, estilo retrô.",
     description:
       "Cachepô de 12,4 cm de diâmetro com três pés palito inclinados, no estilo retrô dos anos 60. Fica com 15,5 cm de altura e cabe um vaso de planta de até 11 cm. Fotos do projeto 3D da peça.",
@@ -23005,7 +23005,7 @@ export const PRODUCTS: Product[] = [
     name: "Vaso espiral duplo (2 cores)",
     category: "setup",
     art: "box",
-    price: 71.9,
+    price: 91.9,
     short: "Duas cores girando.",
     description:
       "Vaso de 18 cm com faixas de duas cores torcidas em espiral, de baixo até a boca. A peça já sai com as duas cores, sem pintura. Fotos do projeto 3D da peça.",
@@ -23332,7 +23332,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 cortadores estrela em tamanhos",
     category: "confeitaria",
     art: "box",
-    price: 39.9,
+    price: 52.9,
     short: "Dez estrelas, da mini à gigante.",
     description:
       "Dez cortadores em formato de estrela, em tamanhos de 4 a 13 cm, de 1 em 1 cm. Pra torre de biscoito de Natal, árvore de biscoito empilhado, chá de bebê e aniversário. Fotos do projeto 3D da peça.",
@@ -23344,7 +23344,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 cortadores redondos em tamanhos",
     category: "confeitaria",
     art: "box",
-    price: 39.9,
+    price: 48.9,
     short: "O kit básico de toda cozinha.",
     description:
       "Dez cortadores em formato de círculo liso, em tamanhos de 4 a 13 cm, de 1 em 1 cm. Pra biscoito, pão de mel, ravióli, empada, pastel de forno, minipizza e disco de pasta americana. Fotos do projeto 3D da peça.",
@@ -23356,7 +23356,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 cortadores quadrados em tamanhos",
     category: "confeitaria",
     art: "box",
-    price: 39.9,
+    price: 57.9,
     short: "Dez quadrados, do mini ao grande.",
     description:
       "Dez cortadores em formato de quadrado de cantos arredondados, em tamanhos de 4 a 13 cm, de 1 em 1 cm. Pra biscoito, ravióli, sanduíche, brownie, pão de mel quadrado e placas de pasta americana. Fotos do projeto 3D da peça.",
@@ -23368,7 +23368,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 10 cortadores redondos ondulados em tamanhos",
     category: "confeitaria",
     art: "box",
-    price: 39.9,
+    price: 51.9,
     short: "A borda ondulada, em 10 medidas.",
     description:
       "Dez cortadores em formato de círculo de borda ondulada, em tamanhos de 4 a 13 cm, de 1 em 1 cm. Pra biscoito amanteigado, pastel, ravióli, tortinha, empada e biscoito recheado. Fotos do projeto 3D da peça.",
@@ -23416,7 +23416,7 @@ export const PRODUCTS: Product[] = [
     name: "Cortador de biscoito Joaninha",
     category: "confeitaria",
     art: "box",
-    price: 13.9,
+    price: 17.9,
     short: "A joaninha pronta pra fornada.",
     description:
       "Cortador de biscoito em formato de joaninha, com marcador das asas e das bolinhas, com cerca de 8 cm, borda de corte fina e aba larga pra apoiar a mão. Fotos do projeto 3D da peça.",
