@@ -23519,6 +23519,21 @@ export const PRODUCTS: Product[] = [
     specs: ["8,7 x 7,2 x 1,2 cm","Cerca de 8 cm","Altura de 1,2 cm"],
     colors: ["rosa","azul","amarelo"],
   },
+  // ── lote 52 (10/12/2026): 1 produtos — fotos são render do projeto 3D
+  {
+    slug: "topo-de-bolo-deus-e-fiel-com-nome",
+    name: "Topo de bolo \"Deus é Fiel\" com nome",
+    category: "confeitaria",
+    art: "box",
+    price: 39.9,
+    short: "Deus é Fiel com o seu nome.",
+    description:
+      "Topo de bolo com uma cruz, \"Deus é Fiel\" e o nome em letra cursiva, com relevo branco. Pra aniversário, culto de gratidão, bodas e festa da igreja. Duas hastes pra espetar. Fotos do projeto 3D da peça.",
+    specs: ["11,6 x 0,3 x 14,3 cm","Nome de até 10 letras","Hastes de 6 cm"],
+    colors: ["dourado","preto","azul"],
+    badge: "Personalizado",
+    personalize: "Nome (até 10 letras)",
+  },
 ];
 
 export const getProduct = (slug: string) => PRODUCTS.find((p) => p.slug === slug);

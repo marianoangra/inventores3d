@@ -1848,6 +1848,7 @@ export const PHOTOS: Record<string, string[]> = {
   "cortador-de-biscoito-xicara": ["/produtos/l51-cortador-de-biscoito-xicara-1.webp","/produtos/l51-cortador-de-biscoito-xicara-2.webp","/produtos/l51-cortador-de-biscoito-xicara-3.webp","/produtos/l51-cortador-de-biscoito-xicara-4.webp","/produtos/l51-cortador-de-biscoito-xicara-5.webp"],
   "cortador-de-biscoito-pizza": ["/produtos/l51-cortador-de-biscoito-pizza-1.webp","/produtos/l51-cortador-de-biscoito-pizza-2.webp","/produtos/l51-cortador-de-biscoito-pizza-3.webp","/produtos/l51-cortador-de-biscoito-pizza-4.webp","/produtos/l51-cortador-de-biscoito-pizza-5.webp"],
   "cortador-de-biscoito-trator": ["/produtos/l51-cortador-de-biscoito-trator-1.webp","/produtos/l51-cortador-de-biscoito-trator-2.webp","/produtos/l51-cortador-de-biscoito-trator-3.webp","/produtos/l51-cortador-de-biscoito-trator-4.webp","/produtos/l51-cortador-de-biscoito-trator-5.webp"],
+  "topo-de-bolo-deus-e-fiel-com-nome": ["/produtos/l52-topo-de-bolo-deus-e-fiel-com-nome-1.webp","/produtos/l52-topo-de-bolo-deus-e-fiel-com-nome-2.webp","/produtos/l52-topo-de-bolo-deus-e-fiel-com-nome-3.webp","/produtos/l52-topo-de-bolo-deus-e-fiel-com-nome-4.webp","/produtos/l52-topo-de-bolo-deus-e-fiel-com-nome-5.webp"],
 };
 
 export const photosOf = (slug: string) => PHOTOS[slug] ?? [];
