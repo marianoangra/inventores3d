@@ -12663,7 +12663,7 @@ export const PRODUCTS: Product[] = [
     name: "Placa \"Sorria, você está sendo filmado\"",
     category: "comercio",
     art: "box",
-    price: 61.9,
+    price: 43.9,
     short: "Aviso de câmera.",
     description:
       "Placa de 20 x 11 cm com uma câmera, \"Sorria!\", \"Você está sendo filmado\" e \"Ambiente monitorado\" em relevo grafite. Dois furos pra parafusar ou colar com fita dupla-face. Fotos do projeto 3D da peça.",
@@ -17569,7 +17569,7 @@ export const PRODUCTS: Product[] = [
     name: "Kit 6 prendedores de toalha de mesa",
     category: "cozinha",
     art: "box",
-    price: 45.9,
+    price: 32.9,
     short: "A toalha não voa mais.",
     description:
       "Seis presilhas de pressão que seguram a toalha na beirada da mesa: boas pra varanda, quintal, festa e piquenique, quando o vento levanta a toalha. Fotos do projeto 3D da peça.",
