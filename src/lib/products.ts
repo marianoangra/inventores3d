@@ -1582,7 +1582,7 @@ const PRODUCTS_A: Product[] = [
     name: "Organizador de Pilhas AA e AAA",
     category: "setup",
     art: "box",
-    price: 36.9,
+    price: 45.9,
     short: "Base pra guardar as pilhas em pé na gaveta ou na bancada.",
     description:
       "Base pra guardar as pilhas em pé na gaveta ou na bancada: 6 lugares pra AA e 8 pra AAA. Chega de pilha solta rolando. Fotos do projeto 3D da peça.",
