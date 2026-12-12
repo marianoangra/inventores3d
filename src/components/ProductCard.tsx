@@ -13,7 +13,8 @@ import { IconCheck, IconPlus } from "./Icons";
 
 const TINTS = ["#f1ecff", "#ffeeea", "#eaf7ef", "#fff6dc", "#e8f4fd", "#fbeaf5"];
 
-export default function ProductCard({ p, i = 0 }: { p: Product; i?: number }) {
+export default function ProductCard({ p, i = 0, foto }: { p: Product; i?: number; foto?: string }) {
+  const img = foto ?? photosOf(p.slug)[0];
   const [color, setColor] = useState(p.colors[0]);
   const [added, setAdded] = useState(false);
   const { add } = useCart();
@@ -27,8 +28,8 @@ export default function ProductCard({ p, i = 0 }: { p: Product; i?: number }) {
           {p.badge && <span className="rounded-full bg-ink text-white text-[11px] font-semibold px-2.5 py-1">{p.badge}</span>}
           {off > 0 && !p.badge?.includes("%") && <span className="rounded-full bg-coral text-white text-[11px] font-semibold px-2.5 py-1">-{off}%</span>}
         </div>
-        {photosOf(p.slug)[0] ? (
-          <Image src={photosOf(p.slug)[0]} alt={p.name} fill sizes="(max-width: 640px) 50vw, 25vw" className="object-cover group-hover:scale-[1.04] transition duration-500" />
+        {img ? (
+          <Image src={img} alt={p.name} fill sizes="(max-width: 640px) 50vw, 25vw" className="object-cover group-hover:scale-[1.04] transition duration-500" />
         ) : (
           <ProductArt art={p.art} color={color} id={`card-${p.slug}`} className="absolute inset-0 m-auto w-[82%] h-[82%] group-hover:scale-[1.06] group-hover:-rotate-2 transition duration-500" />
         )}
