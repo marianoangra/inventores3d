@@ -44,6 +44,7 @@ export default async function Fila() {
       dueShort: j.dueOn ? day(j.dueOn) : null,
       channel: ch ? { short: SALES_CHANNEL_SHORT[ch], dot: SALES_CHANNEL_DOT[ch] } : null,
       machine: j.printMinutes ? fmtMinutes(j.printMinutes) : est(j) ? "~" + fmtMinutes(est(j)) : null,
+      minutes: minutes(j),
       grams: j.grams,
       saleUrl: ml.sale,
       listingUrl: ml.listing,

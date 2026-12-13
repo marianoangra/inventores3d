@@ -21,6 +21,7 @@ export type BoardCard = {
   dueShort: string | null; // "08/12"
   channel: { short: string; dot: string } | null;
   machine: string | null; // "2h37" (null = sem tempo cadastrado)
+  minutes: number; // minutos de máquina (0 = sem tempo)
   grams: number;
   saleUrl: string | null;
   listingUrl: string | null;
@@ -31,21 +32,53 @@ export type BoardCard = {
   photo: { key: string; label: string; taken: string | null };
 };
 
-const LISTS: { status: JobStatus; title: string; empty: string }[] = [
-  { status: "fila", title: "Para imprimir", empty: "Nada esperando a impressora." },
-  { status: "imprimindo", title: "Imprimindo", empty: "Arraste pra cá o que entrou na impressora." },
-  { status: "pronto", title: "Pronto p/ despachar", empty: "Arraste pra cá o que saiu da impressora." },
-  { status: "entregue", title: "Despachado (7 dias)", empty: "Arraste pra cá o que foi postado." },
+const LISTS: { status: JobStatus; title: string; empty: string; dot: string }[] = [
+  { status: "fila", title: "Para imprimir", empty: "Nada esperando a impressora.", dot: "bg-lab-muted" },
+  { status: "imprimindo", title: "Imprimindo", empty: "Arraste pra cá o que entrou na impressora.", dot: "bg-brand" },
+  { status: "pronto", title: "Pronto p/ despachar", empty: "Arraste pra cá o que saiu da impressora.", dot: "bg-sun" },
+  { status: "entregue", title: "Despachado (7 dias)", empty: "Arraste pra cá o que foi postado.", dot: "bg-mint" },
 ];
 const LIST_TITLE = Object.fromEntries(LISTS.map((l) => [l.status, l.title])) as Record<JobStatus, string>;
 
 const LABEL: Record<Urgency, string> = {
   atrasado: "bg-coral text-white",
-  hoje: "bg-coral text-white",
-  amanha: "bg-sun text-ink",
+  hoje: "bg-coral/15 text-coral",
+  amanha: "bg-sun/20 text-lab-text",
   semana: "bg-lab-soft text-lab-text",
   depois: "bg-lab-soft text-lab-muted",
   sem_prazo: "bg-lab-soft text-lab-muted",
+};
+
+/** Separa a observação ("Preto · SKU … · ML #… · Altair") no que importa na bancada: variação e cliente. SKU e nº do pedido ficam só no detalhe. */
+function splitNotes(notes: string | null): { variant: string | null; customer: string | null } {
+  if (!notes) return { variant: null, customer: null };
+  const rest: { t: string; i: number }[] = [];
+  let orderAt = -1;
+  notes.split(/\s+·\s+/).forEach((raw, i) => {
+    const t = raw.trim().replace(/[,;]$/, "");
+    if (!t) return;
+    if (/^(ML|Amazon|Shopee|Pedido)\s*#/i.test(t)) orderAt = i;
+    else if (!/^(SKU\b|ASIN\b|arquivo:|MLB|ML$)/i.test(t)) rest.push({ t, i });
+  });
+  const who = orderAt >= 0 ? rest.find((r) => r.i > orderAt && r.t.length <= 40) : undefined;
+  const variant = rest.filter((r) => r !== who).map((r) => r.t).join(" · ");
+  return { variant: variant || null, customer: who?.t ?? null };
+}
+
+const fmtMin = (m: number) => (m >= 60 ? `${Math.floor(m / 60)}h${String(Math.round(m % 60)).padStart(2, "0")}` : `${Math.round(m)} min`);
+
+const Icon = ({ d, className = "" }: { d: string; className?: string }) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden className={`h-3.5 w-3.5 shrink-0 ${className}`}>
+    <path d={d} />
+  </svg>
+);
+const I = {
+  clock: "M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z",
+  file: "M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Zm0 0v5h5",
+  alert: "M12 9v4m0 4h.01M10.3 3.9 2.6 17.2A2 2 0 0 0 4.3 20h15.4a2 2 0 0 0 1.7-2.8L13.7 3.9a2 2 0 0 0-3.4 0Z",
+  camera: "M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Zm8 9a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z",
+  check: "m5 12 5 5 9-10",
+  user: "M20 21a8 8 0 0 0-16 0M12 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z",
 };
 
 export default function Board({ cards, names, channels, today, soonDue }: { cards: BoardCard[]; names: string[]; channels: [string, string][]; today: string; soonDue: string }) {
@@ -95,10 +128,13 @@ export default function Board({ cards, names, channels, today, soonDue }: { card
 
   return (
     <>
-      <div className="-mx-4 overflow-x-auto px-4 pb-4 sm:-mx-6 sm:px-6">
+      <div className="relative left-1/2 w-[calc(100vw-2rem)] max-w-[1720px] -translate-x-1/2 overflow-x-auto pb-4">
         <div className="flex items-start gap-3">
-          {LISTS.map(({ status, title, empty }) => {
+          {LISTS.map(({ status, title, empty, dot }) => {
             const items = list.filter((c) => c.status === status);
+            const sentList = status === "entregue";
+            const mins = status === "fila" || status === "imprimindo" ? items.reduce((s, c) => s + c.minutes, 0) : 0;
+            const noTime = mins > 0 && items.some((c) => !c.minutes);
             return (
               <section
                 key={status}
@@ -119,13 +155,21 @@ export default function Board({ cards, names, channels, today, soonDue }: { card
                   setDrag(null);
                   if (id) moveTo(id, status);
                 }}
-                className={`flex max-h-[calc(100dvh-15rem)] w-[272px] shrink-0 flex-col rounded-2xl bg-lab-soft transition-shadow ${over === status ? "ring-2 ring-brand" : ""}`}
+                className={`flex max-h-[calc(100dvh-15rem)] min-w-[264px] basis-0 flex-col rounded-2xl border border-lab-line bg-lab-soft/45 transition-shadow ${sentList ? "flex-[0.8]" : "flex-1"} ${over === status ? "ring-2 ring-brand" : ""}`}
               >
-                <h2 className="flex items-center justify-between px-3 pb-1 pt-3 text-sm font-bold">
-                  {title}
-                  <span className="rounded-full bg-lab-card px-2 text-xs font-semibold tabular-nums text-lab-muted">{items.length}</span>
+                <h2 className="flex items-center gap-2 px-3.5 pb-2 pt-3 text-[13px] font-bold uppercase tracking-wide text-lab-muted">
+                  <span className={`h-2 w-2 rounded-full ${dot}`} aria-hidden />
+                  <span className="text-lab-text">{title}</span>
+                  <span className="tabular-nums">{items.length}</span>
+                  {mins > 0 && (
+                    <span className="ml-auto inline-flex items-center gap-1 text-xs font-semibold normal-case tracking-normal tabular-nums" title="Tempo de máquina somado dos cartões desta lista">
+                      <Icon d={I.clock} />
+                      {fmtMin(mins)}
+                      {noTime && "+"}
+                    </span>
+                  )}
                 </h2>
-                <ul className="flex min-h-12 flex-1 flex-col gap-2 overflow-y-auto px-2 py-1.5">
+                <ul className={`flex min-h-12 flex-1 flex-col overflow-y-auto px-2 pb-2 [scrollbar-color:var(--lab-line)_transparent] [scrollbar-width:thin] ${sentList ? "gap-1" : "gap-2"}`}>
                   {items.map((c) => (
                     <MiniCard
                       key={c.id}
@@ -147,7 +191,7 @@ export default function Board({ cards, names, channels, today, soonDue }: { card
                   {!items.length && <li className="rounded-xl border border-dashed border-lab-line px-3 py-4 text-center text-xs text-lab-muted">{empty}</li>}
                 </ul>
                 {status === "fila" && (
-                  <button onClick={() => setAdding(true)} className="m-2 mt-1 rounded-xl px-2 py-2 text-left text-sm font-medium text-lab-muted hover:bg-lab-line/60 hover:text-lab-text">
+                  <button onClick={() => setAdding(true)} className="m-2 mt-0 rounded-xl border border-dashed border-lab-line px-3 py-2 text-left text-sm font-medium text-lab-muted hover:border-brand hover:text-lab-text">
                     + Pôr venda na fila
                   </button>
                 )}
@@ -200,22 +244,34 @@ export default function Board({ cards, names, channels, today, soonDue }: { card
 function MiniCard({ c, dragging, onDragStart, onDragEnd, onOpen, onPhoto }: { c: BoardCard; dragging: boolean; onDragStart: (e: React.DragEvent) => void; onDragEnd: () => void; onOpen: () => void; onPhoto: () => void }) {
   const sent = c.status === "entregue";
   const hot = !sent && (c.urgency === "atrasado" || c.urgency === "hoje");
+  const { variant, customer } = splitNotes(c.notes);
+  const drag = { draggable: true, onDragStart, onDragEnd, onClick: onOpen };
+
+  // Despachado: linha compacta, só pra conferir o que já saiu
+  if (sent)
+    return (
+      <li>
+        <button {...drag} className={`flex w-full cursor-grab items-baseline gap-2 rounded-lg px-2.5 py-1.5 text-left hover:bg-lab-card active:cursor-grabbing ${dragging ? "opacity-40" : ""}`}>
+          <span className="w-10 shrink-0 text-[11px] font-semibold tabular-nums text-mint">{c.sentOn ?? ""}</span>
+          <span className="min-w-0 flex-1">
+            <span className="block truncate text-[13px] font-medium text-lab-text/85">{c.title.replace(/^1× /, "")}</span>
+            {customer && <span className="block truncate text-[11px] text-lab-muted">{customer}</span>}
+          </span>
+        </button>
+      </li>
+    );
+
+  const due = c.dueShort && !hot ? `até ${c.dueShort}` : c.dueLabel;
+  const printing = c.status !== "pronto";
   return (
     <li className="relative">
-      <PhotoTag taken={c.photo.taken} onClick={onPhoto} className="absolute right-2 top-2 z-10" />
       <button
-        draggable
-        onDragStart={onDragStart}
-        onDragEnd={onDragEnd}
-        onClick={onOpen}
-        className={`block w-full cursor-grab rounded-xl border bg-lab-card px-3 py-2 text-left shadow-[0_1px_0_rgba(0,0,0,0.08)] hover:border-brand/60 active:cursor-grabbing ${hot ? "border-coral" : "border-transparent"} ${dragging ? "opacity-40" : ""}`}
+        {...drag}
+        className={`relative block w-full cursor-grab overflow-hidden rounded-xl border border-lab-line/70 bg-lab-card py-2.5 pl-3.5 pr-3 text-left shadow-[0_1px_2px_rgba(0,0,0,0.12)] transition-colors hover:border-brand/70 active:cursor-grabbing ${dragging ? "opacity-40" : ""}`}
       >
-        <span className="flex flex-wrap items-center gap-1.5 pr-[4.5rem]">
-          {sent ? (
-            <span className="rounded px-1.5 py-px text-[11px] font-bold bg-mint/15 text-mint">Saiu {c.sentOn ?? ""}</span>
-          ) : (
-            <span className={`rounded px-1.5 py-px text-[11px] font-bold ${LABEL[c.urgency]}`}>{c.dueShort && c.urgency !== "hoje" && c.urgency !== "atrasado" ? `até ${c.dueShort}` : c.dueLabel}</span>
-          )}
+        {hot && <span aria-hidden className={`absolute inset-y-0 left-0 w-1 ${c.urgency === "atrasado" ? "bg-coral" : "bg-coral/60"}`} />}
+        <span className="flex items-center gap-2 pr-8">
+          <span className={`rounded-md px-1.5 py-0.5 text-[11px] font-bold leading-none ${LABEL[c.urgency]}`}>{due}</span>
           {c.channel && (
             <span className="inline-flex items-center gap-1 text-[11px] font-medium text-lab-muted">
               <span className={`h-1.5 w-1.5 rounded-full ${c.channel.dot}`} aria-hidden />
@@ -223,22 +279,39 @@ function MiniCard({ c, dragging, onDragStart, onDragEnd, onOpen, onPhoto }: { c:
             </span>
           )}
         </span>
-        <span className="mt-1 block text-sm font-semibold leading-snug">{c.title}</span>
-        {c.notes && <span className="mt-0.5 line-clamp-2 block text-xs text-lab-muted">{c.notes}</span>}
-        {!sent && (
-          <span className="mt-1.5 flex items-center gap-2.5 text-[11px] text-lab-muted">
-            <span title="Tempo de máquina">⏱ {c.machine ?? "?"}</span>
-            {c.stl ? (
-              <span title={c.stl.exact ? "Arquivo de impressão pronto" : "Arquivo deduzido pelo nome: confira"} className={c.stl.exact ? "" : "font-semibold text-coral"}>
-                📄 {c.stl.files.length}
-                {!c.stl.exact && " conferir"}
+        <span className="mt-1.5 block text-[14px] font-semibold leading-snug">
+          {!c.title.startsWith("1× ") && <span className="mr-1.5 rounded bg-brand px-1 py-px text-[12px] font-bold text-white">{c.title.split(" ")[0]}</span>}
+          {c.title.replace(/^\d+× /, "")}
+        </span>
+        {variant && <span className="mt-1 line-clamp-2 block text-[13px] leading-snug text-lab-text/75">{variant}</span>}
+        <span className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] font-medium text-lab-muted">
+          {customer && (
+            <span className="inline-flex min-w-0 items-center gap-1">
+              <Icon d={I.user} />
+              <span className="truncate">{customer}</span>
+            </span>
+          )}
+          {printing && (
+            <span className="inline-flex items-center gap-1 tabular-nums" title="Tempo de máquina">
+              <Icon d={I.clock} />
+              {c.machine ?? "sem tempo"}
+            </span>
+          )}
+          {printing &&
+            (c.stl ? (
+              <span title={c.stl.exact ? "Arquivo de impressão pronto" : "Arquivo deduzido pelo nome: confira"} className={`inline-flex items-center gap-1 ${c.stl.exact ? "" : "text-coral"}`}>
+                <Icon d={c.stl.exact ? I.file : I.alert} />
+                {c.stl.exact ? `${c.stl.files.length} arquivo${c.stl.files.length > 1 ? "s" : ""}` : "conferir arquivo"}
               </span>
             ) : (
-              c.status !== "pronto" && <span className="text-coral">sem arquivo</span>
-            )}
-          </span>
-        )}
+              <span className="inline-flex items-center gap-1 text-coral">
+                <Icon d={I.alert} />
+                sem arquivo
+              </span>
+            ))}
+        </span>
       </button>
+      <PhotoTag taken={c.photo.taken} onClick={onPhoto} className="absolute right-1.5 top-1.5" />
     </li>
   );
 }
@@ -382,15 +455,20 @@ function Modal({ open, onClose, title, children }: { open: boolean; onClose: () 
   );
 }
 
-/** Tag do cartão: clique marca/desmarca a foto do produto sem abrir o cartão. */
+/** Ícone no canto do cartão: clique marca/desmarca a foto do produto sem abrir o cartão. */
 function PhotoTag({ taken, onClick, className = "" }: { taken: string | null; onClick: () => void; className?: string }) {
+  const label = taken ? "Esse produto já tem foto real. Clique pra desmarcar." : "Ainda não tem foto real desse produto. Clique quando fotografar.";
   return (
     <button
       onClick={onClick}
-      title={taken ? "Esse produto já tem foto real. Clique pra desmarcar." : "Ainda não tem foto real desse produto. Clique quando fotografar."}
-      className={`rounded px-1.5 py-px text-[11px] font-bold ${taken ? "bg-mint/15 text-mint hover:bg-mint/25" : "bg-sun text-ink hover:brightness-95"} ${className}`}
+      title={label}
+      aria-label={label}
+      className={`grid h-7 w-7 place-items-center rounded-lg transition-colors ${taken ? "text-mint hover:bg-mint/15" : "text-lab-muted/70 hover:bg-sun/20 hover:text-sun"} ${className}`}
     >
-      {taken ? "📷 foto ok" : "📷 tirar foto"}
+      <span className="relative">
+        <Icon d={I.camera} className="!h-4 !w-4" />
+        {taken ? <Icon d={I.check} className="absolute -bottom-1 -right-1.5 !h-2.5 !w-2.5 rounded-full bg-lab-card" /> : <span aria-hidden className="absolute -right-1 -top-0.5 h-1.5 w-1.5 rounded-full bg-sun" />}
+      </span>
     </button>
   );
 }
