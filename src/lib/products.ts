@@ -23559,6 +23559,57 @@ export const PRODUCTS: Product[] = [
     specs: ["22 x 10,1 x 2,4 cm","Pirâmide de 6,4 cm de aresta","Peças de 8 mm de espessura"],
     colors: ["vermelho"],
   },
+  // ── lote 53 (13/12/2026): 4 produtos — fotos são render do projeto 3D
+  {
+    slug: "placa-porta-maternidade-personalizada-com-nome",
+    name: "Placa porta maternidade personalizada com nome",
+    category: "personalizados",
+    art: "box",
+    price: 49.9,
+    short: "A plaquinha da porta da maternidade, com o nome do bebê.",
+    description:
+      "Placa de porta de maternidade em forma de nuvem, com \"Seja bem-vinda\" ou \"Seja bem-vindo\" e o nome do bebê em letra cursiva, em relevo branco com corações e estrelas. Feita com o nome que você escolher, em rosa, azul ou areia. Dois rasgos no alto para pendurar com fita de cetim na porta do quarto da maternidade; depois vira decoração do quarto do bebê. Fotos do projeto 3D da peça.",
+    specs: ["20,9 x 12,4 x 0,4 cm","Placa em forma de nuvem com a saudação e o nome em letra cursiva","Relevo branco com corações, estrelas e moldura"],
+    colors: ["rosa","azul","areia"],
+    badge: "Personalizado",
+    personalize: "Nome do bebê, se é menino ou menina e a cor (rosa, azul ou areia)",
+  },
+  {
+    slug: "placa-porta-maternidade-maria-cecilia",
+    name: "Placa porta maternidade \"Maria Cecília\"",
+    category: "personalizados",
+    art: "box",
+    price: 49.9,
+    short: "Seja bem-vinda, Maria Cecília.",
+    description:
+      "Placa de porta de maternidade em forma de nuvem, com \"Seja bem-vinda\" e o nome \"Maria Cecília\" em letra cursiva, em relevo branco com corações e estrelas. Dois rasgos no alto para pendurar com fita de cetim na porta do quarto da maternidade; depois vira decoração do quarto do bebê. Quer com outro nome ou para menino? Depois da compra, mande pelo chat o nome que quiser (até 2 palavras) e fazemos a placa com ele (\"Seja bem-vindo\" em azul para menino), no mesmo preço. Fotos do projeto 3D da peça.",
+    specs: ["22 x 14,8 x 0,4 cm","Placa em forma de nuvem com \"Seja bem-vinda\" e o nome em letra cursiva","Relevo branco com corações, estrelas e moldura"],
+    colors: ["rosa","areia","salvia"],
+  },
+  {
+    slug: "placa-porta-maternidade-isis",
+    name: "Placa porta maternidade \"Isis\"",
+    category: "personalizados",
+    art: "box",
+    price: 49.9,
+    short: "Seja bem-vinda, Isis.",
+    description:
+      "Placa de porta de maternidade em forma de nuvem, com \"Seja bem-vinda\" e o nome \"Isis\" em letra cursiva, em relevo branco com corações e estrelas. Dois rasgos no alto para pendurar com fita de cetim na porta do quarto da maternidade; depois vira decoração do quarto do bebê. Quer com outro nome ou para menino? Depois da compra, mande pelo chat o nome que quiser (até 2 palavras) e fazemos a placa com ele (\"Seja bem-vindo\" em azul para menino), no mesmo preço. Fotos do projeto 3D da peça.",
+    specs: ["20,9 x 12,4 x 0,4 cm","Placa em forma de nuvem com \"Seja bem-vinda\" e o nome em letra cursiva","Relevo branco com corações, estrelas e moldura"],
+    colors: ["rosa","areia","salvia"],
+  },
+  {
+    slug: "placa-porta-maternidade-heloisa",
+    name: "Placa porta maternidade \"Heloísa\"",
+    category: "personalizados",
+    art: "box",
+    price: 49.9,
+    short: "Seja bem-vinda, Heloísa.",
+    description:
+      "Placa de porta de maternidade em forma de nuvem, com \"Seja bem-vinda\" e o nome \"Heloísa\" em letra cursiva, em relevo branco com corações e estrelas. Dois rasgos no alto para pendurar com fita de cetim na porta do quarto da maternidade; depois vira decoração do quarto do bebê. Quer com outro nome ou para menino? Depois da compra, mande pelo chat o nome que quiser (até 2 palavras) e fazemos a placa com ele (\"Seja bem-vindo\" em azul para menino), no mesmo preço. Fotos do projeto 3D da peça.",
+    specs: ["21 x 12,4 x 0,4 cm","Placa em forma de nuvem com \"Seja bem-vinda\" e o nome em letra cursiva","Relevo branco com corações, estrelas e moldura"],
+    colors: ["rosa","areia","salvia"],
+  },
 ];
 
 export const getProduct = (slug: string) => PRODUCTS.find((p) => p.slug === slug);
