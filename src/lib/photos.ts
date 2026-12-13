@@ -1849,6 +1849,8 @@ export const PHOTOS: Record<string, string[]> = {
   "cortador-de-biscoito-pizza": ["/produtos/l51-cortador-de-biscoito-pizza-1.webp","/produtos/l51-cortador-de-biscoito-pizza-2.webp","/produtos/l51-cortador-de-biscoito-pizza-3.webp","/produtos/l51-cortador-de-biscoito-pizza-4.webp","/produtos/l51-cortador-de-biscoito-pizza-5.webp"],
   "cortador-de-biscoito-trator": ["/produtos/l51-cortador-de-biscoito-trator-1.webp","/produtos/l51-cortador-de-biscoito-trator-2.webp","/produtos/l51-cortador-de-biscoito-trator-3.webp","/produtos/l51-cortador-de-biscoito-trator-4.webp","/produtos/l51-cortador-de-biscoito-trator-5.webp"],
   "topo-de-bolo-deus-e-fiel-com-nome": ["/produtos/l52-topo-de-bolo-deus-e-fiel-com-nome-1.webp","/produtos/l52-topo-de-bolo-deus-e-fiel-com-nome-2.webp","/produtos/l52-topo-de-bolo-deus-e-fiel-com-nome-3.webp","/produtos/l52-topo-de-bolo-deus-e-fiel-com-nome-4.webp","/produtos/l52-topo-de-bolo-deus-e-fiel-com-nome-5.webp"],
+  "chaveiro-labirinto-com-tampa": ["/produtos/l50-chaveiro-labirinto-com-tampa-1.webp","/produtos/l50-chaveiro-labirinto-com-tampa-2.webp","/produtos/l50-chaveiro-labirinto-com-tampa-3.webp","/produtos/l50-chaveiro-labirinto-com-tampa-4.webp","/produtos/l50-chaveiro-labirinto-com-tampa-5.webp"],
+  "kit-3-desafios-de-bolso": ["/produtos/l50-kit-3-desafios-de-bolso-1.webp","/produtos/l50-kit-3-desafios-de-bolso-2.webp","/produtos/l50-kit-3-desafios-de-bolso-3.webp","/produtos/l50-kit-3-desafios-de-bolso-4.webp"],
 };
 
 export const photosOf = (slug: string) => PHOTOS[slug] ?? [];

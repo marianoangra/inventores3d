@@ -23534,6 +23534,31 @@ export const PRODUCTS: Product[] = [
     badge: "Personalizado",
     personalize: "Nome (até 10 letras)",
   },
+  // ── lote 50 (13/12/2026): 2 produtos — fotos são render do projeto 3D
+  {
+    slug: "chaveiro-labirinto-com-tampa",
+    name: "Chaveiro labirinto com tampa transparente",
+    category: "chaveiros",
+    art: "box",
+    price: 19.9,
+    short: "Um labirinto no chaveiro.",
+    description:
+      "Chaveiro com um labirinto 5 x 5 fechado por tampa transparente e a bolinha já dentro. Passatempo para a fila do banco e lembrancinha de aniversário diferente. Fotos do projeto 3D da peça.",
+    specs: ["3,9 x 4,9 x 0,9 cm","Bolinha já dentro","Tampa transparente de encaixe"],
+    colors: ["azul","vermelho","preto"],
+  },
+  {
+    slug: "kit-3-desafios-de-bolso",
+    name: "Kit 3 desafios de bolso (pirâmide, cruz e T)",
+    category: "fidget",
+    art: "box",
+    price: 39.9,
+    short: "Parecem fáceis. Não são.",
+    description:
+      "Três quebra-cabeças clássicos que parecem fáceis: monte a pirâmide com só 2 peças, forme um quadrado com as 4 peças da cruz e monte a letra T com 4 peças. Ótimo para a mesa do escritório e para o bar com os amigos. Fotos do projeto 3D da peça.",
+    specs: ["22 x 10,1 x 2,4 cm","Pirâmide de 6,4 cm de aresta","Peças de 8 mm de espessura"],
+    colors: ["vermelho"],
+  },
 ];
 
 export const getProduct = (slug: string) => PRODUCTS.find((p) => p.slug === slug);
