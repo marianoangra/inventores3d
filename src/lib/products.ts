@@ -12539,7 +12539,7 @@ export const PRODUCTS: Product[] = [
     name: "Cofrinho \"Meta 2027\"",
     category: "anonovo",
     art: "box",
-    price: 52.9,
+    price: 93.9,
     short: "A meta de 2027 guardada.",
     description:
       "Cofrinho quadrado de 7,2 x 9,4 cm com \"Meta 2027\" e estrelas em relevo dourado e tampa de encaixe com fenda pra nota e moeda. A tampa sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
