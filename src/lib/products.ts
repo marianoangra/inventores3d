@@ -23598,6 +23598,19 @@ export const PRODUCTS: Product[] = [
     specs: ["21 x 12,4 x 0,4 cm","Placa em forma de nuvem com \"Seja bem-vinda\" e o nome em letra cursiva","Relevo branco com corações, estrelas e moldura"],
     colors: ["rosa","areia","salvia"],
   },
+  // ── lote 50 (13/12/2026): 1 produtos — fotos são render do projeto 3D
+  {
+    slug: "chaveiro-labirinto",
+    name: "Chaveiro labirinto",
+    category: "chaveiros",
+    art: "box",
+    price: 19.9,
+    short: "Um labirinto no chaveiro.",
+    description:
+      "Chaveiro com um labirinto 5 x 5 em relevo branco, com entrada e saída. Percorra o caminho com a ponta do dedo ou da caneta. Passatempo para a fila do banco e lembrancinha de aniversário diferente. Fotos do projeto 3D da peça.",
+    specs: ["3,9 x 4,9 x 0,4 cm","Labirinto em relevo de outra cor","Furo para argola"],
+    colors: ["azul","vermelho","preto"],
+  },
 ];
 
 export const getProduct = (slug: string) => PRODUCTS.find((p) => p.slug === slug);

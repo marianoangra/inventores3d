@@ -1854,6 +1854,7 @@ export const PHOTOS: Record<string, string[]> = {
   "placa-porta-maternidade-maria-cecilia": ["/produtos/l53-placa-porta-maternidade-maria-cecilia-1.webp","/produtos/l53-placa-porta-maternidade-maria-cecilia-2.webp","/produtos/l53-placa-porta-maternidade-maria-cecilia-3.webp","/produtos/l53-placa-porta-maternidade-maria-cecilia-4.webp","/produtos/l53-placa-porta-maternidade-maria-cecilia-5.webp"],
   "placa-porta-maternidade-isis": ["/produtos/l53-placa-porta-maternidade-isis-1.webp","/produtos/l53-placa-porta-maternidade-isis-2.webp","/produtos/l53-placa-porta-maternidade-isis-3.webp","/produtos/l53-placa-porta-maternidade-isis-4.webp","/produtos/l53-placa-porta-maternidade-isis-5.webp"],
   "placa-porta-maternidade-heloisa": ["/produtos/l53-placa-porta-maternidade-heloisa-1.webp","/produtos/l53-placa-porta-maternidade-heloisa-2.webp","/produtos/l53-placa-porta-maternidade-heloisa-3.webp","/produtos/l53-placa-porta-maternidade-heloisa-4.webp","/produtos/l53-placa-porta-maternidade-heloisa-5.webp"],
+  "chaveiro-labirinto": ["/produtos/l50-chaveiro-labirinto-1.webp","/produtos/l50-chaveiro-labirinto-2.webp","/produtos/l50-chaveiro-labirinto-3.webp","/produtos/l50-chaveiro-labirinto-4.webp","/produtos/l50-chaveiro-labirinto-5.webp"],
 };
 
 export const photosOf = (slug: string) => PHOTOS[slug] ?? [];
