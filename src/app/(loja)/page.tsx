@@ -53,6 +53,7 @@ const CAT_ART: Record<string, { bg: string; photo?: string }> = {
   comercio: { bg: "#eef0f3", photo: "/produtos/l28-placa-sorria-voce-esta-sendo-filmado-1.webp" },
   incenso: { bg: "#f4efe6", photo: "/produtos/l27-suporte-incenso-presepio-1.webp" },
   catolico: { bg: "#e6f4fd", photo: "/produtos/l36-nossa-senhora-aparecida-de-mesa-com-base-1.webp" },
+  jogos: { bg: "#e6f4fd", photo: "/produtos/l50-labirinto-de-bolinha-redondo-1.webp" },
   natal: { bg: "#fdecee", photo: "/produtos/l2-kit-6-cortadores-natal-1.webp" },
   confeitaria: { bg: "#fff4d6", photo: "/produtos/l2-kit-4-cortadores-basicos-1.webp" },
   setup: { bg: "#eef0f3", photo: "/produtos/suporte-headset-1.webp" },

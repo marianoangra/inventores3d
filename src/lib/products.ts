@@ -16,7 +16,7 @@ export type Art =
   | "lamp"
   | "party";
 
-export type Category = "invencoes" | "articulados" | "fidget" | "chaveiros" | "kits" | "personalizados" | "setup" | "natal" | "confeitaria" | "carnaval" | "pascoa" | "escola" | "mulheres" | "incenso" | "anonovo" | "comercio" | "cozinha" | "catolico";
+export type Category = "invencoes" | "articulados" | "fidget" | "chaveiros" | "kits" | "personalizados" | "setup" | "natal" | "confeitaria" | "carnaval" | "pascoa" | "escola" | "mulheres" | "incenso" | "anonovo" | "comercio" | "cozinha" | "catolico" | "jogos";
 
 export const CATEGORIES: { id: Category; label: string; desc: string }[] = [
   { id: "invencoes", label: "Invenções", desc: "Criações nossas que você não acha em loja" },
@@ -27,6 +27,7 @@ export const CATEGORIES: { id: Category; label: string; desc: string }[] = [
   { id: "anonovo", label: "Réveillon", desc: "Cortadores, topos, tiaras e lembrancinhas pra virada de 2027" },
   { id: "incenso", label: "Suportes de Incenso", desc: "Canoas, pratos e figuras que aparam a cinza: fé, Natal, Carnaval e casa" },
   { id: "catolico", label: "Fé Católica", desc: "Imagens, oratórios, porta-terços, placas e lembrancinhas pra casa e pra igreja" },
+  { id: "jogos", label: "Jogos & Desafios", desc: "Labirintos, quebra-cabeças, jogos de tabuleiro e de mesa pra família toda" },
   { id: "natal", label: "Natal", desc: "Cortadores, enfeites e lembranças de Natal" },
   { id: "articulados", label: "Articulados", desc: "Bichos que mexem cada junta" },
   { id: "fidget", label: "Fidget & Antiestresse", desc: "Pra mão que não para quieta" },
