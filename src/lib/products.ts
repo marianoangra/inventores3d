@@ -23536,18 +23536,6 @@ export const PRODUCTS: Product[] = [
   },
   // ── lote 50 (13/12/2026): 2 produtos — fotos são render do projeto 3D
   {
-    slug: "chaveiro-labirinto-com-tampa",
-    name: "Chaveiro labirinto com tampa transparente",
-    category: "chaveiros",
-    art: "box",
-    price: 19.9,
-    short: "Um labirinto no chaveiro.",
-    description:
-      "Chaveiro com um labirinto 5 x 5 fechado por tampa transparente e a bolinha já dentro. Passatempo para a fila do banco e lembrancinha de aniversário diferente. Fotos do projeto 3D da peça.",
-    specs: ["3,9 x 4,9 x 0,9 cm","Bolinha já dentro","Tampa transparente de encaixe"],
-    colors: ["azul","vermelho","preto"],
-  },
-  {
     slug: "kit-3-desafios-de-bolso",
     name: "Kit 3 desafios de bolso (pirâmide, cruz e T)",
     category: "fidget",
