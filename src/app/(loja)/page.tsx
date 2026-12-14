@@ -64,7 +64,6 @@ export default function Home() {
     .map((slug) => PRODUCTS.find((p) => p.slug === slug))
     .filter((p): p is (typeof PRODUCTS)[number] => !!p);
   const fotoReal = (slug: string) => REAIS.find((r) => r.slug === slug)?.src ?? photosOf(slug).find((f) => f.includes("/real-"));
-  const inv = PRODUCTS.filter((p) => p.category === "invencoes");
   return (
     <>
       {/* HERO */}
@@ -88,9 +87,8 @@ export default function Home() {
                 <IconGift size={18} /> <span className="sm:hidden">Loja toda</span><span className="hidden sm:inline">Ver a loja toda</span>
               </Link>
             </div>
-            <dl className="hidden sm:grid grid-cols-3 gap-3 mt-10 max-w-md">
+            <dl className="hidden sm:grid grid-cols-2 gap-3 mt-10 max-w-xs">
               {[
-                [String(inv.length), "invenções da casa"],
                 [`${STORE.productionDays} dias`, "pra ficar pronto"],
                 [`${Math.round(STORE.pixDiscount * 100)}%`, "off no Pix"],
               ].map(([n, l]) => (
