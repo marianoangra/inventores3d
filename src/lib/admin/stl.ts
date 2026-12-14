@@ -2,7 +2,9 @@ import "server-only";
 import { createHmac, timingSafeEqual } from "node:crypto";
 import index from "@/data/stl-index.json";
 import mlListings from "@/data/ml-listings.json";
-import { getProduct, PRODUCTS } from "@/lib/products";
+import { ALL_PRODUCTS as PRODUCTS } from "@/lib/products";
+
+const getProduct = (slug: string) => PRODUCTS.find((p) => p.slug === slug);
 import { STORE } from "@/lib/config";
 import { listingRef, matchProduct } from "./fila";
 

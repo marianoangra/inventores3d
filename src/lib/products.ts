@@ -10548,7 +10548,8 @@ const PRODUCTS_A: Product[] = [
   },
 ];
 
-export const PRODUCTS: Product[] = [
+// catálogo completo (inclui os ocultos): usado pelo /admin e pela fila de impressão
+export const ALL_PRODUCTS: Product[] = [
   ...PRODUCTS_A,
   // ── lote 25 (02/12/2026): 50 produtos — fotos são render do projeto 3D
   {
@@ -25803,6 +25804,11 @@ export const PRODUCTS: Product[] = [
     colors: ["vermelho","azul","dourado"],
   },
 ];
+
+// fora da loja (site, sitemap, feed), mas continuam no /admin: impressão longa demais pro preço (14/12/2026)
+export const HIDDEN_SLUGS = new Set(["cepo-facas-universal", "jogo-de-damas"]);
+
+export const PRODUCTS: Product[] = ALL_PRODUCTS.filter((p) => !HIDDEN_SLUGS.has(p.slug));
 
 export const getProduct = (slug: string) => PRODUCTS.find((p) => p.slug === slug);
 export const colorOf = (id: string) => COLORS[id] ?? COLORS.galaxy;

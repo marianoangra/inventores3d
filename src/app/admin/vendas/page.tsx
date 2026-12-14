@@ -4,7 +4,7 @@ import ActionForm from "@/components/lab/ActionForm";
 import { card, Field, int, Select } from "@/components/admin/fields";
 import { listParts } from "@/lib/lab/parts-data";
 import { todayBR } from "@/lib/lab/results";
-import { PRODUCTS } from "@/lib/products";
+import { ALL_PRODUCTS as PRODUCTS } from "@/lib/products";
 import { STORE, brl } from "@/lib/config";
 import { SALES_CHANNEL_DOT, SALES_CHANNEL_LABEL, SALES_CHANNELS, salesChannel, summarize } from "@/lib/admin/channels";
 import { daysAgo, listPartners, listSales, listWaOrders, type WaOrder, requireOwner } from "@/lib/admin/data";

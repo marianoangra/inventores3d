@@ -3,7 +3,7 @@ import Link from "next/link";
 import { listParts } from "@/lib/lab/parts-data";
 import { todayBR } from "@/lib/lab/results";
 import { fmtMinutes } from "@/lib/lab/production";
-import { PRODUCTS } from "@/lib/products";
+import { ALL_PRODUCTS as PRODUCTS } from "@/lib/products";
 import { SALES_CHANNEL_DOT, SALES_CHANNEL_LABEL, SALES_CHANNEL_SHORT, SALES_CHANNELS, salesChannel } from "@/lib/admin/channels";
 import { byDue, mlLinks, photoKey, urgency, urgencyLabel } from "@/lib/admin/fila";
 import { daysAgo, listPhotoKeys, listQueue, requireOwner } from "@/lib/admin/data";
