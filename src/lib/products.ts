@@ -26367,7 +26367,7 @@ export const ALL_PRODUCTS: Product[] = [
 ];
 
 // fora da loja (site, sitemap, feed), mas continuam no /admin: impressão longa demais pro preço (14/12/2026)
-export const HIDDEN_SLUGS = new Set(["cepo-facas-universal", "jogo-de-damas"]);
+export const HIDDEN_SLUGS = new Set(["cepo-facas-universal", "jogo-de-damas", "escultura-espiral-dupla"]);
 
 export const PRODUCTS: Product[] = ALL_PRODUCTS.filter((p) => !HIDDEN_SLUGS.has(p.slug));
 
