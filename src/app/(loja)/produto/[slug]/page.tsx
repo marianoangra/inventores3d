@@ -12,13 +12,25 @@ export function generateStaticParams() {
   return PRODUCTS.map((p) => ({ slug: p.slug }));
 }
 
+// meta description: não repete o "short" quando a descrição já começa com ele; corta em palavra inteira (≤ 158)
+function metaDescricao(short: string, description: string) {
+  const norm = (s: string) => s.trim().replace(/[.!…\s]+$/, "").toLowerCase();
+  const base = norm(description).startsWith(norm(short)) || norm(short).startsWith(norm(description)) ? (description.length >= short.length ? description : short) : `${short} ${description}`;
+  const t = base.replace(/\s+/g, " ").trim();
+  if (t.length <= 158) return t;
+  const cut = t.slice(0, 157);
+  const fim = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("; "));
+  if (fim >= 90) return cut.slice(0, fim + 1).replace(/;$/, ".");
+  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:\-–—]+$/, "") + "…";
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const p = getProduct(slug);
   if (!p) return {};
   return {
     title: p.name,
-    description: `${p.short} ${p.description}`.slice(0, 160),
+    description: metaDescricao(p.short, p.description),
     alternates: { canonical: `/produto/${p.slug}` },
     // a imagem mora fora do route group (loja) para manter a URL /produto/<slug>/opengraph-image
     openGraph: { type: "website", locale: "pt_BR", siteName: STORE.name, url: STORE.url, images: [{ url: `/produto/${p.slug}/opengraph-image`, width: 1200, height: 630, type: "image/png" }] },

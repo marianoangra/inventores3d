@@ -256,7 +256,7 @@ function Acc({ title, children, open }: { title: string; children: React.ReactNo
   return (
     <details open={open} className="group">
       <summary className="cursor-pointer list-none flex items-center justify-between py-4 font-semibold">
-        {title}
+        <h2 className="text-base font-semibold">{title}</h2>
         <IconChevron size={18} className="text-muted group-open:rotate-180 transition" />
       </summary>
       <div className="pb-5 text-sm text-ink/80">{children}</div>

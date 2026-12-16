@@ -55,9 +55,9 @@ export default function CartDrawer() {
         className={`absolute right-0 top-0 h-full w-full sm:max-w-[440px] bg-paper shadow-2xl flex flex-col transition-transform duration-300 ease-out ${open ? "translate-x-0" : "translate-x-full"}`}
       >
         <div className="flex items-center justify-between px-5 h-16 border-b border-line">
-          <h2 className="font-display text-xl font-bold flex items-center gap-2">
+          <p className="font-display text-xl font-bold flex items-center gap-2">
             Sacola <span className="text-muted text-base font-medium">({items.reduce((s, i) => s + i.qty, 0)})</span>
-          </h2>
+          </p>
           <button onClick={() => setOpen(false)} className="grid place-items-center w-10 h-10 rounded-full hover:bg-black/5" aria-label="Fechar sacola">
             <IconX />
           </button>

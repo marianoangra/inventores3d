@@ -4,6 +4,7 @@ import { STORE, brl } from "@/lib/config";
 
 export const metadata: Metadata = {
   title: "Como funciona, trocas e privacidade",
+  description: "Como comprar na Inventores 3D: prazo de produção, frete pra todo o Brasil, trocas e devoluções, reimpressão grátis em caso de defeito e privacidade dos seus dados.",
   alternates: { canonical: "/sobre" },
 };
 

@@ -6,8 +6,8 @@ import { PRODUCTS, CATEGORIES } from "@/lib/products";
 import Catalog from "./Catalog";
 
 export const metadata: Metadata = {
-  title: "Produtos",
-  description: "Invenções próprias, brinquedos articulados, fidgets, chaveiros, personalizados e kits de festa impressos em 3D sob encomenda.",
+  title: "Presentes e peças impressas em 3D: mais de 2.000 modelos",
+  description: "Placas com nome, topos de bolo, cortadores, chaveiros, artigos católicos, brinquedos articulados e kits de festa impressos em 3D sob encomenda.",
   alternates: { canonical: "/produtos" },
 };
 

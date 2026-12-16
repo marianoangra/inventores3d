@@ -64,8 +64,14 @@ export default function Home() {
     .map((slug) => PRODUCTS.find((p) => p.slug === slug))
     .filter((p): p is (typeof PRODUCTS)[number] => !!p);
   const fotoReal = (slug: string) => REAIS.find((r) => r.slug === slug)?.src ?? photosOf(slug).find((f) => f.includes("/real-"));
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: FAQ.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+  };
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       {/* HERO */}
       <section className="mx-auto max-w-7xl px-4 sm:px-6 pt-6 sm:pt-10">
         <div className="grid lg:grid-cols-[1.05fr_1fr] gap-6 lg:gap-10 items-center">
