@@ -1609,8 +1609,8 @@ const PRODUCTS_A: Product[] = [
     price: 21.9,
     short: "8 identificadores de encaixe na haste da taça, cada um com um formato e uma cor.",
     description:
-      "8 identificadores de encaixe na haste da taça, cada um com um formato e uma cor: ninguém mais perde o copo na festa. Estrela, coração, flor, lua, nuvem, borboleta, hexágono e peixe. Fotos do projeto 3D da peça.",
-    specs: ["Encaixe pra haste de 8 a 11 mm","2,2 x 3,5 cm","Cores sortidas"],
+      "8 identificadores de encaixe na haste da taça, cada um com um formato e uma cor: ninguém mais perde o copo na festa. Estrela, coração, flor, lua, nuvem, borboleta, hexágono e peixe. Feitos pra taça de vinho de haste fina: o anel abre um pouco, encaixa com um clique e fica parado na haste. Fotos do projeto 3D da peça.",
+    specs: ["Pra taça de haste fina, de 5 a 6 mm (taça de vinho comum)","Não serve em haste grossa nem na borda do copo","2,2 x 3 cm","Cores sortidas"],
     colors: ["candy"],
   },
   {
