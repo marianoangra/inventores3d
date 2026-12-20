@@ -1555,6 +1555,16 @@ const COM_VIDEO_REAL = new Set<string>([
   "kit-10-estrelas-arvore-biscoito",
   "kit-2-placas-peca-aqui-e-retire-aqui",
   "escultura-no-trifolio",
+  "marcador-de-fatias-de-bolo-8-fatias",
+  "kit-10-marcadores-de-ponto-da-carne",
+  "par-de-castical-para-vela-palito",
+  "kit-8-etiquetas-para-potes-despensa",
+  "kit-10-palhetas-de-violao-com-nome",
+  "caixa-de-intencoes-de-oracao",
+  "kit-3-cortadores-ovais",
+  "kit-3-cortadores-retangulares-de-canto-vivo",
+  "chaveiro-de-mochila-com-nome-beatriz",
+  "kit-6-dados-grandes",
 ]);
 
 export const realVideoOf = (slug: string): string | null => (COM_VIDEO_REAL.has(slug) ? `/videos/real-${slug}.mp4` : null);
