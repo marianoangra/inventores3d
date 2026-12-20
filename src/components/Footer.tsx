@@ -62,7 +62,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-white/10">
         <p className="mx-auto max-w-7xl px-4 sm:px-6 py-6 text-xs text-white/60">
-          © {new Date().getFullYear()} {STORE.name} · Modelos originais ou com licença comercial · Pagamento via Pix ou cartão
+          © {new Date().getFullYear()} {STORE.name} · Modelos originais ou com licença comercial · Pagamento via Pix ou cartão · Criado por <a href="https://www.rafaelmariano.com.br/" target="_blank" rel="noopener" className="underline hover:text-white">Rafael Mariano</a>
         </p>
       </div>
     </footer>
