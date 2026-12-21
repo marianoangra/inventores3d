@@ -31712,6 +31712,7 @@ export const ALL_PRODUCTS: Product[] = [
 export const HIDDEN_SLUGS = new Set([
   "cepo-facas-universal",
   "jogo-de-damas",
+  "escultura-helice-de-dna-20-cm",
   "escultura-espiral-dupla",
   "arvore-natal-estrelas-empilhadas",
   "boneco-de-neve-porta-doces",
