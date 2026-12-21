@@ -12286,7 +12286,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit cortador e carimbo de biscoito taças brindando",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 14.9,
+    compareAt: 36.9,
     short: "O brinde no biscoito.",
     description:
       "Cortador em formato de duas taças brindando com estrelinhas e carimbo com as bolhas e o brilho das taças. O cortador tem o mesmo formato do carimbo: você corta e carimba sem precisar acertar a posição. O cabo encaixa atrás do carimbo. Fotos do projeto 3D da peça.",
@@ -12298,7 +12299,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit cortador e carimbo de biscoito relógio da meia-noite",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 14.9,
+    compareAt: 36.9,
     short: "A meia-noite no biscoito.",
     description:
       "Cortador em formato de relógio de bolso e carimbo com os 12 marcadores e os ponteiros na meia-noite. O cortador tem o mesmo formato do carimbo: você corta e carimba sem precisar acertar a posição. O cabo encaixa atrás do carimbo. Fotos do projeto 3D da peça.",
@@ -12310,7 +12312,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit cortador e carimbo de biscoito garrafa de espumante",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 14.9,
+    compareAt: 36.9,
     short: "O espumante no biscoito.",
     description:
       "Cortador em formato de garrafa de espumante e carimbo com o rótulo \"2027\" e o lacre. O cortador tem o mesmo formato do carimbo: você corta e carimba sem precisar acertar a posição. O cabo encaixa atrás do carimbo. Fotos do projeto 3D da peça.",
@@ -12322,7 +12325,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit cortador e carimbo de biscoito fogos de artifício",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 16.9,
+    compareAt: 36.9,
     short: "Os fogos da virada no biscoito.",
     description:
       "Cortador em formato de estouro de fogos e carimbo com os raios e as faíscas. O cortador tem o mesmo formato do carimbo: você corta e carimba sem precisar acertar a posição. O cabo encaixa atrás do carimbo. Fotos do projeto 3D da peça.",
@@ -12334,7 +12338,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Carimbo para biscoito \"Saúde!\"",
     category: "anonovo",
     art: "box",
-    price: 26.9,
+    price: 14.9,
+    compareAt: 26.9,
     short: "Saúde! no biscoito.",
     description:
       "Carimbo redondo com cabo que marca duas taças brindando, \"Saúde!\" em letra cursiva e estrelas. O texto é espelhado no carimbo pra sair certo na massa. O cabo encaixa atrás do carimbo. Fotos do projeto 3D da peça.",
@@ -12346,7 +12351,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Carimbo para biscoito \"Adeus 2026, Olá 2027\"",
     category: "anonovo",
     art: "box",
-    price: 26.9,
+    price: 14.9,
+    compareAt: 26.9,
     short: "Tchau 2026, oi 2027.",
     description:
       "Carimbo redondo com cabo que marca \"Adeus 2026\" e \"Olá 2027\" em letra cursiva e três estrelas. O texto é espelhado no carimbo pra sair certo na massa. O cabo encaixa atrás do carimbo. Fotos do projeto 3D da peça.",
@@ -12358,7 +12364,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit 4 cortadores de Réveillon",
     category: "anonovo",
     art: "box",
-    price: 39.9,
+    price: 15.9,
+    compareAt: 39.9,
     short: "Taça, garrafa, relógio e estrela.",
     description:
       "4 cortadores de Réveillon: taça, garrafa de espumante, relógio e estrela. Com aba pra apoiar o dedo e fio fino que corta a massa limpo. Fotos do projeto 3D da peça.",
@@ -12370,7 +12377,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit cortadores de número \"2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 18.9,
+    compareAt: 36.9,
     short: "O 2027 em biscoito.",
     description:
       "Cortadores dos números 2, 0, 2 e 7 pra montar \"2027\" em biscoito, pasta americana e bolo. Com aba pra apoiar o dedo. Fotos do projeto 3D da peça.",
@@ -12382,7 +12390,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit 12 toppers de doces de Réveillon",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 14.9,
+    compareAt: 36.9,
     short: "A virada na mesa de doces.",
     description:
       "12 toppers de taça, relógio e \"2027\", com o desenho em relevo e haste de 4 cm pra espetar em brigadeiro, cupcake e docinho. Fotos do projeto 3D da peça.",
@@ -12394,7 +12403,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Topo de bolo \"Bem-vindo 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 14.9,
+    compareAt: 36.9,
     short: "Bem-vindo, 2027.",
     description:
       "Topo de bolo com \"Bem-vindo\" em letra cursiva, \"2027\" e dois fogos de artifício em relevo branco. Duas hastes pra espetar. Fotos do projeto 3D da peça.",
@@ -12406,7 +12416,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Topo de bolo \"Saúde!\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 14.9,
+    compareAt: 36.9,
     short: "O brinde no bolo.",
     description:
       "Topo de bolo com duas taças brindando e \"Saúde!\" em letra cursiva em relevo branco. Duas hastes pra espetar. Fotos do projeto 3D da peça.",
@@ -12418,7 +12429,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Topo de bolo \"Réveillon da Família\" com sobrenome",
     category: "anonovo",
     art: "box",
-    price: 44.9,
+    price: 14.9,
+    compareAt: 44.9,
     short: "O Réveillon da família.",
     description:
       "Topo de bolo com uma estrela, \"Réveillon da Família\" e o sobrenome em letra cursiva em relevo dourado. Duas hastes pra espetar. Fotos do projeto 3D da peça.",
@@ -12432,7 +12444,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit 6 marcadores de taça de Réveillon",
     category: "anonovo",
     art: "box",
-    price: 31.9,
+    price: 14.9,
+    compareAt: 31.9,
     short: "Cada um com a sua taça.",
     description:
       "6 marcadores que encaixam na haste da taça, cada um com um desenho e uma cor: relógio, estrela, taça, garrafa, fogos e o número 7. Ninguém troca de taça na virada. Fotos do projeto 3D da peça.",
@@ -12444,7 +12457,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit 6 tags de gargalo \"Feliz 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 20.9,
+    compareAt: 36.9,
     short: "A garrafa da virada decorada.",
     description:
       "6 tags com anel de 3,3 cm pra encaixar no gargalo da garrafa de espumante ou vinho, com \"Feliz 2027\" em relevo. Presente de fim de ano e mesa da virada. Fotos do projeto 3D da peça.",
@@ -12456,7 +12470,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit 6 porta-copos de Réveillon",
     category: "anonovo",
     art: "box",
-    price: 89.9,
+    price: 59.9,
+    compareAt: 89.9,
     short: "A mesa da virada.",
     description:
       "6 porta-copos redondos de 9,6 cm em 6 cores com taças, relógio, garrafa, fogos, taça e \"2027\" em relevo branco. Fotos do projeto 3D da peça.",
@@ -12468,7 +12483,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Letreiro de mesa \"2027\"",
     category: "anonovo",
     art: "box",
-    price: 44.9,
+    price: 21.9,
+    compareAt: 44.9,
     short: "2027 em pé na mesa.",
     description:
       "\"2027\" em números de 5 cm em pé numa base azul. Pra mesa da ceia, buffet e foto da virada. Fotos do projeto 3D da peça.",
@@ -12480,7 +12496,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Letreiro de mesa \"Feliz Ano Novo\"",
     category: "anonovo",
     art: "box",
-    price: 44.9,
+    price: 18.9,
+    compareAt: 44.9,
     short: "Feliz Ano Novo na mesa.",
     description:
       "\"Feliz Ano Novo\" em letra cursiva de 19 cm em pé numa base branca. Pra mesa da ceia, buffet e vitrine. Fotos do projeto 3D da peça.",
@@ -12492,7 +12509,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Placa de porta \"Feliz 2027!\"",
     category: "anonovo",
     art: "box",
-    price: 49.9,
+    price: 30.9,
+    compareAt: 49.9,
     short: "O Ano Novo já na porta.",
     description:
       "Placa de 19 cm com \"Feliz 2027!\", fogos e estrelas em relevo dourado. Dois furos pra pendurar com fita. Fotos do projeto 3D da peça.",
@@ -12504,7 +12522,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Placa decorativa \"Adeus 2026, olá 2027!\"",
     category: "anonovo",
     art: "box",
-    price: 49.9,
+    price: 31.9,
+    compareAt: 49.9,
     short: "A placa da foto da virada.",
     description:
       "Placa de 20 cm com \"Adeus 2026, olá 2027!\" em letra cursiva e taças brindando em relevo dourado. Dois furos pra pendurar com fita. Boa pra foto da virada. Fotos do projeto 3D da peça.",
@@ -12516,7 +12535,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit 6 enfeites de Réveillon para pendurar",
     category: "anonovo",
     art: "box",
-    price: 44.9,
+    price: 16.9,
+    compareAt: 44.9,
     short: "A festa pendurada.",
     description:
       "6 enfeites planos com argola pra fita: 2 estrelas, relógio, taça, fogos e garrafa, com o desenho em relevo. Pra varal, cortina e teto da festa. Fotos do projeto 3D da peça.",
@@ -12528,7 +12548,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Porta-retrato \"Réveillon 2027\" 10x15",
     category: "anonovo",
     art: "box",
-    price: 74.9,
+    price: 46.9,
+    compareAt: 74.9,
     short: "A foto da virada na estante.",
     description:
       "Porta-retrato pra foto 10x15 deitada, com \"Réveillon 2027\" e estrelas em relevo dourado. A foto fica entre a frente e o fundo, presos por pinos, e o conjunto encaixa em pé na base. Fotos do projeto 3D da peça.",
@@ -12540,7 +12561,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Meta 2027\"",
     category: "anonovo",
     art: "box",
-    price: 93.9,
+    price: 41.9,
+    compareAt: 93.9,
     short: "A meta de 2027 guardada.",
     description:
       "Cofrinho quadrado de 7,2 x 9,4 cm com \"Meta 2027\" e estrelas em relevo dourado e tampa de encaixe com fenda pra nota e moeda. A tampa sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -12552,7 +12574,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit 3 potinhos da sorte com tampa",
     category: "anonovo",
     art: "box",
-    price: 46.9,
+    price: 37.9,
+    compareAt: 46.9,
     short: "A sorte de 2027 guardada.",
     description:
       "3 potinhos de 5,2 cm com tampa pra tradição da virada: lentilha, sementes de romã e uvas. Cada tampa tem o nome e o desenho em relevo branco. Fotos do projeto 3D da peça.",
@@ -12564,7 +12587,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Chaveiro \"2027\"",
     category: "anonovo",
     art: "box",
-    price: 16.9,
+    price: 14.9,
+    compareAt: 16.9,
     short: "2027 no chaveiro.",
     description:
       "Chaveiro com \"2027\" e uma estrela em relevo azul. Pra começar o ano com chave nova. Fotos do projeto 3D da peça.",
@@ -12576,7 +12600,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit 20 chaveiros \"Feliz 2027\"",
     category: "anonovo",
     art: "box",
-    price: 161.9,
+    price: 78.9,
+    compareAt: 161.9,
     short: "A lembrancinha da virada.",
     description:
       "20 chaveiros de 5 cm com \"Feliz 2027\" em relevo, em 5 cores. Lembrancinha de fim de ano pra família, igreja e clientes. Fotos do projeto 3D da peça.",
@@ -12588,7 +12613,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit 30 chaveiros \"Feliz 2027\" com nome",
     category: "anonovo",
     art: "box",
-    price: 221.9,
+    price: 123.9,
+    compareAt: 221.9,
     short: "O brinde de fim de ano da empresa.",
     description:
       "30 chaveiros de 5,6 cm com \"Feliz 2027\" e o nome da empresa, loja ou família em relevo. Brinde de fim de ano pra clientes e equipe. Fotos do projeto 3D da peça.",
@@ -12616,7 +12642,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit 10 marcadores de página \"Feliz 2027\"",
     category: "anonovo",
     art: "box",
-    price: 61.9,
+    price: 46.9,
+    compareAt: 61.9,
     short: "Começa o ano com leitura.",
     description:
       "10 marcadores de 13 cm em 5 cores com uma estrela e \"Feliz 2027\" em letra cursiva em relevo. Lembrancinha de fim de ano pra igreja, escola e equipe. Fotos do projeto 3D da peça.",
@@ -12628,7 +12655,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Tiara \"2027\" com estrelas",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 14.9,
+    compareAt: 36.9,
     short: "O 2027 na cabeça.",
     description:
       "Tiara com \"2027\" e duas estrelas no alto, com os números em relevo azul. Pra festa de Réveillon, virada e fotos da meia-noite. Fotos do projeto 3D da peça.",
@@ -12640,7 +12668,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Tiara \"Feliz Ano Novo\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 14.9,
+    compareAt: 36.9,
     short: "Feliz Ano Novo na festa.",
     description:
       "Tiara com \"Feliz Ano Novo\" em letra cursiva no alto, em relevo dourado. Pra festa de Réveillon, virada e fotos da meia-noite. Fotos do projeto 3D da peça.",
@@ -22584,7 +22613,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Quadro de metas 2027 com 12 fichas",
     category: "anonovo",
     art: "box",
-    price: 86.9,
+    price: 56.9,
+    compareAt: 86.9,
     short: "Uma ficha virada por meta cumprida.",
     description:
       "Quadro de parede de 15 x 20,6 cm com 12 casas, uma por mês, e 12 fichas com o nome do mês. Cumpriu a meta do mês? Vire a ficha: atrás dela tem um ✓ gravado. É um jeito visual de acompanhar o ano. Fotos do projeto 3D da peça.",
@@ -22596,7 +22626,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit 6 chaveiros 2027 com nome",
     category: "anonovo",
     art: "box",
-    price: 44.9,
+    price: 31.9,
+    compareAt: 44.9,
     short: "Uma lembrancinha com nome pra cada um.",
     description:
       "Seis chaveiros com o nome de cada pessoa e \"2027\" embaixo: lembrancinha da ceia da família, da festa da empresa ou do amigo secreto. Cada chaveiro sai com um nome diferente. Fotos do projeto 3D da peça.",
@@ -22610,7 +22641,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Kit 6 argolas de guardanapo estrela",
     category: "anonovo",
     art: "box",
-    price: 39.9,
+    price: 28.9,
+    compareAt: 39.9,
     short: "Mesa posta de Réveillon.",
     description:
       "Seis argolas de guardanapo com uma estrela dourada saltada: a mesa da ceia de Réveillon fica arrumada sem esforço. Servem também para o Natal e para qualquer jantar especial. Fotos do projeto 3D da peça.",
@@ -27833,7 +27865,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Viagem 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: a viagem dos sonhos.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Viagem 2027\" e o desenho em relevo branco na frente, pra deixar à vista e lembrar todo dia da meta: a viagem dos sonhos. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -27845,7 +27878,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Casa Própria 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: a entrada da casa própria.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Casa Própria 2027\" e o desenho em relevo dourado na frente, pra deixar à vista e lembrar todo dia da meta: a entrada da casa própria. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -27857,7 +27891,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Carro Novo 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: o carro novo.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Carro Novo 2027\" e o desenho em relevo branco na frente, pra deixar à vista e lembrar todo dia da meta: o carro novo. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -27869,7 +27904,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Casamento 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: o casamento.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Casamento 2027\" e o desenho em relevo dourado na frente, pra deixar à vista e lembrar todo dia da meta: o casamento. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -27881,7 +27917,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Reserva de Emergência\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: a reserva de emergência.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Reserva de Emergência\" e o desenho em relevo dourado na frente, pra deixar à vista e lembrar todo dia da meta: a reserva de emergência. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -27893,7 +27930,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Férias 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: as férias.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Férias 2027\" e o desenho em relevo branco na frente, pra deixar à vista e lembrar todo dia da meta: as férias. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -27905,7 +27943,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Moto Nova 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: a moto nova.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Moto Nova 2027\" e o desenho em relevo amarelo na frente, pra deixar à vista e lembrar todo dia da meta: a moto nova. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -27917,7 +27956,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Celular Novo 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: o celular novo.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Celular Novo 2027\" e o desenho em relevo branco na frente, pra deixar à vista e lembrar todo dia da meta: o celular novo. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -27929,7 +27969,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Faculdade 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: a faculdade.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Faculdade 2027\" e o desenho em relevo dourado na frente, pra deixar à vista e lembrar todo dia da meta: a faculdade. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -27941,7 +27982,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Intercâmbio 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: o intercâmbio.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Intercâmbio 2027\" e o desenho em relevo amarelo na frente, pra deixar à vista e lembrar todo dia da meta: o intercâmbio. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -27953,7 +27995,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Reforma 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: a reforma da casa.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Reforma 2027\" e o desenho em relevo cinza-escuro na frente, pra deixar à vista e lembrar todo dia da meta: a reforma da casa. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -27965,7 +28008,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Festa de 15 Anos\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: a festa de 15 anos.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Festa de 15 Anos\" e o desenho em relevo branco na frente, pra deixar à vista e lembrar todo dia da meta: a festa de 15 anos. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -27977,7 +28021,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Bebê a Caminho\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: o enxoval do bebê.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Bebê a Caminho\" e o desenho em relevo branco na frente, pra deixar à vista e lembrar todo dia da meta: o enxoval do bebê. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -27989,7 +28034,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Natal 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: os presentes do Natal de 2027.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Natal 2027\" e o desenho em relevo dourado na frente, pra deixar à vista e lembrar todo dia da meta: os presentes do Natal de 2027. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -28001,7 +28047,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Dívida Zero 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: pagar as dívidas.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Dívida Zero 2027\" e o desenho em relevo branco na frente, pra deixar à vista e lembrar todo dia da meta: pagar as dívidas. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -28013,7 +28060,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Meu Primeiro Milhão\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: o primeiro milhão (começando pela primeira nota).",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Meu Primeiro Milhão\" e o desenho em relevo dourado na frente, pra deixar à vista e lembrar todo dia da meta: o primeiro milhão (começando pela primeira nota). A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -28025,7 +28073,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Ingresso do Show 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: o ingresso do show.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Show 2027\" e o desenho em relevo rosa na frente, pra deixar à vista e lembrar todo dia da meta: o ingresso do show. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -28037,7 +28086,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Videogame 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: o videogame novo.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Videogame 2027\" e o desenho em relevo verde na frente, pra deixar à vista e lembrar todo dia da meta: o videogame novo. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -28049,7 +28099,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Bicicleta 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: a bicicleta.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Bicicleta 2027\" e o desenho em relevo branco na frente, pra deixar à vista e lembrar todo dia da meta: a bicicleta. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -28061,7 +28112,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Meu Pet 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: o pet (ração, vacina e banho).",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Meu Pet 2027\" e o desenho em relevo branco na frente, pra deixar à vista e lembrar todo dia da meta: o pet (ração, vacina e banho). A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -28073,7 +28125,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Lua de Mel 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: a lua de mel.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Lua de Mel 2027\" e o desenho em relevo branco na frente, pra deixar à vista e lembrar todo dia da meta: a lua de mel. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -28085,7 +28138,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Violão Novo 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: o violão novo.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Violão Novo 2027\" e o desenho em relevo cinza-escuro na frente, pra deixar à vista e lembrar todo dia da meta: o violão novo. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -28097,7 +28151,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Minha CNH 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: a carteira de motorista (CNH).",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Minha CNH 2027\" e o desenho em relevo branco na frente, pra deixar à vista e lembrar todo dia da meta: a carteira de motorista (CNH). A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -28109,7 +28164,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Academia 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: a mensalidade da academia.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Academia 2027\" e o desenho em relevo laranja na frente, pra deixar à vista e lembrar todo dia da meta: a mensalidade da academia. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -28121,7 +28177,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Notebook Novo 2027\"",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: o notebook novo.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Notebook 2027\" e o desenho em relevo branco na frente, pra deixar à vista e lembrar todo dia da meta: o notebook novo. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Fotos do projeto 3D da peça.",
@@ -28133,7 +28190,8 @@ export const ALL_PRODUCTS: Product[] = [
     name: "Cofrinho \"Meta 2027\" com nome",
     category: "anonovo",
     art: "box",
-    price: 36.9,
+    price: 24.9,
+    compareAt: 36.9,
     short: "A meta à vista: a meta de 2027.",
     description:
       "Cofrinho quadrado de 6,4 x 6,4 x 8,2 cm com \"Meta 2027 Ana Clara\" e o desenho em relevo dourado na frente, pra deixar à vista e lembrar todo dia da meta: a meta de 2027. A tampa encaixa por cima, tem fenda pra moeda e nota dobrada e sai pra tirar o dinheiro. Embaixo de \"Meta 2027\" vai o nome que você mandar. Fotos do projeto 3D da peça.",
