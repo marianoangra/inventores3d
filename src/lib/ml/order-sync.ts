@@ -50,6 +50,13 @@ export async function syncMlOrder(orderId: number): Promise<SyncResult> {
     return { result: "ignorado", detail: `Ainda não pago (${o.status}).` };
   }
 
+  // vendas de antes da conexão (22/12/2026 16h11) já foram lançadas à mão na fila: só marca, não duplica
+  const desde = Date.parse(process.env.ML_SYNC_DESDE || "2026-12-22T19:11:00Z");
+  if (!existing?.processed_at && Date.parse(o.date_created) < desde) {
+    await db.from("ml_orders").upsert({ ml_order_id: o.id, status: o.status, total, buyer: o.buyer?.nickname ?? null, processed_at: now(), updated_at: now() });
+    return { result: "ja_lancado", detail: "Venda anterior à conexão (já lançada à mão)." };
+  }
+
   // trava: só um processo lança o pedido (notificações repetidas chegam juntas)
   const base = { ml_order_id: o.id, status: o.status, total, buyer: o.buyer?.nickname ?? null, processed_at: now(), updated_at: now() };
   const ins = await db.from("ml_orders").insert(base);
