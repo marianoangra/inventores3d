@@ -22,7 +22,7 @@ export default function AdminNav({ badges }: { badges: Record<string, number> })
           key={href}
           href={href}
           aria-current={active(href) ? "page" : undefined}
-          className={`shrink-0 border-b-[3px] px-3 pb-3 pt-2 text-[15px] font-semibold transition-colors ${active(href) ? "border-brand text-lab-text" : "border-transparent text-lab-muted hover:text-lab-text"}`}
+          className={`shrink-0 border-b-[3px] px-3 pb-3 pt-2 text-[15px] font-semibold transition-colors ${active(href) ? "border-brand text-black" : "border-transparent text-black/55 hover:text-black"}`}
         >
           {label}
           {badges[href] > 0 && <span className="ml-1.5 rounded-full bg-coral px-1.5 py-0.5 text-[11px] font-bold text-white tabular-nums">{badges[href]}</span>}
