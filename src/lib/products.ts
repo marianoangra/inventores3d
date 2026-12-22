@@ -17651,7 +17651,7 @@ export const ALL_PRODUCTS: Product[] = [
     short: "Nunca mais meia sem par.",
     description:
       "Seis discos em flor com o miolo cortado em estrela: passe as pontas do par de meias pelo meio e elas ficam juntas na máquina, no varal e na gaveta. Acabou a meia sem par. Fotos do projeto 3D da peça.",
-    specs: ["4,2 x 4,2 x 0,1 cm","4,2 cm de diâmetro","Pra meias finas e médias"],
+    specs: ["4,2 x 4,2 x 0,14 cm","4,2 cm de diâmetro","Pra meias finas e médias"],
     colors: ["vermelho","azul","amarelo","floresta"],
   },
   {
