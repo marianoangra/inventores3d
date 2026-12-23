@@ -68,7 +68,7 @@ beforeEach(() => {
   order = {
     id: 2000000000001,
     status: "paid",
-    date_created: "2026-11-20T10:00:00.000-03:00",
+    date_created: "2026-12-23T10:00:00.000-03:00",
     buyer: { nickname: "FULANO" },
     order_items: [{ item: { id: "MLB111", title: "Suporte Para Headset Gamer" }, quantity: 2, unit_price: 59.9, sale_fee: 8.39 }],
   };
@@ -80,8 +80,8 @@ describe("syncMlOrder", () => {
     const r = await syncMlOrder(order.id);
     expect(r.result).toBe("lancado");
     expect(tables.sales).toHaveLength(1);
-    expect(tables.sales[0]).toMatchObject({ user_id: OWNER, part_id: "p1", channel: "ml", qty: 2, unit_price: 59.9, unit_fee: 8.39, unit_cost: 12, sold_on: "2026-11-20" });
-    expect(tables.production_jobs[0]).toMatchObject({ user_id: OWNER, sale_id: tables.sales[0].id, part_id: "p1", filament_id: "f1", qty: 2, print_minutes: 600, grams: 180, notes: "ML #2000000000001 — FULANO" });
+    expect(tables.sales[0]).toMatchObject({ user_id: OWNER, part_id: "p1", channel: "ml", qty: 2, unit_price: 59.9, unit_fee: 8.39, unit_cost: 12, sold_on: "2026-12-23" });
+    expect(tables.production_jobs[0]).toMatchObject({ user_id: OWNER, sale_id: tables.sales[0].id, part_id: "p1", filament_id: "f1", qty: 2, print_minutes: 600, grams: 180, notes: "ML #2000000000001 — FULANO · MLB-111" });
     expect(tables.ml_orders[0]).toMatchObject({ processed_at: expect.any(String), job_ids: [tables.production_jobs[0].id] });
   });
 

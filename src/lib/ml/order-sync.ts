@@ -2,6 +2,7 @@ import "server-only";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { toPart } from "@/lib/lab/parts-data";
 import { getProduct } from "@/lib/products";
+import mlListings from "@/data/ml-listings.json";
 import { mlFetch } from "./client";
 import { orderEntries, soldOnBR, type MlOrder, type PartLite } from "./orders";
 
@@ -23,6 +24,18 @@ async function ownerUserId(db: Db): Promise<string> {
 }
 
 const now = () => new Date().toISOString();
+const ML_MAP = mlListings as Record<string, string>; // "MLB-123" → slug (ml/lote*/publicados.txt)
+
+/** Prazo de despacho do ML (SLA do envio), YYYY-MM-DD; null se não der para saber. */
+async function shipBy(o: MlOrder): Promise<string | null> {
+  if (!o.shipping?.id) return null;
+  try {
+    const s = await mlFetch<{ expected_date?: string | null }>(`/shipments/${o.shipping.id}/sla`);
+    return s?.expected_date ? new Date(Date.parse(s.expected_date) - 3 * 3600e3).toISOString().slice(0, 10) : null;
+  } catch {
+    return null;
+  }
+}
 
 /** Busca o pedido no ML e, se pago, lança venda + ordem de produção (uma vez só). Cancelado tira da fila o que ainda não começou. */
 export async function syncMlOrder(orderId: number): Promise<SyncResult> {
@@ -76,6 +89,8 @@ export async function syncMlOrder(orderId: number): Promise<SyncResult> {
     ]);
     const parts: PartLite[] = (partRows ?? []).map(toPart).map((p) => ({ id: p.id, name: p.name, unitCost: p.unitCost, printMinutes: p.printMinutes, grams: p.grams, filamentId: p.filamentId }));
     const slugOf = new Map((links ?? []).map((l) => [String(l.ml_item_id), String(l.slug)]));
+    for (const i of o.order_items) { const s = ML_MAP[i.item.id.replace(/^MLB-?/i, "MLB-")]; if (s && !slugOf.has(i.item.id)) slugOf.set(i.item.id, s); }
+    const dueOn = await shipBy(o);
     const entries = orderEntries(o, { listingName: (id) => getProduct(slugOf.get(id) ?? "")?.name, parts });
     const soldOn = soldOnBR(o.date_closed ?? o.date_created);
 

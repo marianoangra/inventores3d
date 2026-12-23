@@ -14,6 +14,7 @@ export type MlOrder = {
   order_items: MlOrderItem[];
   buyer?: { nickname?: string | null };
   pack_id?: number | null;
+  shipping?: { id?: number | null } | null;
 };
 
 export type PartLite = { id: string; name: string; unitCost: number; printMinutes: number; grams: number; filamentId: string | null };
@@ -65,7 +66,7 @@ export function orderEntries(o: MlOrder, ctx: { listingName: (itemId: string) =>
       unitPrice: Math.round(it.unit_price * 100) / 100,
       unitFee: Math.max(0, Math.round(Number(it.sale_fee ?? 0) * 100) / 100), // tarifa de venda do ML por unidade
       part,
-      notes: `ML #${o.pack_id ?? o.id}${o.buyer?.nickname ? ` — ${o.buyer.nickname}` : ""}`.slice(0, 200),
+      notes: `ML #${o.pack_id ?? o.id}${o.buyer?.nickname ? ` — ${o.buyer.nickname}` : ""} · ${it.item.id.replace(/^MLB-?/i, "MLB-")}`.slice(0, 200), // o MLB acha o arquivo exato na fila
     };
   });
 }

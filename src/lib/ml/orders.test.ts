@@ -40,7 +40,7 @@ describe("orderEntries", () => {
     expect(entries[2]).toMatchObject({ part: null, description: "Coisa sem peça cadastrada", unitFee: 0 });
   });
   it("anota o pedido e o comprador", () => {
-    expect(entries[0].notes).toBe("ML #2000012345678 — COMPRADOR123");
+    expect(entries[0].notes).toBe("ML #2000012345678 — COMPRADOR123 · MLB-111");
   });
   it("data no horário de Brasília", () => {
     expect(soldOnBR("2026-11-20T01:30:00.000-03:00")).toBe("2026-11-20");
