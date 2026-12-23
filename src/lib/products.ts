@@ -33748,7 +33748,7 @@ export const ALL_PRODUCTS: Product[] = [
     short: "Cereja Fruta em 3 tamanhos.",
     description:
       "Três cortadores de cereja em tamanhos P, M e G. Para biscoito decorado, pasta americana, massinha e biscuit. O par de cerejas com a folhinha, para festa tutti frutti, chá de cozinha e Natal. Fotos do projeto 3D da peça.",
-    specs: ["6,8 x 8,1 x 1,2 cm","Tamanhos: 4,6, 6 e 7,4 cm (maior lado)","Borda de corte fina e aba para apoiar a mão"],
+    specs: ["7,5 x 8,1 x 1,2 cm","Tamanhos: 4,6, 6 e 7,4 cm (maior lado)","Borda de corte fina e aba para apoiar a mão"],
     colors: ["preto","dourado","azul"],
   },
   {
