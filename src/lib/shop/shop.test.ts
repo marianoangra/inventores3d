@@ -101,7 +101,7 @@ describe("buildOrder", () => {
     const bad = (o: Partial<OrderInput>, ufFromCep?: string) => buildOrder(base(o), { ...OPTS, ufFromCep });
     expect(bad({ items: [] })).toHaveProperty("error");
     expect(bad({ items: [{ slug: "nao-existe", color: "galaxy", qty: 1 }] })).toHaveProperty("error");
-    expect(bad({ items: [{ slug: "rok-cooler", color: "espacial", qty: 1 }] })).toMatchObject({ error: expect.stringContaining("WhatsApp") });
+    expect(bad({ items: [{ slug: "rok-cooler", color: "espacial", qty: 1 }] })).toHaveProperty("error"); // oculto desde 26/12/2026
     expect(bad({ items: [{ slug: "kit-2-placas-peca-aqui-e-retire-aqui", color: "galaxy", qty: 1 }] })).toHaveProperty("error"); // cor fora da lista
     expect(bad({ items: [{ slug: "kit-2-placas-peca-aqui-e-retire-aqui", color: "preto", qty: 1.5 }] })).toHaveProperty("error");
     expect(bad({ items: [{ slug: "chaveiro-com-nome", color: "galaxy", qty: 1, note: "" }] })).toHaveProperty("error");

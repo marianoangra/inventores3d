@@ -103,7 +103,7 @@ export default function Catalog() {
             <button onClick={() => set("c", "")} className={`whitespace-nowrap rounded-full px-4 h-11 text-sm font-medium border transition ${!cat ? "bg-ink text-white border-ink" : "bg-white border-line hover:border-ink/30"}`}>
               Todos
             </button>
-            {CATEGORIES.map((x) => (
+            {CATEGORIES.filter((x) => PRODUCTS.some((p) => p.category === x.id)).map((x) => (
               <button
                 key={x.id}
                 onClick={() => set("c", x.id)}

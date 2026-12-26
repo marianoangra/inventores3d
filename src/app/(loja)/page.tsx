@@ -10,7 +10,7 @@ import { IconArrow, IconLeaf, IconPix, IconPrinter, IconShield, IconTruck, IconC
 const FAQ = [
   ["É seguro pra criança?", "Usamos PLA, plástico de origem vegetal, atóxico e biodegradável. Chaveiros e peças pequenas não são indicados para menores de 3 anos."],
   ["Quanto tempo demora pra chegar?", `Tudo é impresso sob encomenda: a peça fica pronta em até ${STORE.productionDays} dias úteis e depois segue pelo frete escolhido. Kits de festa: peça com 10 a 15 dias de antecedência.`],
-  ["As invenções são de vocês mesmo?", "Sim. Rok-Cooler, Snap-Pong e as outras peças da categoria Invenções são criadas, projetadas e testadas aqui. Por serem maiores e mais complexas, o prazo de produção é combinado com você no WhatsApp."],
+  ["As invenções são de vocês mesmo?", "Sim. As peças são criadas, projetadas e testadas aqui, na nossa impressora."],
   ["Precisa montar ou colar?", "Não. Os articulados saem da impressora já com todas as juntas encaixadas — é só tirar da caixa e brincar."],
   ["Como funciona o pagamento?", `Você monta a sacola, preenche o endereço e o pedido chega pra gente no WhatsApp. Respondemos com o Pix (${Math.round(STORE.pixDiscount * 100)}% off) ou um link de cartão. Simples e com atendimento de gente de verdade.`],
   ["Vocês fazem atacado ou pedido grande?", "Sim! Escolas, buffets e lojas: chame no WhatsApp pra tabela especial a partir de 30 unidades."],
@@ -86,8 +86,8 @@ export default function Home() {
               Placas com nome, topos de bolo, chaveiros e peças pra casa, impressos em 3D sob encomenda.<span className="hidden sm:inline"> As fotos são reais: peças que saíram da nossa impressora.</span>
             </p>
             <div className="grid grid-cols-2 sm:flex gap-2.5 sm:gap-3 mt-5 sm:mt-8">
-              <Link href="/produtos?c=invencoes" className="inline-flex items-center justify-center gap-2 rounded-full bg-ink hover:bg-brand text-white font-semibold px-4 sm:px-7 h-12 sm:h-14 text-[15px] sm:text-base transition">
-                Ver as invenções <IconArrow size={18} />
+              <Link href="/produtos?c=personalizados" className="inline-flex items-center justify-center gap-2 rounded-full bg-ink hover:bg-brand text-white font-semibold px-4 sm:px-7 h-12 sm:h-14 text-[15px] sm:text-base transition">
+                Ver personalizados <IconArrow size={18} />
               </Link>
               <Link href="/produtos" className="inline-flex items-center justify-center gap-2 rounded-full bg-white border border-line hover:border-ink/40 font-semibold px-4 sm:px-7 h-12 sm:h-14 text-[15px] sm:text-base transition">
                 <IconGift size={18} /> <span className="sm:hidden">Loja toda</span><span className="hidden sm:inline">Ver a loja toda</span>
@@ -162,7 +162,7 @@ export default function Home() {
           <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight">Explore por categoria</h2>
         </div>
         <div className="mx-auto max-w-7xl mt-6 flex lg:grid lg:grid-cols-6 gap-3 overflow-x-auto no-scrollbar snap-x px-4 sm:px-6">
-          {CATEGORIES.map((c) => {
+          {CATEGORIES.filter((c) => PRODUCTS.some((p) => p.category === c.id)).map((c) => {
             const a = CAT_ART[c.id] ?? { bg: "#eef0f3" };
             const foto = a.photo ?? photosOf(PRODUCTS.find((p) => p.category === c.id)?.slug ?? "")[0];
             if (!foto) return null; // sem foto (articulados, só desenho) fica fora da home

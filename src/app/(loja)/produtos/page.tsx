@@ -20,7 +20,7 @@ function CatalogoEstatico() {
       <p className="text-sm text-muted">Loja / Todos</p>
       <h1 className="font-display text-4xl sm:text-5xl font-bold tracking-tight mt-1">Toda a coleção</h1>
       <p className="text-muted mt-2">Tudo impresso sob encomenda, na cor que você escolher.</p>
-      {CATEGORIES.map((c) => {
+      {CATEGORIES.filter((c) => PRODUCTS.some((p) => p.category === c.id)).map((c) => {
         const itens = PRODUCTS.filter((p) => p.category === c.id);
         if (!itens.length) return null;
         return (
