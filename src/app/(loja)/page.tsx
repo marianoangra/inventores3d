@@ -26,7 +26,7 @@ const REAIS: { src: string; slug: string; label: string; pos?: string }[] = [
   { src: "/reais/chaveiro-chef-nelson.webp", slug: "chaveiro-gastronomia-com-nome", label: "Chaveiro com nome", pos: "50% 30%" },
   { src: "/reais/placa-home-office.webp", slug: "placa-home-office", label: "Placa Home Office", pos: "50% 55%" },
   { src: "/produtos/real-estrela-de-belem-de-mesa-1.webp", slug: "estrela-de-belem-de-mesa", label: "Estrela de Belém" },
-  { src: "/produtos/real-escultura-no-trifolio-1.webp", slug: "escultura-no-trifolio", label: "Nó trifólio" },
+  { src: "/produtos/real-kit-6-dados-grandes-1.webp", slug: "kit-6-dados-grandes", label: "Dados coloridos" },
   { src: "/produtos/real-kit-10-estrelas-arvore-biscoito-1.webp", slug: "kit-10-estrelas-arvore-biscoito", label: "Cortadores de estrela" },
   { src: "/produtos/real-kit-6-prendedores-de-toalha-de-mesa-1.webp", slug: "kit-6-prendedores-de-toalha-de-mesa", label: "Prendedores de toalha" },
   { src: "/produtos/real-placa-decorativa-tudo-posso-naquele-que-me-fortalece-1.webp", slug: "placa-decorativa-tudo-posso-naquele-que-me-fortalece", label: "Placa Tudo posso" },
@@ -49,13 +49,13 @@ const CAT_ART: Record<string, { bg: string; photo?: string }> = {
   pascoa: { bg: "#fff4d6", photo: "/produtos/l25-kit-cortador-e-carimbo-coelho-pascoa-1.webp" },
   escola: { bg: "#e6f4fd", photo: "/produtos/l25-kit-cortador-e-carimbo-lapis-escolar-1.webp" },
   anonovo: { bg: "#fff4d6", photo: "/produtos/l28-topo-de-bolo-bem-vindo-2027-fogos-1.webp" },
-  cozinha: { bg: "#f4efe6", photo: "/produtos/l30-porta-guardanapos-churrasco-com-nome-1.webp" },
+  cozinha: { bg: "#f4efe6", photo: "/produtos/real-kit-6-prendedores-de-toalha-de-mesa-1.webp" },
   comercio: { bg: "#eef0f3", photo: "/produtos/l28-placa-sorria-voce-esta-sendo-filmado-1.webp" },
   incenso: { bg: "#f4efe6", photo: "/produtos/l27-suporte-incenso-presepio-1.webp" },
   catolico: { bg: "#e6f4fd", photo: "/produtos/l36-nossa-senhora-aparecida-de-mesa-com-base-1.webp" },
   natal: { bg: "#fdecee", photo: "/produtos/l2-kit-6-cortadores-natal-1.webp" },
   confeitaria: { bg: "#fff4d6", photo: "/produtos/l2-kit-4-cortadores-basicos-1.webp" },
-  setup: { bg: "#eef0f3", photo: "/produtos/suporte-headset-1.webp" },
+  setup: { bg: "#eef0f3", photo: "/produtos/real-kit-4-enrolador-cabo-fone-1.webp" },
 };
 
 export default function Home() {

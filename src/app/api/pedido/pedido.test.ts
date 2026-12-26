@@ -71,7 +71,7 @@ beforeEach(() => {
 afterEach(() => vi.unstubAllGlobals());
 
 const order = (o: Row = {}) => ({
-  items: [{ slug: "snap-pong", color: "candy", note: "", qty: 1, unit: 0.01 }],
+  items: [{ slug: "kit-2-placas-peca-aqui-e-retire-aqui", color: "preto", note: "", qty: 1, unit: 0.01 }],
   pay: "pix",
   customer: { name: "Ana Souza", cpf: "529.982.247-25", email: "ana@exemplo.com", phone: "(21) 98765-4321" },
   address: { cep: "20040-020", street: "Rua X", number: "10", city: "Rio de Janeiro/SP", uf: "SP" },

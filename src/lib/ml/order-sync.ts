@@ -1,7 +1,7 @@
 import "server-only";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { toPart } from "@/lib/lab/parts-data";
-import { getProduct } from "@/lib/products";
+import { ALL_PRODUCTS } from "@/lib/products";
 import mlListings from "@/data/ml-listings.json";
 import { mlFetch } from "./client";
 import { orderEntries, soldOnBR, type MlOrder, type PartLite } from "./orders";
@@ -91,7 +91,7 @@ export async function syncMlOrder(orderId: number): Promise<SyncResult> {
     const slugOf = new Map((links ?? []).map((l) => [String(l.ml_item_id), String(l.slug)]));
     for (const i of o.order_items) { const s = ML_MAP[i.item.id.replace(/^MLB-?/i, "MLB-")]; if (s && !slugOf.has(i.item.id)) slugOf.set(i.item.id, s); }
     const dueOn = await shipBy(o);
-    const entries = orderEntries(o, { listingName: (id) => getProduct(slugOf.get(id) ?? "")?.name, parts });
+    const entries = orderEntries(o, { listingName: (id) => ALL_PRODUCTS.find((p) => p.slug === slugOf.get(id))?.name, parts });
     const soldOn = soldOnBR(o.date_closed ?? o.date_created);
 
     for (const e of entries) {

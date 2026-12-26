@@ -4,7 +4,7 @@ import { buildOrder, buildWaOrder, type OrderInput } from "./order";
 
 const OPTS = { pixDiscount: 0.05, freeShippingFrom: 199 };
 const base = (o: Partial<OrderInput> = {}): OrderInput => ({
-  items: [{ slug: "snap-pong", color: "candy", note: "", qty: 1 }],
+  items: [{ slug: "kit-2-placas-peca-aqui-e-retire-aqui", color: "preto", note: "", qty: 1 }],
   pay: "pix",
   installments: 1,
   customer: { name: "Ana Souza", cpf: "529.982.247-25", email: "ana@exemplo.com", phone: "(11) 98765-4321" },
@@ -76,7 +76,7 @@ describe("pedido com cupom", () => {
 
 describe("pedido pelo WhatsApp", () => {
   it("calcula no servidor, sem frete, e aceita item sob encomenda", () => {
-    const r = buildWaOrder({ items: [{ slug: "snap-pong", color: "candy", note: "", qty: 2, unit: 1 }], pay: "pix" }, { pixDiscount: 0.05, coupon: { code: "MARIA", pct: 10 } });
+    const r = buildWaOrder({ items: [{ slug: "kit-2-placas-peca-aqui-e-retire-aqui", color: "preto", note: "", qty: 2, unit: 1 }], pay: "pix" }, { pixDiscount: 0.05, coupon: { code: "MARIA", pct: 10 } });
     if ("error" in r) throw new Error(r.error);
     expect(r.subtotal).toBe(179.8);
     expect(r.couponDiscount).toBe(17.98);
@@ -87,6 +87,6 @@ describe("pedido pelo WhatsApp", () => {
 
   it("recusa sacola vazia e pagamento desconhecido", () => {
     expect(buildWaOrder({ items: [], pay: "pix" }, { pixDiscount: 0.05 })).toEqual({ error: "Sua sacola está vazia." });
-    expect(buildWaOrder({ items: [{ slug: "snap-pong", color: "candy", qty: 1 }], pay: "boleto" }, { pixDiscount: 0.05 })).toEqual({ error: "Escolha Pix ou cartão." });
+    expect(buildWaOrder({ items: [{ slug: "kit-2-placas-peca-aqui-e-retire-aqui", color: "preto", qty: 1 }], pay: "boleto" }, { pixDiscount: 0.05 })).toEqual({ error: "Escolha Pix ou cartão." });
   });
 });

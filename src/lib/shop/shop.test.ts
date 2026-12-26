@@ -7,7 +7,7 @@ const OPTS = { pixDiscount: 0.05, freeShippingFrom: 199 };
 const CPF = "529.982.247-25"; // CPF de teste válido (gerador público)
 
 const base = (o: Partial<OrderInput> = {}): OrderInput => ({
-  items: [{ slug: "snap-pong", color: "candy", note: "", qty: 1 }],
+  items: [{ slug: "kit-2-placas-peca-aqui-e-retire-aqui", color: "preto", note: "", qty: 1 }],
   pay: "pix",
   installments: 1,
   customer: { name: "Ana Souza", cpf: CPF, email: "Ana@Exemplo.com", phone: "(11) 98765-4321" },
@@ -52,7 +52,7 @@ describe("buildOrder", () => {
     expect(r.total).toBe(95.3);
     expect(r.customer).toEqual({ name: "Ana Souza", cpf: "52998224725", email: "ana@exemplo.com", phone: "11987654321" });
     expect(r.address.city).toBe("São Paulo");
-    expect(r.lines[0]).toMatchObject({ name: "Snap-Pong — Pong de Lata", colorLabel: "Candy (multicolor)", unit: 89.9 });
+    expect(r.lines[0]).toMatchObject({ name: "Kit 2 placas \"Peça aqui\" e \"Retire aqui\"", colorLabel: "Preto", unit: 89.9 });
   });
 
   it("frete cotado no Melhor Envio substitui a tabela e fica grátis a partir do mínimo", () => {
@@ -78,7 +78,7 @@ describe("buildOrder", () => {
   });
 
   it("frete grátis a partir de R$ 199 e UF do CEP manda", () => {
-    const r = buildOrder(base({ items: [{ slug: "snap-pong", color: "candy", qty: 3 }], address: { ...base().address, uf: "SP" } }), { ...OPTS, ufFromCep: "AM" });
+    const r = buildOrder(base({ items: [{ slug: "kit-2-placas-peca-aqui-e-retire-aqui", color: "preto", qty: 3 }], address: { ...base().address, uf: "SP" } }), { ...OPTS, ufFromCep: "AM" });
     if ("error" in r) throw new Error(r.error);
     expect(r.shipping).toBe(0);
     expect(r.address.uf).toBe("AM");
@@ -102,8 +102,8 @@ describe("buildOrder", () => {
     expect(bad({ items: [] })).toHaveProperty("error");
     expect(bad({ items: [{ slug: "nao-existe", color: "galaxy", qty: 1 }] })).toHaveProperty("error");
     expect(bad({ items: [{ slug: "rok-cooler", color: "espacial", qty: 1 }] })).toMatchObject({ error: expect.stringContaining("WhatsApp") });
-    expect(bad({ items: [{ slug: "snap-pong", color: "galaxy", qty: 1 }] })).toHaveProperty("error"); // cor fora da lista
-    expect(bad({ items: [{ slug: "snap-pong", color: "candy", qty: 1.5 }] })).toHaveProperty("error");
+    expect(bad({ items: [{ slug: "kit-2-placas-peca-aqui-e-retire-aqui", color: "galaxy", qty: 1 }] })).toHaveProperty("error"); // cor fora da lista
+    expect(bad({ items: [{ slug: "kit-2-placas-peca-aqui-e-retire-aqui", color: "preto", qty: 1.5 }] })).toHaveProperty("error");
     expect(bad({ items: [{ slug: "chaveiro-com-nome", color: "galaxy", qty: 1, note: "" }] })).toHaveProperty("error");
     expect(bad({ pay: "boleto" })).toHaveProperty("error");
     expect(bad({ customer: { ...base().customer, cpf: "123.456.789-00" } })).toHaveProperty("error");
