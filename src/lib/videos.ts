@@ -1545,6 +1545,11 @@ export const videoOf = (slug: string): string | null => (COM_VIDEO.has(slug) ? `
 
 // Vídeos REAIS da peça impressa (gravados pelo Rafael, verticais 480x854). Arquivos em public/videos/real-<slug>.mp4.
 const COM_VIDEO_REAL = new Set<string>([
+  "aro-modelador-redondo-8-cm-com-soquete",
+  "ima-de-geladeira-tomou-o-remedio",
+  "ima-de-geladeira-jesus-te-ama",
+  "kit-30-dados-de-16-mm-coloridos",
+  "ima-de-geladeira-fe-com-cruz",
   "kit-6-prendedores-de-toalha-de-mesa",
   "kit-10-placas-de-horta-temperos-de-cozinha",
   "placa-de-porta-quarto-com-nome",
