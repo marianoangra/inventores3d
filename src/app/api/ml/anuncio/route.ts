@@ -17,6 +17,8 @@ const PERMITIDO = [
   /^\/users\/\d+\/shipping_preferences$/,
   /^\/categories\/MLB\d+(\/attributes)?$/,
   /^\/sites\/MLB\/domain_discovery\/search\?/,
+  // promoções da loja: pôr um anúncio numa campanha (POST) — só com OK do dono
+  /^\/seller-promotions\/items\/MLB\d+\?app_version=v2$/,
 ];
 
 // Só leitura (GET): lista de anúncios da conta, multiget de até 20 anúncios e visitas.
@@ -27,6 +29,9 @@ const SO_LEITURA = [
   /^\/items\/MLB\d+\/visits\/time_window\?/,
   /^\/items\/visits\?/,
   /^\/visits\/items\?ids=/,
+  /^\/seller-promotions\/(users|promotions)\/[\w-]+(\/items)?\?/,
+  /^\/advertising\/[\w\/.-]+(\?.*)?$/,
+  /^\/users\/\d+$/,
 ];
 
 export async function POST(req: NextRequest) {
