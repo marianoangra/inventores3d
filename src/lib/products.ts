@@ -35279,6 +35279,7 @@ export const ALL_PRODUCTS: Product[] = [
 // fora da loja (site, sitemap, feed), mas continuam no /admin: impressão longa demais pro preço (14/12/2026)
 // 16/12/2026: + produtos com mais de 3 h de impressão (lista em ml/print/pausados-ml-16-12.csv), pausados no ML também
 export const HIDDEN_SLUGS = new Set([
+  "castical-triplo-escalonado-para-velas-palito", // acima do limite de 2 h, pausado no ML em 27/12
   "rok-cooler",
   "rok-cooler-7-latas",
   "cepo-facas-universal",
