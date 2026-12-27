@@ -19,11 +19,23 @@ const PERMITIDO = [
   /^\/sites\/MLB\/domain_discovery\/search\?/,
 ];
 
+// Só leitura (GET): lista de anúncios da conta, multiget de até 20 anúncios e visitas.
+const SO_LEITURA = [
+  /^\/users\/\d+\/items\/search\?/,
+  /^\/items\?ids=MLB\d+(,MLB\d+){0,19}(&attributes=[\w,.]+)?$/,
+  /^\/users\/\d+\/items_visits(\/time_window)?\?/,
+  /^\/items\/MLB\d+\/visits\/time_window\?/,
+  /^\/items\/visits\?/,
+  /^\/visits\/items\?ids=/,
+];
+
 export async function POST(req: NextRequest) {
   const user = await getUser();
   if (!isMlAdmin(user?.email)) return NextResponse.json({ erro: "Sem permissão." }, { status: 403 });
   const { method = "GET", path, body } = (await req.json().catch(() => ({}))) as { method?: string; path?: string; body?: unknown };
-  if (!path || !PERMITIDO.some((r) => r.test(path))) return NextResponse.json({ erro: "Caminho não permitido." }, { status: 400 });
+  const soLeitura = !!path && SO_LEITURA.some((r) => r.test(path));
+  if (!path || !(soLeitura || PERMITIDO.some((r) => r.test(path)))) return NextResponse.json({ erro: "Caminho não permitido." }, { status: 400 });
+  if (soLeitura && method !== "GET") return NextResponse.json({ erro: "Esse caminho é só de leitura." }, { status: 400 });
   if (!["GET", "POST", "PUT"].includes(method)) return NextResponse.json({ erro: "Método não permitido." }, { status: 400 });
   try {
     const r = await mlFetch(path, { method, body: body === undefined ? undefined : JSON.stringify(body) });
