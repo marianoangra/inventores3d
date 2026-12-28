@@ -170,11 +170,16 @@ export default function Catalog() {
         </>
       ) : list.length === 0 ? (
         <div className="text-center py-20">
-          <p className="font-display text-2xl font-bold">Nada por aqui</p>
-          <p className="text-muted mt-2">Tente outra palavra ou veja todas as categorias.</p>
-          <button onClick={() => router.replace("/produtos")} className="mt-6 rounded-full bg-ink text-white font-semibold px-6 h-12">
-            Limpar filtros
-          </button>
+          <p className="font-display text-2xl font-bold">{q.trim() ? `Ainda não temos “${q.trim()}” pronto na loja` : "Nada por aqui"}</p>
+          <p className="text-muted mt-2 max-w-md mx-auto">Se é um nome, a gente faz: placa, régua, chaveiro ou topo de bolo com ele. Chame no WhatsApp ou veja a loja toda.</p>
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
+            <a href={`https://wa.me/${STORE.whatsapp}?text=${encodeURIComponent(`Oi! Vim pelo site da Inventores 3D e quero uma peça com o nome: ${q.trim()}`)}`} target="_blank" rel="noopener" className="inline-flex items-center rounded-full bg-ink text-white font-semibold px-6 h-12">
+              Pedir no WhatsApp
+            </a>
+            <button onClick={() => router.replace("/produtos")} className="rounded-full bg-white border border-line font-semibold px-6 h-12">
+              Ver a loja toda
+            </button>
+          </div>
         </div>
       ) : (
         <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-4 mt-4">

@@ -8,13 +8,13 @@ import { STORE, brl } from "@/lib/config";
 import { IconBag, IconSearch, IconX } from "./Icons";
 
 const NAV = [
-  { href: "/produtos?c=natal", label: "Natal", c: "natal" },
-  { href: "/produtos?c=articulados", label: "Articulados", c: "articulados" },
-  { href: "/produtos?c=fidget", label: "Fidget", c: "fidget" },
-  { href: "/produtos?c=chaveiros", label: "Chaveiros", c: "chaveiros" },
-  { href: "/produtos?c=kits", label: "Festas & Kits", c: "kits" },
+  { href: "/produtos?c=escola", label: "Volta às aulas", c: "escola" },
   { href: "/produtos?c=personalizados", label: "Personalizados", c: "personalizados" },
+  { href: "/produtos?c=chaveiros", label: "Chaveiros", c: "chaveiros" },
+  { href: "/produtos?c=confeitaria", label: "Confeitaria", c: "confeitaria" },
+  { href: "/produtos?c=kits", label: "Festas & Kits", c: "kits" },
   { href: "/produtos?c=setup", label: "Setup & Casa", c: "setup" },
+  { href: "/produtos?c=catolico", label: "Fé", c: "catolico" },
 ];
 
 export function Logo() {
@@ -144,7 +144,7 @@ export default function Header() {
                 ref={input}
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
-                placeholder="Dragão, chaveiro, lembrancinha…"
+                placeholder="Miguel, régua, topo de bolo…"
                 className="flex-1 bg-transparent text-lg outline-none"
                 aria-label="Buscar"
               />
@@ -153,7 +153,7 @@ export default function Header() {
               </button>
             </div>
             <div className="flex flex-wrap gap-2 mt-3">
-              {["dragão", "chaveiro", "fidget", "festa", "axolote", "nome"].map((t) => (
+              {["régua", "chaveiro", "placa", "topo", "cortador", "ímã"].map((t) => (
                 <button
                   key={t}
                   type="button"

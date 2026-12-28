@@ -60,7 +60,7 @@ export default function ProductCard({ p, i = 0, foto }: { p: Product; i?: number
           {p.name}
         </Link>
         <p className="hidden sm:block text-sm text-muted mt-1 line-clamp-2">{p.short}</p>
-        <div className="mt-auto pt-3 flex items-end justify-between gap-2">
+        <div className="mt-auto pt-3 flex flex-wrap items-end justify-between gap-2">
           <div>
             {p.compareAt && <p className="text-xs text-muted line-through">{brl(p.compareAt)}</p>}
             <p className="font-bold text-[17px] leading-none">{brl(p.price)}</p>
@@ -79,7 +79,7 @@ export default function ProductCard({ p, i = 0, foto }: { p: Product; i?: number
               {added ? <IconCheck size={18} /> : <IconPlus size={18} />}
             </button>
           ) : (
-            <Link href={`/produto/${p.slug}`} className="shrink-0 rounded-full border border-ink/15 px-3 h-11 grid place-items-center text-xs font-semibold hover:border-ink">
+            <Link href={`/produto/${p.slug}`} className="shrink-0 grow sm:grow-0 rounded-full border border-ink/15 px-3 h-11 grid place-items-center text-xs font-semibold hover:border-ink">
               Personalizar
             </Link>
           )}
