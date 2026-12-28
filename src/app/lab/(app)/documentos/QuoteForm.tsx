@@ -106,7 +106,7 @@ export default function QuoteForm({ parts }: { parts: PartOpt[] }) {
         )}
         <div className="col-span-2 sm:col-span-3">
           <label htmlFor="q-n" className={lbl}>Observações (prazo, forma de pagamento…)</label>
-          <input id="q-n" name="notes" className={field} placeholder="Ex.: Pix ou cartão. Pronto em 3 dias úteis." />
+          <input id="q-n" name="notes" className={field} placeholder="Ex.: Pix ou cartão. Pronto em 2 dias úteis." />
         </div>
       </div>
       <p className="text-right text-sm">

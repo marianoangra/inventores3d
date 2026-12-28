@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(STORE.url),
   title: { default: "Presentes personalizados em 3D com nome | Inventores 3D", template: "%s | Inventores 3D" },
   description:
-    "Placas de porta com nome, topos de bolo, cortadores de biscoito e enfeites de Natal impressos em 3D sob encomenda. Pronto em até 3 dias úteis, envio pro Brasil.",
+    "Placas de porta com nome, topos de bolo, cortadores de biscoito e enfeites de Natal impressos em 3D sob encomenda. Pronto em até 2 dias úteis, envio pro Brasil.",
   keywords: ["impressão 3d personalizada", "placa de porta com nome", "topo de bolo personalizado", "cortador de biscoito 3d", "carimbo de biscoito", "lembrancinha de batizado", "brindes personalizados para empresa", "enfeite de natal 3d", "artigos católicos", "loja de impressão 3d"],
   openGraph: { type: "website", locale: "pt_BR", siteName: STORE.name, url: STORE.url },
   alternates: { canonical: "/" },
