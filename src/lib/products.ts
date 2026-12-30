@@ -47539,6 +47539,21 @@ export const ALL_PRODUCTS: Product[] = [
     specs: ["3,4 x 3,4 x 3,4 cm","3,4 cm de lado, cantos arredondados","1 dado de movimentos e 1 de quantidade"],
     colors: ["laranja","floresta"],
   },
+  // ── tag em formato de mochila (29/12/2026) — fotos são render do projeto 3D
+  {
+    slug: "tag-de-mochila-formato-mochila-com-nome",
+    name: "Tag em formato de mochila com nome e inicial",
+    category: "escola",
+    art: "box",
+    price: 29.9,
+    short: "Uma mochilinha com a inicial no bolso e o nome na faixa. Já vai com cordão de náilon.",
+    description:
+      "Tag de identificação em formato de mochila, com a inicial da criança no bolso e o nome em letra cursiva na faixa, tudo em relevo branco. Já vai com cordão de náilon: é só prender no zíper da mochila, na lancheira ou no estojo. Depois da compra, mande o nome (até 10 letras) e a cor. Fotos do projeto 3D da peça.",
+    specs: ["Cerca de 7 x 8,9 cm, com 0,4 cm de espessura (nome comprido alarga até 9 cm)","Acompanha cordão de náilon","Inicial, nome e desenho em relevo de outra cor (não é adesivo nem pintura, não apaga)"],
+    colors: ["azul","roxo","floresta","vermelho","rosa"],
+    badge: "Personalizado",
+    personalize: "Nome e a cor",
+  },
 ];
 
 // fora da loja (site, sitemap, feed), mas continuam no /admin: impressão longa demais pro preço (14/12/2026)

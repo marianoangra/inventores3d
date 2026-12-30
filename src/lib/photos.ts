@@ -3815,6 +3815,7 @@ export const PHOTOS: Record<string, string[]> = {
   "ima-de-geladeira-educar-e-semear": ["/produtos/l100-ima-de-geladeira-educar-e-semear-1.webp","/produtos/l100-ima-de-geladeira-educar-e-semear-2.webp","/produtos/l100-ima-de-geladeira-educar-e-semear-3.webp","/produtos/l100-ima-de-geladeira-educar-e-semear-4.webp"],
   "kit-2-dados-da-celula": ["/produtos/l100-kit-2-dados-da-celula-1.webp","/produtos/l100-kit-2-dados-da-celula-2.webp","/produtos/l100-kit-2-dados-da-celula-3.webp","/produtos/l100-kit-2-dados-da-celula-4.webp"],
   "kit-2-dados-de-recreacao-escolar": ["/produtos/l100-kit-2-dados-de-recreacao-escolar-1.webp","/produtos/l100-kit-2-dados-de-recreacao-escolar-2.webp","/produtos/l100-kit-2-dados-de-recreacao-escolar-3.webp","/produtos/l100-kit-2-dados-de-recreacao-escolar-4.webp"],
+  "tag-de-mochila-formato-mochila-com-nome": ["/produtos/tag-de-mochila-formato-mochila-com-nome-1.webp", "/produtos/tag-de-mochila-formato-mochila-com-nome-2.webp", "/produtos/tag-de-mochila-formato-mochila-com-nome-3.webp", "/produtos/tag-de-mochila-formato-mochila-com-nome-4.webp"],
 };
 
 export const photosOf = (slug: string) => PHOTOS[slug] ?? [];
