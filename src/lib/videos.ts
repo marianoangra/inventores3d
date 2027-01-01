@@ -1579,6 +1579,12 @@ export const realVideoOf = (slug: string): string | null => (COM_VIDEO_REAL.has(
 // Vídeo novo = public/videos/apresenta-<slug>.mp4 + capa .webp de mesmo nome + 1 linha aqui: entra em /videos, na home e no produto.
 export type Apresentado = { slug: string; titulo: string; resumo: string; segundos: number; data: string };
 export const APRESENTADOS: Apresentado[] = [
+  { slug: "tag-mala-personalizada-nome", titulo: "Qual é a sua mala?", resumo: "Tag com o seu nome em relevo, pra mala, mochila e bolsa. Até 10 letras.", segundos: 19, data: "2027-01-01" },
+  { slug: "kit-10-garfinhos-de-petisco-fundo-do-mar", titulo: "Festa no fundo do mar", resumo: "Dez garfinhos de 8 cm com peixe, baleia, polvo, tartaruga e caranguejo.", segundos: 24, data: "2027-01-01" },
+  { slug: "kit-4-enrolador-cabo-fone", titulo: "Chega de fone embolado", resumo: "Quatro enroladores coloridos pra fone, cabo de celular e carregador.", segundos: 19, data: "2027-01-01" },
+  { slug: "placa-de-porta-quarto-com-nome", titulo: "O quarto com o nome da criança", resumo: "Placa de 19 cm com o nome e duas estrelas em relevo. Você escolhe a cor.", segundos: 20, data: "2027-01-01" },
+  { slug: "kit-10-palhetas-de-violao-com-nome", titulo: "Seu nome na palheta", resumo: "Dez palhetas com o mesmo nome em relevo, pra violão e guitarra.", segundos: 16, data: "2027-01-01" },
+  { slug: "ima-de-geladeira-tomou-o-remedio", titulo: "Já tomou o remédio hoje?", resumo: "Ímã com a frase em relevo: o lembrete fica sempre à vista na geladeira.", segundos: 19, data: "2027-01-01" },
   { slug: "kit-6-prendedores-de-toalha-de-mesa", titulo: "A toalha não voa mais", resumo: "Seis prendedores coloridos que seguram a toalha na beirada. Pra mesas com tampo de 2 a 3,5 cm.", segundos: 20, data: "2027-01-01" },
   { slug: "kit-6-dados-grandes", titulo: "Hoje é dia de jogo!", resumo: "Seis dados grandes, de 22 mm e seis cores, pra tabuleiro, general e aula de matemática.", segundos: 18, data: "2027-01-01" },
   { slug: "marcador-de-fatias-de-bolo-8-fatias", titulo: "Bolo em 8 fatias iguais", resumo: "Apoie em cima do bolo, pressione de leve e corte seguindo as marcas. Serve pra torta e pizza.", segundos: 18, data: "2027-01-01" },
