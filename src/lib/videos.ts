@@ -1579,6 +1579,7 @@ export const realVideoOf = (slug: string): string | null => (COM_VIDEO_REAL.has(
 // Vídeo novo = public/videos/apresenta-<slug>.mp4 + capa .webp de mesmo nome + 1 linha aqui: entra em /videos, na home e no produto.
 export type Apresentado = { slug: string; titulo: string; resumo: string; segundos: number; data: string };
 export const APRESENTADOS: Apresentado[] = [
+  { slug: "kit-6-prendedores-de-toalha-de-mesa", titulo: "A toalha não voa mais", resumo: "Seis prendedores coloridos que seguram a toalha na beirada. Pra mesas com tampo de 2 a 3,5 cm.", segundos: 20, data: "2027-01-01" },
   { slug: "kit-6-dados-grandes", titulo: "Hoje é dia de jogo!", resumo: "Seis dados grandes, de 22 mm e seis cores, pra tabuleiro, general e aula de matemática.", segundos: 18, data: "2027-01-01" },
   { slug: "marcador-de-fatias-de-bolo-8-fatias", titulo: "Bolo em 8 fatias iguais", resumo: "Apoie em cima do bolo, pressione de leve e corte seguindo as marcas. Serve pra torta e pizza.", segundos: 18, data: "2027-01-01" },
 ];
