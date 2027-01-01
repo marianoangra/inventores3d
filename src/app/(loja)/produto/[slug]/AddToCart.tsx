@@ -8,7 +8,7 @@ import ProductArt from "@/components/ProductArt";
 import Thumb from "@/components/Thumb";
 import Image from "next/image";
 import { photosOf } from "@/lib/photos";
-import { realVideoOf, videoOf } from "@/lib/videos";
+import { apresentaOf, realVideoOf, videoOf } from "@/lib/videos";
 import { STORE, brl } from "@/lib/config";
 import { readyDate } from "@/lib/delivery";
 import { gaCommerce, gaItem } from "@/lib/gtag";
@@ -30,7 +30,9 @@ export default function AddToCart({ product: p }: { product: Product }) {
   const photos = photosOf(p.slug);
   const video = videoOf(p.slug);
   const realVideo = realVideoOf(p.slug);
-  const vids = [
+  const apresenta = apresentaOf(p.slug);
+  const vids: { src: string; label: string; real: boolean; poster?: string }[] = [
+    ...(apresenta ? [{ ...apresenta, label: "Vídeo", real: true }] : []),
     ...(realVideo ? [{ src: realVideo, label: "Real", real: true }] : []),
     ...(video ? [{ src: video, label: "360°", real: false }] : []),
   ];
@@ -72,7 +74,7 @@ export default function AddToCart({ product: p }: { product: Product }) {
               {off > 0 && !p.badge?.includes("%") && <span className="rounded-full bg-coral text-white text-xs font-semibold px-3 py-1.5">-{off}%</span>}
             </div>
             {cur ? (
-              <video key={cur.src} src={cur.src} poster={cur.real ? undefined : photos[0]} autoPlay muted loop playsInline className={`absolute inset-0 w-full h-full ${cur.real ? "object-contain bg-ink" : "object-cover bg-white"}`} aria-label={cur.real ? `Vídeo da peça real: ${p.name}` : `Vídeo 360° de ${p.name}`} />
+              <video key={cur.src} src={cur.src} poster={cur.poster ?? (cur.real ? undefined : photos[0])} autoPlay muted={!cur.poster} controls={!!cur.poster} loop={!cur.poster} playsInline className={`absolute inset-0 w-full h-full ${cur.real ? "object-contain bg-ink" : "object-cover bg-white"}`} aria-label={cur.poster ? `Vídeo com som: ${p.name}` : cur.real ? `Vídeo da peça real: ${p.name}` : `Vídeo 360° de ${p.name}`} />
             ) : photos.length ? (
               <Image src={photos[shot]} alt={p.name} fill priority sizes="(max-width: 1024px) 100vw, 55vw" className="object-cover" />
             ) : (
@@ -90,7 +92,7 @@ export default function AddToCart({ product: p }: { product: Product }) {
                 </button>
               ))}
               {vids.map((v, k) => (
-                <button key={v.src} onClick={() => setShot(photos.length + k)} aria-label={v.real ? "Vídeo da peça real" : "Vídeo 360°"} className={`relative shrink-0 w-[72px] h-[72px] rounded-2xl overflow-hidden border-2 transition ${cur?.src === v.src ? "border-ink" : "border-line"}`}>
+                <button key={v.src} onClick={() => setShot(photos.length + k)} aria-label={v.poster ? "Vídeo com som" : v.real ? "Vídeo da peça real" : "Vídeo 360°"} className={`relative shrink-0 w-[72px] h-[72px] rounded-2xl overflow-hidden border-2 transition ${cur?.src === v.src ? "border-ink" : "border-line"}`}>
                   <Image src={photos[0]} alt="" fill sizes="72px" className="object-cover opacity-60" />
                   <span className="absolute inset-0 grid place-items-center">
                     <span className="grid place-items-center w-8 h-8 rounded-full bg-ink/85 text-white text-xs pl-0.5">▶</span>

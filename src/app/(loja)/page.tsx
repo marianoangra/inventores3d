@@ -4,6 +4,8 @@ import { PRODUCTS, CATEGORIES } from "@/lib/products";
 import ProductCard from "@/components/ProductCard";
 import NameSearch from "@/components/NameSearch";
 import RealVideo from "@/components/RealVideo";
+import VideoApresentado from "@/components/VideoApresentado";
+import { APRESENTADOS, apresentaOf } from "@/lib/videos";
 import Image from "next/image";
 import { photosOf } from "@/lib/photos";
 import { STORE, brl } from "@/lib/config";
@@ -91,6 +93,10 @@ export default function Home() {
     .filter((p): p is (typeof PRODUCTS)[number] => !!p);
   const fotoReal = (slug: string) => REAIS.find((r) => r.slug === slug)?.src ?? CAPA[slug] ?? photosOf(slug).find((f) => f.includes("/real-"));
   const escola = ESCOLA.map((slug) => PRODUCTS.find((p) => p.slug === slug)).filter((p): p is (typeof PRODUCTS)[number] => !!p);
+  const videos = APRESENTADOS.flatMap((v) => {
+    const p = PRODUCTS.find((x) => x.slug === v.slug);
+    return p ? [{ ...v, ...apresentaOf(v.slug)!, p }] : [];
+  }).slice(0, 3);
   const faqLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -282,6 +288,27 @@ export default function Home() {
                 </Link>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* VÍDEOS COM APRESENTADOR (os 3 mais novos; todos em /videos) */}
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 mt-20">
+        <div className="grid lg:grid-cols-[1fr_2fr] gap-6 lg:gap-10 items-start">
+          <div>
+            <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight">Veja em vídeo</h2>
+            <p className="text-muted mt-2 max-w-md">Como usar, o tamanho e os detalhes de cada peça em menos de 20 segundos.</p>
+            <Link href="/videos" className="mt-3 inline-flex items-center gap-1.5 h-11 font-semibold text-brand hover:text-brand-dark">
+              Ver todos os vídeos <IconArrow size={16} />
+            </Link>
+            <p className="text-xs text-muted mt-1">As apresentadoras são criadas com IA.</p>
+          </div>
+          <div className="flex sm:grid sm:grid-cols-2 xl:grid-cols-3 gap-3 sm:gap-4 overflow-x-auto no-scrollbar snap-x -mx-4 px-4 scroll-px-4 sm:mx-0 sm:px-0">
+            {videos.map((v) => (
+              <div key={v.slug} className="grid shrink-0 w-[74%] sm:w-auto snap-start">
+                <VideoApresentado src={v.src} poster={v.poster} href={`/produto/${v.slug}`} titulo={v.titulo} resumo={v.resumo} produto={v.p.name} preco={v.p.price} />
+              </div>
+            ))}
           </div>
         </div>
       </section>
