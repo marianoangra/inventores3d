@@ -1579,6 +1579,11 @@ export const realVideoOf = (slug: string): string | null => (COM_VIDEO_REAL.has(
 // Vídeo novo = public/videos/apresenta-<slug>.mp4 + capa .webp de mesmo nome + 1 linha aqui: entra em /videos, na home e no produto.
 export type Apresentado = { slug: string; titulo: string; resumo: string; segundos: number; data: string };
 export const APRESENTADOS: Apresentado[] = [
+  { slug: "tag-de-mochila-formato-mochila-com-nome", titulo: "Cada mochila com o seu nome", resumo: "Tag em formato de mochilinha, com a inicial e o nome em relevo. Já vem com o cordão.", segundos: 16, data: "2027-01-02" },
+  { slug: "regua-15-cm-com-nome", titulo: "A régua que não se perde", resumo: "Régua de 15 cm com o nome em relevo, até 6 letras. Você escolhe a cor.", segundos: 18, data: "2027-01-02" },
+  { slug: "aro-modelador-redondo-8-cm-com-soquete", titulo: "Arroz montado como em restaurante", resumo: "Aro de 8 cm com soquete, pra arroz, salada e sobremesa gelada.", segundos: 22, data: "2027-01-02" },
+  { slug: "kit-4-cortadores-fazendinha", titulo: "Festa da fazendinha", resumo: "Quatro cortadores de cerca de 7 cm: vaca, porquinho, galinha e celeiro.", segundos: 19, data: "2027-01-02" },
+  { slug: "placa-nao-ultrapasse-o-numero-de-hospedes", titulo: "Aviso claro na pousada", resumo: "Placa de 20 x 11 cm com a frase \"Somente hóspedes registrados\" em relevo.", segundos: 20, data: "2027-01-02" },
   { slug: "tag-mala-personalizada-nome", titulo: "Qual é a sua mala?", resumo: "Tag com o seu nome em relevo, pra mala, mochila e bolsa. Até 10 letras.", segundos: 19, data: "2027-01-01" },
   { slug: "kit-10-garfinhos-de-petisco-fundo-do-mar", titulo: "Festa no fundo do mar", resumo: "Dez garfinhos de 8 cm com peixe, baleia, polvo, tartaruga e caranguejo.", segundos: 24, data: "2027-01-01" },
   { slug: "kit-4-enrolador-cabo-fone", titulo: "Chega de fone embolado", resumo: "Quatro enroladores coloridos pra fone, cabo de celular e carregador.", segundos: 19, data: "2027-01-01" },
